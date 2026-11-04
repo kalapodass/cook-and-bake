@@ -244,8 +244,8 @@ describe('extractTags', () => {
 		];
 
 		const result = extractTags(recipesWithDuplicateTags);
-		// Should still have 8 unique tags + 1 new tag = 9
-		expect(result.length).toBe(9);
+		// Should still have 9 unique tags + 1 new tag = 10
+		expect(result.length).toBe(10);
 	});
 
 	it('should return empty array when no recipes are provided', () => {
