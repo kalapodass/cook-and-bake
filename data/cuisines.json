@@ -1,170 +1,222 @@
 [
 	{
 		"cuisineId": 1,
-		"cuisineName": "Italian"
+		"cuisineNameEn": "Italian",
+		"cuisineNameGr": "Ιταλική"
 	},
 	{
 		"cuisineId": 2,
-		"cuisineName": "French"
+		"cuisineNameEn": "French",
+		"cuisineNameGr": "Γαλλική"
 	},
 	{
 		"cuisineId": 3,
-		"cuisineName": "Japanese"
+		"cuisineNameEn": "Japanese",
+		"cuisineNameGr": "Japanese"
 	},
 	{
 		"cuisineId": 4,
-		"cuisineName": "Chinese"
+		"cuisineNameEn": "Chinese",
+		"cuisineNameGr": "Κινέζικη"
 	},
 	{
 		"cuisineId": 5,
-		"cuisineName": "Indian"
+		"cuisineNameEn": "Indian",
+		"cuisineNameGr": "Indian"
 	},
 	{
 		"cuisineId": 6,
-		"cuisineName": "Mexican"
+		"cuisineNameEn": "Mexican",
+		"cuisineNameGr": "Μεξικάνικη"
 	},
 	{
 		"cuisineId": 7,
-		"cuisineName": "Thai"
+		"cuisineNameEn": "Thai",
+		"cuisineNameGr": "Thai"
 	},
 	{
 		"cuisineId": 8,
-		"cuisineName": "Greek"
+		"cuisineNameEn": "Greek",
+		"cuisineNameGr": "Ελληνική"
 	},
 	{
 		"cuisineId": 9,
-		"cuisineName": "Spanish"
+		"cuisineNameEn": "Spanish",
+		"cuisineNameGr": "Spanish"
 	},
 	{
 		"cuisineId": 10,
-		"cuisineName": "Korean"
+		"cuisineNameEn": "Korean",
+		"cuisineNameGr": "Korean"
 	},
 	{
 		"cuisineId": 11,
-		"cuisineName": "Vietnamese"
+		"cuisineNameEn": "Vietnamese",
+		"cuisineNameGr": "Vietnamese"
 	},
 	{
 		"cuisineId": 12,
-		"cuisineName": "Turkish"
+		"cuisineNameEn": "Turkish",
+		"cuisineNameGr": "Turkish"
 	},
 	{
 		"cuisineId": 13,
-		"cuisineName": "Lebanese"
+		"cuisineNameEn": "Lebanese",
+		"cuisineNameGr": "Λιβανέζικη"
 	},
 	{
 		"cuisineId": 14,
-		"cuisineName": "Brazilian"
+		"cuisineNameEn": "Brazilian",
+		"cuisineNameGr": "Brazilian"
 	},
 	{
 		"cuisineId": 15,
-		"cuisineName": "Moroccan"
+		"cuisineNameEn": "Moroccan",
+		"cuisineNameGr": "Moroccan"
 	},
 	{
 		"cuisineId": 16,
-		"cuisineName": "Ethiopian"
+		"cuisineNameEn": "Ethiopian",
+		"cuisineNameGr": "Ethiopian"
 	},
 	{
 		"cuisineId": 17,
-		"cuisineName": "German"
+		"cuisineNameEn": "German",
+		"cuisineNameGr": "German"
 	},
 	{
 		"cuisineId": 18,
-		"cuisineName": "Russian"
+		"cuisineNameEn": "Russian",
+		"cuisineNameGr": "Russian"
 	},
 	{
 		"cuisineId": 19,
-		"cuisineName": "American"
+		"cuisineNameEn": "American",
+		"cuisineNameGr": "Αμερικάνικη"
 	},
 	{
 		"cuisineId": 20,
-		"cuisineName": "Caribbean"
+		"cuisineNameEn": "Caribbean",
+		"cuisineNameGr": "Caribbean"
 	},
 	{
 		"cuisineId": 21,
-		"cuisineName": "Persian"
+		"cuisineNameEn": "Persian",
+		"cuisineNameGr": "Persian"
 	},
 	{
 		"cuisineId": 22,
-		"cuisineName": "Indonesian"
+		"cuisineNameEn": "Indonesian",
+		"cuisineNameGr": "Indonesian"
 	},
 	{
 		"cuisineId": 23,
-		"cuisineName": "Filipino"
+		"cuisineNameEn": "Filipino",
+		"cuisineNameGr": "Filipino"
 	},
 	{
 		"cuisineId": 24,
-		"cuisineName": "Argentinian"
+		"cuisineNameEn": "Argentinian",
+		"cuisineNameGr": "Argentinian"
 	},
 	{
 		"cuisineId": 25,
-		"cuisineName": "Hungarian"
+		"cuisineNameEn": "Hungarian",
+		"cuisineNameGr": "Ουγγρική"
 	},
 	{
 		"cuisineId": 26,
-		"cuisineName": "Swedish"
+		"cuisineNameEn": "Swedish",
+		"cuisineNameGr": "Swedish"
 	},
 	{
 		"cuisineId": 27,
-		"cuisineName": "Portuguese"
+		"cuisineNameEn": "Portuguese",
+		"cuisineNameGr": "Portuguese"
 	},
 	{
 		"cuisineId": 28,
-		"cuisineName": "Malaysian"
+		"cuisineNameEn": "Malaysian",
+		"cuisineNameGr": "Malaysian"
 	},
 	{
 		"cuisineId": 29,
-		"cuisineName": "Polish"
+		"cuisineNameEn": "Polish",
+		"cuisineNameGr": "Polish"
 	},
 	{
 		"cuisineId": 30,
-		"cuisineName": "African"
+		"cuisineNameEn": "African",
+		"cuisineNameGr": "African"
 	},
 	{
 		"cuisineId": 31,
-		"cuisineName": "Cuban"
+		"cuisineNameEn": "Cuban",
+		"cuisineNameGr": "Cuban"
 	},
 	{
 		"cuisineId": 32,
-		"cuisineName": "Colombian"
+		"cuisineNameEn": "Colombian",
+		"cuisineNameGr": "Colombian"
 	},
 	{
 		"cuisineId": 33,
-		"cuisineName": "Venezuelan"
+		"cuisineNameEn": "Venezuelan",
+		"cuisineNameGr": "Venezuelan"
 	},
 	{
 		"cuisineId": 34,
-		"cuisineName": "Peruvian"
+		"cuisineNameEn": "Peruvian",
+		"cuisineNameGr": "Peruvian"
 	},
 	{
 		"cuisineId": 35,
-		"cuisineName": "Nicaraguan"
+		"cuisineNameEn": "Nicaraguan",
+		"cuisineNameGr": "Nicaraguan"
 	},
 	{
 		"cuisineId": 36,
-		"cuisineName": "Jamaican"
+		"cuisineNameEn": "Jamaican",
+		"cuisineNameGr": "Jamaican"
 	},
 	{
 		"cuisineId": 37,
-		"cuisineName": "Cypriot"
+		"cuisineNameEn": "Cypriot",
+		"cuisineNameGr": "Cypriot"
 	},
 	{
 		"cuisineId": 38,
-		"cuisineName": "Czech"
+		"cuisineNameEn": "Czech",
+		"cuisineNameGr": "Czech"
 	},
 	{
 		"cuisineId": 39,
-		"cuisineName": "Irish"
+		"cuisineNameEn": "Irish",
+		"cuisineNameGr": "Irish"
 	},
 	{
 		"cuisineId": 40,
-		"cuisineName": "Slovakian"
+		"cuisineNameEn": "Slovakian",
+		"cuisineNameGr": "Slovakian"
 	},
 	{
 		"cuisineId": 41,
-		"cuisineName": "Romanian"
+		"cuisineNameEn": "Romanian",
+		"cuisineNameGr": "Romanian"
 	},
 	{
 		"cuisineId": 42,
-		"cuisineName": "Ukrainian"
+		"cuisineNameEn": "Ukrainian",
+		"cuisineNameGr": "Ukrainian"
+	},
+	{
+		"cuisineId": 43,
+		"cuisineNameEn": "Asian",
+		"cuisineNameGr": "Ασιατική"
+	},
+	{
+		"cuisineId": 44,
+		"cuisineNameEn": "British",
+		"cuisineNameGr": "Βρετανική"
 	}
 ]

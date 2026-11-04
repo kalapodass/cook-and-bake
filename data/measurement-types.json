@@ -1,0 +1,52 @@
+[
+	{
+		"measurementTypeId": 9,
+		"measurementTypeDescEn": "piece",
+		"measurementTypeDescGr": "τεμάχιο"
+	},
+	{
+		"measurementTypeId": 10,
+		"measurementTypeDescEn": "cup",
+		"measurementTypeDescGr": "φλιτζάνι"
+	},
+	{
+		"measurementTypeId": 11,
+		"measurementTypeDescEn": "tablespoon",
+		"measurementTypeDescGr": "κουταλιά της σούπας"
+	},
+	{
+		"measurementTypeId": 12,
+		"measurementTypeDescEn": "kg",
+		"measurementTypeDescGr": "κιλό"
+	},
+	{
+		"measurementTypeId": 13,
+		"measurementTypeDescEn": "cloves",
+		"measurementTypeDescGr": "σκελίδες"
+	},
+	{
+		"measurementTypeId": 14,
+		"measurementTypeDescEn": "grams",
+		"measurementTypeDescGr": "γραμμάρια"
+	},
+	{
+		"measurementTypeId": 15,
+		"measurementTypeDescEn": "ml",
+		"measurementTypeDescGr": "ml"
+	},
+	{
+		"measurementTypeId": 16,
+		"measurementTypeDescEn": "teaspoon",
+		"measurementTypeDescGr": "κουταλάκι του γλυκού"
+	},
+	{
+		"measurementTypeId": 17,
+		"measurementTypeDescEn": "to taste",
+		"measurementTypeDescGr": "κατά προτίμηση"
+	},
+	{
+		"measurementTypeId": 18,
+		"measurementTypeDescEn": "bunch",
+		"measurementTypeDescGr": "ματσάκι"
+	}
+]
