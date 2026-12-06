@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { FiFilter, FiSearch } from 'react-icons/fi'; // Import icons
-import { Link } from 'react-router-dom';
+import { Link } from 'react-router';
 import ImageGenerator from '../components/ImageGenerator';
 import RecipeFilters from '../components/RecipeFilters';
 import { useLanguage } from '../context/LanguageContext';
@@ -63,14 +63,14 @@ const RecipeList = () => {
 				filtered = filtered.filter(
 					(recipe) =>
 						recipe.recipeNameEn.toLowerCase().includes(searchLower) ||
-						recipe.recipeNameGr.toLowerCase().includes(searchLower)
+						recipe.recipeNameGr.toLowerCase().includes(searchLower),
 				);
 			}
 
 			setFilteredRecipes(filtered);
 			setCurrentFilters(filters);
 		},
-		[recipes]
+		[recipes],
 	);
 
 	// Handle filter changes from RecipeFilters component
@@ -78,7 +78,7 @@ const RecipeList = () => {
 		(filters: FilterOptions) => {
 			applyFilters(filters, searchTerm);
 		},
-		[applyFilters, searchTerm]
+		[applyFilters, searchTerm],
 	);
 
 	// Handle search input changes
