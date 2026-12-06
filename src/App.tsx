@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Link, Route, Routes } from 'react-router-dom';
+import { Link, Route, Routes } from 'react-router';
 import './App.css';
 import ImageGenerator from './components/ImageGenerator';
 import LanguageToggle from './components/LanguageToggle';

@@ -11,78 +11,56 @@
 		"vegetarian": true,
 		"cuisines": [
 			{
-				"cuisineId": 2,
-				"cuisineNameEn": "American",
-				"cuisineNameGr": "Αμερικάνικη"
+				"cuisineId": 19
 			}
 		],
 		"ingredients": [
 			{
 				"ingredient": {
-					"ingredientId": 11,
-					"ingredientDescEn": "Frozen banana",
-					"ingredientDescGr": "Κατεψυγμένη μπανάνα"
+					"ingredientId": 49
 				},
 				"measurement": {
-					"measurementTypeId": 9,
-					"measurementTypeDescEn": "piece",
-					"measurementTypeDescGr": "τεμάχιο"
+					"measurementTypeId": 9
 				},
 				"quantity": 2,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 12,
-					"ingredientDescEn": "Almond milk",
-					"ingredientDescGr": "Γάλα αμυγδάλου"
+					"ingredientId": 103
 				},
 				"measurement": {
-					"measurementTypeId": 10,
-					"measurementTypeDescEn": "cup",
-					"measurementTypeDescGr": "φλιτζάνι"
+					"measurementTypeId": 10
 				},
 				"quantity": 1.5,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 13,
-					"ingredientDescEn": "Cocoa powder",
-					"ingredientDescGr": "Σκόνη κακάο"
+					"ingredientId": 10
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 2,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 14,
-					"ingredientDescEn": "Maple syrup",
-					"ingredientDescGr": "Σιρόπι σφενδάμου"
+					"ingredientId": 19
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 1,
 				"optional": true
 			},
 			{
 				"ingredient": {
-					"ingredientId": 15,
-					"ingredientDescEn": "Peanut butter",
-					"ingredientDescGr": "Φυστικοβούτυρο"
+					"ingredientId": 25
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 1,
 				"optional": true
@@ -141,7 +119,9 @@
 				"tagGr": "μπανάνα"
 			}
 		],
-		"images": ["https://example.com/images/chocolate-banana-smoothie.jpg"],
+		"images": [
+			"https://example.com/images/chocolate-banana-smoothie.jpg"
+		],
 		"createdAt": "2025-03-24T14:30:00Z",
 		"updatedAt": "2025-03-24T14:30:00Z"
 	},
@@ -157,36 +137,26 @@
 		"vegetarian": true,
 		"cuisines": [
 			{
-				"cuisineId": 3,
-				"cuisineNameEn": "Asian",
-				"cuisineNameGr": "Ασιατική"
+				"cuisineId": 43
 			}
 		],
 		"ingredients": [
 			{
 				"ingredient": {
-					"ingredientId": 16,
-					"ingredientDescEn": "Jasmine Rice",
-					"ingredientDescGr": "Ρύζι Γιασεμιού"
+					"ingredientId": 54
 				},
 				"measurement": {
-					"measurementTypeId": 10,
-					"measurementTypeDescEn": "cup",
-					"measurementTypeDescGr": "φλιτζάνι"
+					"measurementTypeId": 10
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 17,
-					"ingredientDescEn": "Water or Broth",
-					"ingredientDescGr": "Νερό ή Ζωμός"
+					"ingredientId": 99
 				},
 				"measurement": {
-					"measurementTypeId": 10,
-					"measurementTypeDescEn": "cup",
-					"measurementTypeDescGr": "φλιτζάνι"
+					"measurementTypeId": 10
 				},
 				"quantity": 1,
 				"optional": false
@@ -271,7 +241,9 @@
 				"tagGr": "ninja foodi"
 			}
 		],
-		"images": ["https://example.com/images/jasmine-rice.jpg"],
+		"images": [
+			"https://example.com/images/jasmine-rice.jpg"
+		],
 		"createdAt": "2023-08-10T12:00:00Z",
 		"updatedAt": "2023-08-10T12:00:00Z"
 	},
@@ -287,162 +259,116 @@
 		"vegetarian": false,
 		"cuisines": [
 			{
-				"cuisineId": 4,
-				"cuisineNameEn": "Greek",
-				"cuisineNameGr": "Ελληνική"
+				"cuisineId": 8
 			}
 		],
 		"ingredients": [
 			{
 				"ingredient": {
-					"ingredientId": 18,
-					"ingredientDescEn": "Octopus",
-					"ingredientDescGr": "Χταπόδι"
+					"ingredientId": 104
 				},
 				"measurement": {
-					"measurementTypeId": 12,
-					"measurementTypeDescEn": "kg",
-					"measurementTypeDescGr": "κιλό"
+					"measurementTypeId": 12
 				},
 				"quantity": 1.5,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 19,
-					"ingredientDescEn": "Medium onions",
-					"ingredientDescGr": "Μεσαία κρεμμύδια"
+					"ingredientId": 42
 				},
 				"measurement": {
-					"measurementTypeId": 9,
-					"measurementTypeDescEn": "piece",
-					"measurementTypeDescGr": "τεμάχιο"
+					"measurementTypeId": 9
 				},
 				"quantity": 2,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 20,
-					"ingredientDescEn": "Garlic",
-					"ingredientDescGr": "Σκόρδο"
+					"ingredientId": 43
 				},
 				"measurement": {
-					"measurementTypeId": 13,
-					"measurementTypeDescEn": "cloves",
-					"measurementTypeDescGr": "σκελίδες"
+					"measurementTypeId": 13
 				},
 				"quantity": 3,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 21,
-					"ingredientDescEn": "Tomato paste",
-					"ingredientDescGr": "Πελτές ντομάτας"
+					"ingredientId": 84
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 22,
-					"ingredientDescEn": "Bay leaves",
-					"ingredientDescGr": "Φύλλα δάφνης"
+					"ingredientId": 105
 				},
 				"measurement": {
-					"measurementTypeId": 9,
-					"measurementTypeDescEn": "piece",
-					"measurementTypeDescGr": "τεμάχιο"
+					"measurementTypeId": 9
 				},
 				"quantity": 2,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 23,
-					"ingredientDescEn": "Thyme",
-					"ingredientDescGr": "Θυμάρι"
+					"ingredientId": 106
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 24,
-					"ingredientDescEn": "Olive oil",
-					"ingredientDescGr": "Ελαιόλαδο"
+					"ingredientId": 14
 				},
 				"measurement": {
-					"measurementTypeId": 14,
-					"measurementTypeDescEn": "grams",
-					"measurementTypeDescGr": "γραμμάρια"
+					"measurementTypeId": 14
 				},
 				"quantity": 120,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 25,
-					"ingredientDescEn": "White wine",
-					"ingredientDescGr": "Λευκό κρασί"
+					"ingredientId": 107
 				},
 				"measurement": {
-					"measurementTypeId": 15,
-					"measurementTypeDescEn": "ml",
-					"measurementTypeDescGr": "ml"
+					"measurementTypeId": 15
 				},
 				"quantity": 150,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 26,
-					"ingredientDescEn": "Sweet white wine",
-					"ingredientDescGr": "Γλυκό λευκό κρασί"
+					"ingredientId": 108
 				},
 				"measurement": {
-					"measurementTypeId": 15,
-					"measurementTypeDescEn": "ml",
-					"measurementTypeDescGr": "ml"
+					"measurementTypeId": 15
 				},
 				"quantity": 100,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 27,
-					"ingredientDescEn": "Salt",
-					"ingredientDescGr": "Αλάτι"
+					"ingredientId": 3
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 0.5,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 28,
-					"ingredientDescEn": "Pepper",
-					"ingredientDescGr": "Πιπέρι"
+					"ingredientId": 70
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 0.5,
 				"optional": false
@@ -515,7 +441,9 @@
 				"tagGr": "κυρίως πιάτο"
 			}
 		],
-		"images": ["https://example.com/images/wine-braised-octopus.jpg"],
+		"images": [
+			"https://example.com/images/wine-braised-octopus.jpg"
+		],
 		"createdAt": "2023-08-15T14:00:00Z",
 		"updatedAt": "2023-08-15T14:00:00Z"
 	},
@@ -531,134 +459,96 @@
 		"vegetarian": true,
 		"cuisines": [
 			{
-				"cuisineId": 5,
-				"cuisineNameEn": "Chinese",
-				"cuisineNameGr": "Κινέζικη"
+				"cuisineId": 4
 			}
 		],
 		"ingredients": [
 			{
 				"ingredient": {
-					"ingredientId": 29,
-					"ingredientDescEn": "White rice, cooked and chilled",
-					"ingredientDescGr": "Λευκό ρύζι, μαγειρεμένο και κρύο"
+					"ingredientId": 54
 				},
 				"measurement": {
-					"measurementTypeId": 10,
-					"measurementTypeDescEn": "cup",
-					"measurementTypeDescGr": "φλιτζάνι"
+					"measurementTypeId": 10
 				},
 				"quantity": 4,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 30,
-					"ingredientDescEn": "Eggs",
-					"ingredientDescGr": "Αυγά"
+					"ingredientId": 5
 				},
 				"measurement": {
-					"measurementTypeId": 9,
-					"measurementTypeDescEn": "piece",
-					"measurementTypeDescGr": "τεμάχιο"
+					"measurementTypeId": 9
 				},
 				"quantity": 2,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 31,
-					"ingredientDescEn": "Spring Onion",
-					"ingredientDescGr": "Φρέσκο κρεμμυδάκι"
+					"ingredientId": 109
 				},
 				"measurement": {
-					"measurementTypeId": 9,
-					"measurementTypeDescEn": "piece",
-					"measurementTypeDescGr": "τεμάχιο"
+					"measurementTypeId": 9
 				},
 				"quantity": 3,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 32,
-					"ingredientDescEn": "Peas",
-					"ingredientDescGr": "Αρακάς"
+					"ingredientId": 110
 				},
 				"measurement": {
-					"measurementTypeId": 10,
-					"measurementTypeDescEn": "cup",
-					"measurementTypeDescGr": "φλιτζάνι"
+					"measurementTypeId": 10
 				},
 				"quantity": 0.5,
 				"optional": true
 			},
 			{
 				"ingredient": {
-					"ingredientId": 33,
-					"ingredientDescEn": "Garlic",
-					"ingredientDescGr": "Σκόρδο"
+					"ingredientId": 43
 				},
 				"measurement": {
-					"measurementTypeId": 13,
-					"measurementTypeDescEn": "cloves",
-					"measurementTypeDescGr": "σκελίδες"
+					"measurementTypeId": 13
 				},
 				"quantity": 2,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 34,
-					"ingredientDescEn": "Light soy sauce",
-					"ingredientDescGr": "Ελαφριά σάλτσα σόγιας"
+					"ingredientId": 63
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 2,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 35,
-					"ingredientDescEn": "Sesame oil",
-					"ingredientDescGr": "Λάδι σουσαμιού"
+					"ingredientId": 111
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 36,
-					"ingredientDescEn": "White pepper",
-					"ingredientDescGr": "Λευκό πιπέρι"
+					"ingredientId": 112
 				},
 				"measurement": {
-					"measurementTypeId": 16,
-					"measurementTypeDescEn": "teaspoon",
-					"measurementTypeDescGr": "κουταλάκι του γλυκού"
+					"measurementTypeId": 16
 				},
 				"quantity": 0.5,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 37,
-					"ingredientDescEn": "Neutral cooking oil",
-					"ingredientDescGr": "Ουδέτερο μαγειρικό λάδι"
+					"ingredientId": 113
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 2,
 				"optional": false
@@ -757,7 +647,9 @@
 				"tagGr": "βραδινό"
 			}
 		],
-		"images": ["https://example.com/images/egg-fried-rice.jpg"],
+		"images": [
+			"https://example.com/images/egg-fried-rice.jpg"
+		],
 		"createdAt": "2023-08-20T16:00:00Z",
 		"updatedAt": "2023-08-20T16:00:00Z"
 	},
@@ -773,120 +665,86 @@
 		"vegetarian": true,
 		"cuisines": [
 			{
-				"cuisineId": 4,
-				"cuisineNameEn": "Greek",
-				"cuisineNameGr": "Ελληνική"
+				"cuisineId": 8
 			}
 		],
 		"ingredients": [
 			{
 				"ingredient": {
-					"ingredientId": 40,
-					"ingredientDescEn": "Ripe tomatoes",
-					"ingredientDescGr": "Ντομάτες ώριμες"
+					"ingredientId": 40
 				},
 				"measurement": {
-					"measurementTypeId": 14,
-					"measurementTypeDescEn": "grams",
-					"measurementTypeDescGr": "γραμμάρια"
+					"measurementTypeId": 14
 				},
 				"quantity": 400,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 14,
-					"ingredientDescEn": "Olive oil",
-					"ingredientDescGr": "Ελαιόλαδο"
+					"ingredientId": 14
 				},
 				"measurement": {
-					"measurementTypeId": 14,
-					"measurementTypeDescEn": "grams",
-					"measurementTypeDescGr": "γραμμάρια"
+					"measurementTypeId": 14
 				},
 				"quantity": 50,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 42,
-					"ingredientDescEn": "Onion",
-					"ingredientDescGr": "Κρεμμύδι"
+					"ingredientId": 42
 				},
 				"measurement": {
-					"measurementTypeId": 9,
-					"measurementTypeDescEn": "piece",
-					"measurementTypeDescGr": "τεμάχιο"
+					"measurementTypeId": 9
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 67,
-					"ingredientDescEn": "Orzo pasta",
-					"ingredientDescGr": "Κριθαράκι"
+					"ingredientId": 67
 				},
 				"measurement": {
-					"measurementTypeId": 14,
-					"measurementTypeDescEn": "grams",
-					"measurementTypeDescGr": "γραμμάρια"
+					"measurementTypeId": 14
 				},
 				"quantity": 300,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 68,
-					"ingredientDescEn": "Hot water",
-					"ingredientDescGr": "Ζεστό νερό"
+					"ingredientId": 68
 				},
 				"measurement": {
-					"measurementTypeId": 14,
-					"measurementTypeDescEn": "grams",
-					"measurementTypeDescGr": "γραμμάρια"
+					"measurementTypeId": 14
 				},
 				"quantity": 450,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 69,
-					"ingredientDescEn": "Thermomix vegetable stock",
-					"ingredientDescGr": "Ζωμός λαχανικών Thermomix"
+					"ingredientId": 69
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 3,
-					"ingredientDescEn": "Salt",
-					"ingredientDescGr": "Αλάτι"
+					"ingredientId": 3
 				},
 				"measurement": {
-					"measurementTypeId": 16,
-					"measurementTypeDescEn": "teaspoon",
-					"measurementTypeDescGr": "κουταλάκι του γλυκού"
+					"measurementTypeId": 16
 				},
 				"quantity": 0.5,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 70,
-					"ingredientDescEn": "Pepper",
-					"ingredientDescGr": "Πιπέρι"
+					"ingredientId": 70
 				},
 				"measurement": {
-					"measurementTypeId": 17,
-					"measurementTypeDescEn": "to taste",
-					"measurementTypeDescGr": "κατά προτίμηση"
+					"measurementTypeId": 17
 				},
 				"quantity": 1,
 				"optional": false
@@ -957,7 +815,9 @@
 				"tagGr": "εύκολο"
 			}
 		],
-		"images": ["https://example.com/images/tomato-orzo-thermomix.jpg"],
+		"images": [
+			"https://example.com/images/tomato-orzo-thermomix.jpg"
+		],
 		"createdAt": "2023-10-18T14:00:00Z",
 		"updatedAt": "2023-10-18T14:00:00Z"
 	},
@@ -973,77 +833,56 @@
 		"vegetarian": true,
 		"cuisines": [
 			{
-				"cuisineId": 6,
-				"cuisineNameEn": "British",
-				"cuisineNameGr": "Βρετανική"
+				"cuisineId": 44
 			}
 		],
 		"ingredients": [
 			{
 				"ingredient": {
-					"ingredientId": 41,
-					"ingredientDescEn": "Potatoes",
-					"ingredientDescGr": "Πατάτες"
+					"ingredientId": 41
 				},
 				"measurement": {
-					"measurementTypeId": 14,
-					"measurementTypeDescEn": "grams",
-					"measurementTypeDescGr": "γραμμάρια"
+					"measurementTypeId": 14
 				},
 				"quantity": 750,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 68,
-					"ingredientDescEn": "Hot water",
-					"ingredientDescGr": "Ζεστό νερό"
+					"ingredientId": 68
 				},
 				"measurement": {
-					"measurementTypeId": 15,
-					"measurementTypeDescEn": "ml",
-					"measurementTypeDescGr": "ml"
+					"measurementTypeId": 15
 				},
 				"quantity": 500,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientDescEn": "Olive oil or cooking fat",
-					"ingredientDescGr": "Ελαιόλαδο ή μαγειρικό λίπος"
+					"ingredientId": 14
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 2,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 3,
-					"ingredientDescEn": "Salt",
-					"ingredientDescGr": "Αλάτι"
+					"ingredientId": 3
 				},
 				"measurement": {
-					"measurementTypeId": 17,
-					"measurementTypeDescEn": "to taste",
-					"measurementTypeDescGr": "κατά προτίμηση"
+					"measurementTypeId": 17
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 70,
-					"ingredientDescEn": "Pepper",
-					"ingredientDescGr": "Πιπέρι"
+					"ingredientId": 70
 				},
 				"measurement": {
-					"measurementTypeId": 17,
-					"measurementTypeDescEn": "to taste",
-					"measurementTypeDescGr": "κατά προτίμηση"
+					"measurementTypeId": 17
 				},
 				"quantity": 1,
 				"optional": false
@@ -1120,7 +959,9 @@
 				"tagGr": "χύτρα ταχύτητας"
 			}
 		],
-		"images": ["https://example.com/images/ninja-foodi-roast-potatoes.jpg"],
+		"images": [
+			"https://example.com/images/ninja-foodi-roast-potatoes.jpg"
+		],
 		"createdAt": "2023-11-01T12:00:00Z",
 		"updatedAt": "2023-11-01T12:00:00Z"
 	},
@@ -1136,148 +977,106 @@
 		"vegetarian": false,
 		"cuisines": [
 			{
-				"cuisineId": 2,
-				"cuisineNameEn": "American",
-				"cuisineNameGr": "Αμερικάνικη"
+				"cuisineId": 19
 			}
 		],
 		"ingredients": [
 			{
 				"ingredient": {
-					"ingredientId": 71,
-					"ingredientDescEn": "Pork butt",
-					"ingredientDescGr": "Χοιρινή σπάλα"
+					"ingredientId": 71
 				},
 				"measurement": {
-					"measurementTypeId": 12,
-					"measurementTypeDescEn": "kg",
-					"measurementTypeDescGr": "κιλό"
+					"measurementTypeId": 12
 				},
 				"quantity": 3,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 68,
-					"ingredientDescEn": "Hot water",
-					"ingredientDescGr": "Ζεστό νερό"
+					"ingredientId": 68
 				},
 				"measurement": {
-					"measurementTypeId": 15,
-					"measurementTypeDescEn": "ml",
-					"measurementTypeDescGr": "ml"
+					"measurementTypeId": 15
 				},
 				"quantity": 250,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 72,
-					"ingredientDescEn": "Smoked paprika",
-					"ingredientDescGr": "Καπνιστή πάπρικα"
+					"ingredientId": 114
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 2,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 3,
-					"ingredientDescEn": "Salt",
-					"ingredientDescGr": "Αλάτι"
+					"ingredientId": 3
 				},
 				"measurement": {
-					"measurementTypeId": 16,
-					"measurementTypeDescEn": "teaspoon",
-					"measurementTypeDescGr": "κουταλάκι του γλυκού"
+					"measurementTypeId": 16
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 73,
-					"ingredientDescEn": "Turmeric",
-					"ingredientDescGr": "Κουρκουμάς"
+					"ingredientId": 115
 				},
 				"measurement": {
-					"measurementTypeId": 16,
-					"measurementTypeDescEn": "teaspoon",
-					"measurementTypeDescGr": "κουταλάκι του γλυκού"
+					"measurementTypeId": 16
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 74,
-					"ingredientDescEn": "Celery salt",
-					"ingredientDescGr": "Αλάτι σέλινου"
+					"ingredientId": 116
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 75,
-					"ingredientDescEn": "Garlic powder",
-					"ingredientDescGr": "Σκόνη σκόρδου"
+					"ingredientId": 93
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 0.5,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 76,
-					"ingredientDescEn": "Chinese 5 spice",
-					"ingredientDescGr": "Κινέζικο μείγμα 5 μπαχαρικών"
+					"ingredientId": 117
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 77,
-					"ingredientDescEn": "Chilli powder",
-					"ingredientDescGr": "Σκόνη τσίλι"
+					"ingredientId": 118
 				},
 				"measurement": {
-					"measurementTypeId": 16,
-					"measurementTypeDescEn": "teaspoon",
-					"measurementTypeDescGr": "κουταλάκι του γλυκού"
+					"measurementTypeId": 16
 				},
 				"quantity": 0.25,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 18,
-					"ingredientDescEn": "Brown Sugar",
-					"ingredientDescGr": "Καστανή Ζάχαρη"
+					"ingredientId": 18
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 1,
 				"optional": false
@@ -1396,7 +1195,9 @@
 				"tagGr": "ninja foodi"
 			}
 		],
-		"images": ["https://example.com/images/pulled-pork.jpg"],
+		"images": [
+			"https://example.com/images/pulled-pork.jpg"
+		],
 		"createdAt": "2023-11-29T12:00:00Z",
 		"updatedAt": "2023-11-29T12:00:00Z"
 	},
@@ -1412,92 +1213,66 @@
 		"vegetarian": false,
 		"cuisines": [
 			{
-				"cuisineId": 4,
-				"cuisineNameEn": "Greek",
-				"cuisineNameGr": "Ελληνική"
+				"cuisineId": 8
 			}
 		],
 		"ingredients": [
 			{
 				"ingredient": {
-					"ingredientId": 78,
-					"ingredientDescEn": "Pork neck",
-					"ingredientDescGr": "Χοιρινός λαιμός"
+					"ingredientId": 78
 				},
 				"measurement": {
-					"measurementTypeId": 14,
-					"measurementTypeDescEn": "grams",
-					"measurementTypeDescGr": "γραμμάρια"
+					"measurementTypeId": 14
 				},
 				"quantity": 2000,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 14,
-					"ingredientDescEn": "Olive oil",
-					"ingredientDescGr": "Ελαιόλαδο"
+					"ingredientId": 14
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 2,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 79,
-					"ingredientDescEn": "Red wine",
-					"ingredientDescGr": "Κόκκινο κρασί"
+					"ingredientId": 79
 				},
 				"measurement": {
-					"measurementTypeId": 14,
-					"measurementTypeDescEn": "grams",
-					"measurementTypeDescGr": "γραμμάρια"
+					"measurementTypeId": 14
 				},
 				"quantity": 300,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 80,
-					"ingredientDescEn": "Coriander seeds",
-					"ingredientDescGr": "Κόλιανδρο, σε σπόρους"
+					"ingredientId": 80
 				},
 				"measurement": {
-					"measurementTypeId": 16,
-					"measurementTypeDescEn": "teaspoon",
-					"measurementTypeDescGr": "κουταλάκι του γλυκού"
+					"measurementTypeId": 16
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 3,
-					"ingredientDescEn": "Salt",
-					"ingredientDescGr": "Αλάτι"
+					"ingredientId": 3
 				},
 				"measurement": {
-					"measurementTypeId": 17,
-					"measurementTypeDescEn": "to taste",
-					"measurementTypeDescGr": "κατά προτίμηση"
+					"measurementTypeId": 17
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 70,
-					"ingredientDescEn": "Pepper",
-					"ingredientDescGr": "Πιπέρι"
+					"ingredientId": 70
 				},
 				"measurement": {
-					"measurementTypeId": 17,
-					"measurementTypeDescEn": "to taste",
-					"measurementTypeDescGr": "κατά προτίμηση"
+					"measurementTypeId": 17
 				},
 				"quantity": 1,
 				"optional": false
@@ -1564,7 +1339,9 @@
 				"tagGr": "κυρίως πιάτο"
 			}
 		],
-		"images": ["https://example.com/images/marinated-pork-red-wine.jpg"],
+		"images": [
+			"https://example.com/images/marinated-pork-red-wine.jpg"
+		],
 		"createdAt": "2024-04-01T14:00:00Z",
 		"updatedAt": "2024-04-01T14:00:00Z"
 	},
@@ -1580,190 +1357,136 @@
 		"vegetarian": true,
 		"cuisines": [
 			{
-				"cuisineId": 4,
-				"cuisineNameEn": "Greek",
-				"cuisineNameGr": "Ελληνική"
+				"cuisineId": 8
 			}
 		],
 		"ingredients": [
 			{
 				"ingredient": {
-					"ingredientId": 81,
-					"ingredientDescEn": "Giant Beans",
-					"ingredientDescGr": "Φασόλια Γίγαντες"
+					"ingredientId": 81
 				},
 				"measurement": {
-					"measurementTypeId": 10,
-					"measurementTypeDescEn": "cup",
-					"measurementTypeDescGr": "φλιτζάνι"
+					"measurementTypeId": 10
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 68,
-					"ingredientDescEn": "Water",
-					"ingredientDescGr": "Νερό"
+					"ingredientId": 99
 				},
 				"measurement": {
-					"measurementTypeId": 10,
-					"measurementTypeDescEn": "cup",
-					"measurementTypeDescGr": "φλιτζάνι"
+					"measurementTypeId": 10
 				},
 				"quantity": 2,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 14,
-					"ingredientDescEn": "Olive oil",
-					"ingredientDescGr": "Ελαιόλαδο"
+					"ingredientId": 14
 				},
 				"measurement": {
-					"measurementTypeId": 10,
-					"measurementTypeDescEn": "cup",
-					"measurementTypeDescGr": "φλιτζάνι"
+					"measurementTypeId": 10
 				},
 				"quantity": 0.5,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 82,
-					"ingredientDescEn": "Stock cube",
-					"ingredientDescGr": "Κύβος Magi"
+					"ingredientId": 82
 				},
 				"measurement": {
-					"measurementTypeId": 9,
-					"measurementTypeDescEn": "piece",
-					"measurementTypeDescGr": "τεμάχιο"
+					"measurementTypeId": 9
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 42,
-					"ingredientDescEn": "Onion, finely chopped",
-					"ingredientDescGr": "Κρεμμύδι, ψιλοκομμένο"
+					"ingredientId": 42
 				},
 				"measurement": {
-					"measurementTypeId": 9,
-					"measurementTypeDescEn": "piece",
-					"measurementTypeDescGr": "τεμάχιο"
+					"measurementTypeId": 9
 				},
 				"quantity": 0.5,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 37,
-					"ingredientDescEn": "Carrot",
-					"ingredientDescGr": "Καρότο"
+					"ingredientId": 37
 				},
 				"measurement": {
-					"measurementTypeId": 9,
-					"measurementTypeDescEn": "piece",
-					"measurementTypeDescGr": "τεμάχιο"
+					"measurementTypeId": 9
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 83,
-					"ingredientDescEn": "Celery",
-					"ingredientDescGr": "Σέλινο"
+					"ingredientId": 83
 				},
 				"measurement": {
-					"measurementTypeId": 9,
-					"measurementTypeDescEn": "piece",
-					"measurementTypeDescGr": "τεμάχιο"
+					"measurementTypeId": 9
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 40,
-					"ingredientDescEn": "Tomato, chopped",
-					"ingredientDescGr": "Ντομάτα, ψιλοκομμένη"
+					"ingredientId": 40
 				},
 				"measurement": {
-					"measurementTypeId": 9,
-					"measurementTypeDescEn": "piece",
-					"measurementTypeDescGr": "τεμάχιο"
+					"measurementTypeId": 9
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 84,
-					"ingredientDescEn": "Tomato paste",
-					"ingredientDescGr": "Πελτές ντομάτας"
+					"ingredientId": 84
 				},
 				"measurement": {
-					"measurementTypeId": 16,
-					"measurementTypeDescEn": "teaspoon",
-					"measurementTypeDescGr": "κουταλάκι του γλυκού"
+					"measurementTypeId": 16
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 85,
-					"ingredientDescEn": "Passata",
-					"ingredientDescGr": "Πούμαρο"
+					"ingredientId": 85
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 2,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 2,
-					"ingredientDescEn": "Sugar",
-					"ingredientDescGr": "Ζάχαρη"
+					"ingredientId": 2
 				},
 				"measurement": {
-					"measurementTypeId": 16,
-					"measurementTypeDescEn": "teaspoon",
-					"measurementTypeDescGr": "κουταλάκι του γλυκού"
+					"measurementTypeId": 16
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 68,
-					"ingredientDescEn": "Bean cooking water",
-					"ingredientDescGr": "Νερό από το βράσιμο των φασολιών"
+					"ingredientId": 99
 				},
 				"measurement": {
-					"measurementTypeId": 10,
-					"measurementTypeDescEn": "cup",
-					"measurementTypeDescGr": "φλιτζάνι"
+					"measurementTypeId": 10
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 68,
-					"ingredientDescEn": "Additional water",
-					"ingredientDescGr": "Επιπλέον νερό"
+					"ingredientId": 99
 				},
 				"measurement": {
-					"measurementTypeId": 10,
-					"measurementTypeDescEn": "cup",
-					"measurementTypeDescGr": "φλιτζάνι"
+					"measurementTypeId": 10
 				},
 				"quantity": 1,
 				"optional": false
@@ -1850,7 +1573,9 @@
 				"tagGr": "ψητό"
 			}
 		],
-		"images": ["https://example.com/images/giant-beans.jpg"],
+		"images": [
+			"https://example.com/images/giant-beans.jpg"
+		],
 		"createdAt": "2024-05-01T14:00:00Z",
 		"updatedAt": "2024-05-01T14:00:00Z"
 	},
@@ -1866,190 +1591,136 @@
 		"vegetarian": true,
 		"cuisines": [
 			{
-				"cuisineId": 1,
-				"cuisineNameEn": "Italian",
-				"cuisineNameGr": "Ιταλική"
+				"cuisineId": 1
 			}
 		],
 		"ingredients": [
 			{
 				"ingredient": {
-					"ingredientId": 86,
-					"ingredientDescEn": "Rigatoni pasta or penne",
-					"ingredientDescGr": "Ζυμαρικά ριγκατόνι ή πένες"
+					"ingredientId": 55
 				},
 				"measurement": {
-					"measurementTypeId": 14,
-					"measurementTypeDescEn": "grams",
-					"measurementTypeDescGr": "γραμμάρια"
+					"measurementTypeId": 14
 				},
 				"quantity": 170,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 14,
-					"ingredientDescEn": "Extra virgin olive oil",
-					"ingredientDescGr": "Έξτρα παρθένο ελαιόλαδο"
+					"ingredientId": 14
 				},
 				"measurement": {
-					"measurementTypeId": 15,
-					"measurementTypeDescEn": "ml",
-					"measurementTypeDescGr": "ml"
+					"measurementTypeId": 15
 				},
 				"quantity": 120,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 43,
-					"ingredientDescEn": "Fresh garlic, finely minced",
-					"ingredientDescGr": "Φρέσκο σκόρδο, ψιλοκομμένο"
+					"ingredientId": 43
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 84,
-					"ingredientDescEn": "Tomato paste",
-					"ingredientDescGr": "Πελτές ντομάτας"
+					"ingredientId": 84
 				},
 				"measurement": {
-					"measurementTypeId": 15,
-					"measurementTypeDescEn": "ml",
-					"measurementTypeDescGr": "ml"
+					"measurementTypeId": 15
 				},
 				"quantity": 160,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 87,
-					"ingredientDescEn": "Heavy cream",
-					"ingredientDescGr": "Κρέμα γάλακτος"
+					"ingredientId": 119
 				},
 				"measurement": {
-					"measurementTypeId": 15,
-					"measurementTypeDescEn": "ml",
-					"measurementTypeDescGr": "ml"
+					"measurementTypeId": 15
 				},
 				"quantity": 320,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 88,
-					"ingredientDescEn": "Red pepper flakes",
-					"ingredientDescGr": "Νιφάδες κόκκινου πιπεριού"
+					"ingredientId": 120
 				},
 				"measurement": {
-					"measurementTypeId": 16,
-					"measurementTypeDescEn": "teaspoon",
-					"measurementTypeDescGr": "κουταλάκι του γλυκού"
+					"measurementTypeId": 16
 				},
 				"quantity": 2,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 89,
-					"ingredientDescEn": "Dried basil",
-					"ingredientDescGr": "Αποξηραμένος βασιλικός"
+					"ingredientId": 121
 				},
 				"measurement": {
-					"measurementTypeId": 16,
-					"measurementTypeDescEn": "teaspoon",
-					"measurementTypeDescGr": "κουταλάκι του γλυκού"
+					"measurementTypeId": 16
 				},
 				"quantity": 2,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 3,
-					"ingredientDescEn": "Salt",
-					"ingredientDescGr": "Αλάτι"
+					"ingredientId": 3
 				},
 				"measurement": {
-					"measurementTypeId": 17,
-					"measurementTypeDescEn": "to taste",
-					"measurementTypeDescGr": "κατά προτίμηση"
+					"measurementTypeId": 17
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 70,
-					"ingredientDescEn": "Pepper",
-					"ingredientDescGr": "Πιπέρι"
+					"ingredientId": 70
 				},
 				"measurement": {
-					"measurementTypeId": 17,
-					"measurementTypeDescEn": "to taste",
-					"measurementTypeDescGr": "κατά προτίμηση"
+					"measurementTypeId": 17
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 62,
-					"ingredientDescEn": "Freshly grated Parmesan",
-					"ingredientDescGr": "Φρεσκοτριμμένη παρμεζάνα"
+					"ingredientId": 62
 				},
 				"measurement": {
-					"measurementTypeId": 14,
-					"measurementTypeDescEn": "grams",
-					"measurementTypeDescGr": "γραμμάρια"
+					"measurementTypeId": 14
 				},
 				"quantity": 50,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 4,
-					"ingredientDescEn": "Unsalted butter",
-					"ingredientDescGr": "Ανάλατο βούτυρο"
+					"ingredientId": 4
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 2,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 90,
-					"ingredientDescEn": "Pasta water",
-					"ingredientDescGr": "Νερό από τα ζυμαρικά"
+					"ingredientId": 99
 				},
 				"measurement": {
-					"measurementTypeId": 15,
-					"measurementTypeDescEn": "ml",
-					"measurementTypeDescGr": "ml"
+					"measurementTypeId": 15
 				},
 				"quantity": 120,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 91,
-					"ingredientDescEn": "Fresh parsley, finely chopped",
-					"ingredientDescGr": "Φρέσκος μαϊντανός, ψιλοκομμένος"
+					"ingredientId": 88
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 2,
 				"optional": true
@@ -2130,7 +1801,9 @@
 				"tagGr": "βραδινό"
 			}
 		],
-		"images": ["https://example.com/images/creamy-spicy-rigatoni.jpg"],
+		"images": [
+			"https://example.com/images/creamy-spicy-rigatoni.jpg"
+		],
 		"createdAt": "2024-06-01T14:00:00Z",
 		"updatedAt": "2024-06-01T14:00:00Z"
 	},
@@ -2146,78 +1819,56 @@
 		"vegetarian": false,
 		"cuisines": [
 			{
-				"cuisineId": 2,
-				"cuisineNameEn": "American",
-				"cuisineNameGr": "Αμερικάνικη"
+				"cuisineId": 19
 			}
 		],
 		"ingredients": [
 			{
 				"ingredient": {
-					"ingredientId": 92,
-					"ingredientDescEn": "Large shrimp, peeled and deveined",
-					"ingredientDescGr": "Μεγάλες γαρίδες, καθαρισμένες"
+					"ingredientId": 35
 				},
 				"measurement": {
-					"measurementTypeId": 14,
-					"measurementTypeDescEn": "grams",
-					"measurementTypeDescGr": "γραμμάρια"
+					"measurementTypeId": 14
 				},
 				"quantity": 340,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 14,
-					"ingredientDescEn": "Extra-virgin olive oil",
-					"ingredientDescGr": "Έξτρα παρθένο ελαιόλαδο"
+					"ingredientId": 14
 				},
 				"measurement": {
-					"measurementTypeId": 16,
-					"measurementTypeDescEn": "teaspoon",
-					"measurementTypeDescGr": "κουταλάκι του γλυκού"
+					"measurementTypeId": 16
 				},
 				"quantity": 2,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 72,
-					"ingredientDescEn": "Smoked paprika",
-					"ingredientDescGr": "Καπνιστή πάπρικα"
+					"ingredientId": 114
 				},
 				"measurement": {
-					"measurementTypeId": 16,
-					"measurementTypeDescEn": "teaspoon",
-					"measurementTypeDescGr": "κουταλάκι του γλυκού"
+					"measurementTypeId": 16
 				},
 				"quantity": 0.25,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 4,
-					"ingredientDescEn": "Unsalted butter, melted",
-					"ingredientDescGr": "Ανάλατο βούτυρο, λιωμένο"
+					"ingredientId": 4
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 2,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 93,
-					"ingredientDescEn": "Cajun seasoning",
-					"ingredientDescGr": "Μπαχαρικό Καζούν"
+					"ingredientId": 122
 				},
 				"measurement": {
-					"measurementTypeId": 16,
-					"measurementTypeDescEn": "teaspoon",
-					"measurementTypeDescGr": "κουταλάκι του γλυκού"
+					"measurementTypeId": 16
 				},
 				"quantity": 2,
 				"optional": false
@@ -2294,7 +1945,9 @@
 				"tagGr": "χαμηλοί υδατάνθρακες"
 			}
 		],
-		"images": ["https://example.com/images/cajun-shrimp.jpg"],
+		"images": [
+			"https://example.com/images/cajun-shrimp.jpg"
+		],
 		"createdAt": "2024-06-10T14:00:00Z",
 		"updatedAt": "2024-06-10T14:00:00Z"
 	},
@@ -2310,204 +1963,146 @@
 		"vegetarian": false,
 		"cuisines": [
 			{
-				"cuisineId": 1,
-				"cuisineNameEn": "Italian",
-				"cuisineNameGr": "Ιταλική"
+				"cuisineId": 1
 			}
 		],
 		"ingredients": [
 			{
 				"ingredient": {
-					"ingredientId": 31,
-					"ingredientDescEn": "Skinless, boneless chicken breast halves",
-					"ingredientDescGr": "Στήθος κοτόπουλου χωρίς δέρμα και κόκαλο"
+					"ingredientId": 31
 				},
 				"measurement": {
-					"measurementTypeId": 14,
-					"measurementTypeDescEn": "grams",
-					"measurementTypeDescGr": "γραμμάρια"
+					"measurementTypeId": 14
 				},
 				"quantity": 680,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 4,
-					"ingredientDescEn": "Butter",
-					"ingredientDescGr": "Βούτυρο"
+					"ingredientId": 4
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 2,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 43,
-					"ingredientDescEn": "Garlic, minced",
-					"ingredientDescGr": "Σκόρδο, ψιλοκομμένο"
+					"ingredientId": 43
 				},
 				"measurement": {
-					"measurementTypeId": 13,
-					"measurementTypeDescEn": "cloves",
-					"measurementTypeDescGr": "σκελίδες"
+					"measurementTypeId": 13
 				},
 				"quantity": 3,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 94,
-					"ingredientDescEn": "Dried oregano",
-					"ingredientDescGr": "Αποξηραμένη ρίγανη"
+					"ingredientId": 123
 				},
 				"measurement": {
-					"measurementTypeId": 16,
-					"measurementTypeDescEn": "teaspoon",
-					"measurementTypeDescGr": "κουταλάκι του γλυκού"
+					"measurementTypeId": 16
 				},
 				"quantity": 0.5,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 95,
-					"ingredientDescEn": "Ground thyme",
-					"ingredientDescGr": "Τριμμένο θυμάρι"
+					"ingredientId": 106
 				},
 				"measurement": {
-					"measurementTypeId": 16,
-					"measurementTypeDescEn": "teaspoon",
-					"measurementTypeDescGr": "κουταλάκι του γλυκού"
+					"measurementTypeId": 16
 				},
 				"quantity": 0.25,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 96,
-					"ingredientDescEn": "Chicken broth",
-					"ingredientDescGr": "Ζωμός κοτόπουλου"
+					"ingredientId": 124
 				},
 				"measurement": {
-					"measurementTypeId": 15,
-					"measurementTypeDescEn": "ml",
-					"measurementTypeDescGr": "ml"
+					"measurementTypeId": 15
 				},
 				"quantity": 120,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 97,
-					"ingredientDescEn": "Bacon",
-					"ingredientDescGr": "Μπέικον"
+					"ingredientId": 125
 				},
 				"measurement": {
-					"measurementTypeId": 14,
-					"measurementTypeDescEn": "grams",
-					"measurementTypeDescGr": "γραμμάρια"
+					"measurementTypeId": 14
 				},
 				"quantity": 225,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 98,
-					"ingredientDescEn": "Angel hair pasta",
-					"ingredientDescGr": "Λεπτά μακαρόνια (angel hair)"
+					"ingredientId": 55
 				},
 				"measurement": {
-					"measurementTypeId": 14,
-					"measurementTypeDescEn": "grams",
-					"measurementTypeDescGr": "γραμμάρια"
+					"measurementTypeId": 14
 				},
 				"quantity": 450,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 1,
-					"ingredientDescEn": "All-purpose flour",
-					"ingredientDescGr": "Αλεύρι για όλες τις χρήσεις"
+					"ingredientId": 1
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 62,
-					"ingredientDescEn": "Freshly shaved Parmesan cheese",
-					"ingredientDescGr": "Φρεσκοτριμμένη παρμεζάνα"
+					"ingredientId": 62
 				},
 				"measurement": {
-					"measurementTypeId": 15,
-					"measurementTypeDescEn": "ml",
-					"measurementTypeDescGr": "ml"
+					"measurementTypeId": 15
 				},
 				"quantity": 120,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 87,
-					"ingredientDescEn": "Whipping cream",
-					"ingredientDescGr": "Κρέμα γάλακτος"
+					"ingredientId": 119
 				},
 				"measurement": {
-					"measurementTypeId": 15,
-					"measurementTypeDescEn": "ml",
-					"measurementTypeDescGr": "ml"
+					"measurementTypeId": 15
 				},
 				"quantity": 60,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 99,
-					"ingredientDescEn": "Sun-dried tomatoes, chopped",
-					"ingredientDescGr": "Λιαστές ντομάτες, ψιλοκομμένες"
+					"ingredientId": 126
 				},
 				"measurement": {
-					"measurementTypeId": 15,
-					"measurementTypeDescEn": "ml",
-					"measurementTypeDescGr": "ml"
+					"measurementTypeId": 15
 				},
 				"quantity": 60,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 88,
-					"ingredientDescEn": "Red pepper flakes",
-					"ingredientDescGr": "Νιφάδες κόκκινου πιπεριού"
+					"ingredientId": 120
 				},
 				"measurement": {
-					"measurementTypeId": 17,
-					"measurementTypeDescEn": "to taste",
-					"measurementTypeDescGr": "κατά προτίμηση"
+					"measurementTypeId": 17
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 3,
-					"ingredientDescEn": "Salt",
-					"ingredientDescGr": "Αλάτι"
+					"ingredientId": 3
 				},
 				"measurement": {
-					"measurementTypeId": 17,
-					"measurementTypeDescEn": "to taste",
-					"measurementTypeDescGr": "κατά προτίμηση"
+					"measurementTypeId": 17
 				},
 				"quantity": 1,
 				"optional": false
@@ -2618,7 +2213,9 @@
 				"tagGr": "λιαστές ντομάτες"
 			}
 		],
-		"images": ["https://example.com/images/creamy-tuscan-chicken.jpg"],
+		"images": [
+			"https://example.com/images/creamy-tuscan-chicken.jpg"
+		],
 		"createdAt": "2024-06-15T14:00:00Z",
 		"updatedAt": "2024-06-15T14:00:00Z"
 	},
@@ -2634,120 +2231,86 @@
 		"vegetarian": false,
 		"cuisines": [
 			{
-				"cuisineId": 6,
-				"cuisineNameEn": "Mexican",
-				"cuisineNameGr": "Μεξικάνικη"
+				"cuisineId": 6
 			}
 		],
 		"ingredients": [
 			{
 				"ingredient": {
-					"ingredientId": 96,
-					"ingredientDescEn": "Chicken broth",
-					"ingredientDescGr": "Ζωμός κοτόπουλου"
+					"ingredientId": 124
 				},
 				"measurement": {
-					"measurementTypeId": 15,
-					"measurementTypeDescEn": "ml",
-					"measurementTypeDescGr": "ml"
+					"measurementTypeId": 15
 				},
 				"quantity": 240,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 100,
-					"ingredientDescEn": "Taco seasoning mix",
-					"ingredientDescGr": "Μείγμα μπαχαρικών για τάκος"
+					"ingredientId": 127
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 3,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 31,
-					"ingredientDescEn": "Skinless, boneless chicken breasts",
-					"ingredientDescGr": "Στήθος κοτόπουλου χωρίς δέρμα και κόκαλο"
+					"ingredientId": 31
 				},
 				"measurement": {
-					"measurementTypeId": 14,
-					"measurementTypeDescEn": "grams",
-					"measurementTypeDescGr": "γραμμάρια"
+					"measurementTypeId": 14
 				},
 				"quantity": 450,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 101,
-					"ingredientDescEn": "Corn tortillas",
-					"ingredientDescGr": "Τορτίγιες καλαμποκιού"
+					"ingredientId": 128
 				},
 				"measurement": {
-					"measurementTypeId": 17,
-					"measurementTypeDescEn": "to serve",
-					"measurementTypeDescGr": "για σερβίρισμα"
+					"measurementTypeId": 17
 				},
 				"quantity": 1,
 				"optional": true
 			},
 			{
 				"ingredient": {
-					"ingredientId": 46,
-					"ingredientDescEn": "Shredded lettuce",
-					"ingredientDescGr": "Ψιλοκομμένο μαρούλι"
+					"ingredientId": 46
 				},
 				"measurement": {
-					"measurementTypeId": 17,
-					"measurementTypeDescEn": "to serve",
-					"measurementTypeDescGr": "για σερβίρισμα"
+					"measurementTypeId": 17
 				},
 				"quantity": 1,
 				"optional": true
 			},
 			{
 				"ingredient": {
-					"ingredientId": 40,
-					"ingredientDescEn": "Chopped tomatoes",
-					"ingredientDescGr": "Ψιλοκομμένες ντομάτες"
+					"ingredientId": 40
 				},
 				"measurement": {
-					"measurementTypeId": 17,
-					"measurementTypeDescEn": "to serve",
-					"measurementTypeDescGr": "για σερβίρισμα"
+					"measurementTypeId": 17
 				},
 				"quantity": 1,
 				"optional": true
 			},
 			{
 				"ingredient": {
-					"ingredientId": 42,
-					"ingredientDescEn": "Sliced red onions",
-					"ingredientDescGr": "Κόκκινα κρεμμύδια σε φέτες"
+					"ingredientId": 42
 				},
 				"measurement": {
-					"measurementTypeId": 17,
-					"measurementTypeDescEn": "to serve",
-					"measurementTypeDescGr": "για σερβίρισμα"
+					"measurementTypeId": 17
 				},
 				"quantity": 1,
 				"optional": true
 			},
 			{
 				"ingredient": {
-					"ingredientId": 102,
-					"ingredientDescEn": "Fresh cilantro",
-					"ingredientDescGr": "Φρέσκος κόλιανδρος"
+					"ingredientId": 129
 				},
 				"measurement": {
-					"measurementTypeId": 17,
-					"measurementTypeDescEn": "to serve",
-					"measurementTypeDescGr": "για σερβίρισμα"
+					"measurementTypeId": 17
 				},
 				"quantity": 1,
 				"optional": true
@@ -2818,7 +2381,9 @@
 				"tagGr": "βραδινό"
 			}
 		],
-		"images": ["https://example.com/images/slow-cooker-chicken-tacos.jpg"],
+		"images": [
+			"https://example.com/images/slow-cooker-chicken-tacos.jpg"
+		],
 		"createdAt": "2024-06-20T12:00:00Z",
 		"updatedAt": "2024-06-20T12:00:00Z"
 	},
@@ -2834,148 +2399,106 @@
 		"vegetarian": true,
 		"cuisines": [
 			{
-				"cuisineId": 1,
-				"cuisineNameEn": "Italian",
-				"cuisineNameGr": "Ιταλική"
+				"cuisineId": 1
 			}
 		],
 		"ingredients": [
 			{
 				"ingredient": {
-					"ingredientId": 20,
-					"ingredientDescEn": "Almond flour",
-					"ingredientDescGr": "Αλεύρι αμυγδάλου"
+					"ingredientId": 20
 				},
 				"measurement": {
-					"measurementTypeId": 14,
-					"measurementTypeDescEn": "grams",
-					"measurementTypeDescGr": "γραμμάρια"
+					"measurementTypeId": 14
 				},
 				"quantity": 100,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 22,
-					"ingredientDescEn": "Greek yogurt, strained (full-fat or 2%)",
-					"ingredientDescGr": "Στραγγιστό γιαούρτι (πλήρες ή 2%)"
+					"ingredientId": 22
 				},
 				"measurement": {
-					"measurementTypeId": 10,
-					"measurementTypeDescEn": "cup",
-					"measurementTypeDescGr": "φλιτζάνι"
+					"measurementTypeId": 10
 				},
 				"quantity": 0.5,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 5,
-					"ingredientDescEn": "Egg",
-					"ingredientDescGr": "Αυγό"
+					"ingredientId": 5
 				},
 				"measurement": {
-					"measurementTypeId": 9,
-					"measurementTypeDescEn": "piece",
-					"measurementTypeDescGr": "τεμάχιο"
+					"measurementTypeId": 9
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 8,
-					"ingredientDescEn": "Baking powder",
-					"ingredientDescGr": "Μπέικιν πάουντερ"
+					"ingredientId": 8
 				},
 				"measurement": {
-					"measurementTypeId": 16,
-					"measurementTypeDescEn": "teaspoon",
-					"measurementTypeDescGr": "κουταλάκι του γλυκού"
+					"measurementTypeId": 16
 				},
 				"quantity": 0.5,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 3,
-					"ingredientDescEn": "Salt",
-					"ingredientDescGr": "Αλάτι"
+					"ingredientId": 3
 				},
 				"measurement": {
-					"measurementTypeId": 16,
-					"measurementTypeDescEn": "teaspoon",
-					"measurementTypeDescGr": "κουταλάκι του γλυκού"
+					"measurementTypeId": 16
 				},
 				"quantity": 0.5,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 94,
-					"ingredientDescEn": "Dried oregano",
-					"ingredientDescGr": "Αποξηραμένη ρίγανη"
+					"ingredientId": 123
 				},
 				"measurement": {
-					"measurementTypeId": 16,
-					"measurementTypeDescEn": "teaspoon",
-					"measurementTypeDescGr": "κουταλάκι του γλυκού"
+					"measurementTypeId": 16
 				},
 				"quantity": 0.5,
 				"optional": true
 			},
 			{
 				"ingredient": {
-					"ingredientId": 89,
-					"ingredientDescEn": "Dried basil",
-					"ingredientDescGr": "Αποξηραμένος βασιλικός"
+					"ingredientId": 121
 				},
 				"measurement": {
-					"measurementTypeId": 16,
-					"measurementTypeDescEn": "teaspoon",
-					"measurementTypeDescGr": "κουταλάκι του γλυκού"
+					"measurementTypeId": 16
 				},
 				"quantity": 0.5,
 				"optional": true
 			},
 			{
 				"ingredient": {
-					"ingredientId": 75,
-					"ingredientDescEn": "Garlic powder",
-					"ingredientDescGr": "Σκόνη σκόρδου"
+					"ingredientId": 93
 				},
 				"measurement": {
-					"measurementTypeId": 16,
-					"measurementTypeDescEn": "teaspoon",
-					"measurementTypeDescGr": "κουταλάκι του γλυκού"
+					"measurementTypeId": 16
 				},
 				"quantity": 0.25,
 				"optional": true
 			},
 			{
 				"ingredient": {
-					"ingredientId": 84,
-					"ingredientDescEn": "Sugar-free tomato sauce",
-					"ingredientDescGr": "Σάλτσα ντομάτας χωρίς ζάχαρη"
+					"ingredientId": 130
 				},
 				"measurement": {
-					"measurementTypeId": 17,
-					"measurementTypeDescEn": "to taste",
-					"measurementTypeDescGr": "κατά προτίμηση"
+					"measurementTypeId": 17
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 103,
-					"ingredientDescEn": "Pizza toppings of choice",
-					"ingredientDescGr": "Υλικά πίτσας της επιλογής σας"
+					"ingredientId": 131
 				},
 				"measurement": {
-					"measurementTypeId": 17,
-					"measurementTypeDescEn": "to taste",
-					"measurementTypeDescGr": "κατά προτίμηση"
+					"measurementTypeId": 17
 				},
 				"quantity": 1,
 				"optional": false
@@ -3046,7 +2569,9 @@
 				"tagGr": "αλεύρι αμυγδάλου"
 			}
 		],
-		"images": ["https://example.com/images/keto-pizza-crust.jpg"],
+		"images": [
+			"https://example.com/images/keto-pizza-crust.jpg"
+		],
 		"createdAt": "2024-06-25T15:30:00Z",
 		"updatedAt": "2024-06-25T15:30:00Z"
 	},
@@ -3062,176 +2587,126 @@
 		"vegetarian": false,
 		"cuisines": [
 			{
-				"cuisineId": 8,
-				"cuisineNameEn": "Greek",
-				"cuisineNameGr": "Ελληνική"
+				"cuisineId": 8
 			}
 		],
 		"ingredients": [
 			{
 				"ingredient": {
-					"ingredientId": 86,
-					"ingredientDescEn": "Ground pork",
-					"ingredientDescGr": "Χοιρινός κιμάς"
+					"ingredientId": 86
 				},
 				"measurement": {
-					"measurementTypeId": 12,
-					"measurementTypeDescEn": "kg",
-					"measurementTypeDescGr": "κιλό"
+					"measurementTypeId": 12
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 87,
-					"ingredientDescEn": "Onion",
-					"ingredientDescGr": "Κρεμμύδι"
+					"ingredientId": 42
 				},
 				"measurement": {
-					"measurementTypeId": 9,
-					"measurementTypeDescEn": "piece",
-					"measurementTypeDescGr": "τεμάχιο"
+					"measurementTypeId": 9
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 88,
-					"ingredientDescEn": "Parsley",
-					"ingredientDescGr": "Μαϊντανός"
+					"ingredientId": 88
 				},
 				"measurement": {
-					"measurementTypeId": 18,
-					"measurementTypeDescEn": "bunch",
-					"measurementTypeDescGr": "ματσάκι"
+					"measurementTypeId": 18
 				},
 				"quantity": 0.33,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 89,
-					"ingredientDescEn": "Eggs",
-					"ingredientDescGr": "Αυγά"
+					"ingredientId": 5
 				},
 				"measurement": {
-					"measurementTypeId": 9,
-					"measurementTypeDescEn": "piece",
-					"measurementTypeDescGr": "τεμάχιο"
+					"measurementTypeId": 9
 				},
 				"quantity": 2,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 90,
-					"ingredientDescEn": "Greek yogurt, strained",
-					"ingredientDescGr": "Στραγγιστό γιαούρτι"
+					"ingredientId": 22
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 2,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 91,
-					"ingredientDescEn": "Olive oil",
-					"ingredientDescGr": "Ελαιόλαδο"
+					"ingredientId": 14
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 3,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 92,
-					"ingredientDescEn": "Breadcrumbs, grated",
-					"ingredientDescGr": "Τριμμένη φρυγανιά"
+					"ingredientId": 92
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 3,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 93,
-					"ingredientDescEn": "Garlic powder",
-					"ingredientDescGr": "Σκόνη σκόρδου"
+					"ingredientId": 93
 				},
 				"measurement": {
-					"measurementTypeId": 16,
-					"measurementTypeDescEn": "teaspoon",
-					"measurementTypeDescGr": "κουταλάκι του γλυκού"
+					"measurementTypeId": 16
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 94,
-					"ingredientDescEn": "Salt",
-					"ingredientDescGr": "Αλάτι"
+					"ingredientId": 3
 				},
 				"measurement": {
-					"measurementTypeId": 17,
-					"measurementTypeDescEn": "to taste",
-					"measurementTypeDescGr": "κατά προτίμηση"
+					"measurementTypeId": 17
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 95,
-					"ingredientDescEn": "Pepper",
-					"ingredientDescGr": "Πιπέρι"
+					"ingredientId": 70
 				},
 				"measurement": {
-					"measurementTypeId": 17,
-					"measurementTypeDescEn": "to taste",
-					"measurementTypeDescGr": "κατά προτίμηση"
+					"measurementTypeId": 17
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 96,
-					"ingredientDescEn": "Vinegar",
-					"ingredientDescGr": "Ξύδι"
+					"ingredientId": 64
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 97,
-					"ingredientDescEn": "Baking powder",
-					"ingredientDescGr": "Baking powder"
+					"ingredientId": 8
 				},
 				"measurement": {
-					"measurementTypeId": 16,
-					"measurementTypeDescEn": "teaspoon",
-					"measurementTypeDescGr": "κουταλάκι του γλυκού"
+					"measurementTypeId": 16
 				},
 				"quantity": 0.33,
 				"optional": false
@@ -3290,7 +2765,9 @@
 				"tagGr": "εύκολο"
 			}
 		],
-		"images": ["https://example.com/images/greek-pork-patties.jpg"],
+		"images": [
+			"https://example.com/images/greek-pork-patties.jpg"
+		],
 		"createdAt": "2025-10-19T12:00:00Z",
 		"updatedAt": "2025-10-19T12:00:00Z"
 	},
@@ -3306,64 +2783,46 @@
 		"vegetarian": true,
 		"cuisines": [
 			{
-				"cuisineId": 19,
-				"cuisineNameEn": "American",
-				"cuisineNameGr": "Αμερικάνικη"
+				"cuisineId": 19
 			}
 		],
 		"ingredients": [
 			{
 				"ingredient": {
-					"ingredientId": 98,
-					"ingredientDescEn": "Bread flour",
-					"ingredientDescGr": "Αλεύρι για ψωμί"
+					"ingredientId": 98
 				},
 				"measurement": {
-					"measurementTypeId": 14,
-					"measurementTypeDescEn": "grams",
-					"measurementTypeDescGr": "γραμμάρια"
+					"measurementTypeId": 14
 				},
 				"quantity": 500,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 99,
-					"ingredientDescEn": "Water",
-					"ingredientDescGr": "Νερό"
+					"ingredientId": 99
 				},
 				"measurement": {
-					"measurementTypeId": 14,
-					"measurementTypeDescEn": "grams",
-					"measurementTypeDescGr": "γραμμάρια"
+					"measurementTypeId": 14
 				},
 				"quantity": 350,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 100,
-					"ingredientDescEn": "Active sourdough starter",
-					"ingredientDescGr": "Ενεργό προζύμι"
+					"ingredientId": 100
 				},
 				"measurement": {
-					"measurementTypeId": 14,
-					"measurementTypeDescEn": "grams",
-					"measurementTypeDescGr": "γραμμάρια"
+					"measurementTypeId": 14
 				},
 				"quantity": 100,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 3,
-					"ingredientDescEn": "Salt",
-					"ingredientDescGr": "Αλάτι"
+					"ingredientId": 3
 				},
 				"measurement": {
-					"measurementTypeId": 14,
-					"measurementTypeDescEn": "grams",
-					"measurementTypeDescGr": "γραμμάρια"
+					"measurementTypeId": 14
 				},
 				"quantity": 10,
 				"optional": false
@@ -3474,7 +2933,9 @@
 				"tagGr": "βίγκαν"
 			}
 		],
-		"images": ["https://example.com/images/sourdough-bread.jpg"],
+		"images": [
+			"https://example.com/images/sourdough-bread.jpg"
+		],
 		"createdAt": "2025-12-03T12:00:00Z",
 		"updatedAt": "2025-12-03T12:00:00Z"
 	},
@@ -3490,134 +2951,96 @@
 		"vegetarian": true,
 		"cuisines": [
 			{
-				"cuisineId": 19,
-				"cuisineNameEn": "American",
-				"cuisineNameGr": "Αμερικάνικη"
+				"cuisineId": 19
 			}
 		],
 		"ingredients": [
 			{
 				"ingredient": {
-					"ingredientId": 101,
-					"ingredientDescEn": "Oat flour",
-					"ingredientDescGr": "Αλεύρι βρώμης"
+					"ingredientId": 101
 				},
 				"measurement": {
-					"measurementTypeId": 14,
-					"measurementTypeDescEn": "grams",
-					"measurementTypeDescGr": "γραμμάρια"
+					"measurementTypeId": 14
 				},
 				"quantity": 240,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 98,
-					"ingredientDescEn": "Bread flour",
-					"ingredientDescGr": "Αλεύρι για ψωμί"
+					"ingredientId": 98
 				},
 				"measurement": {
-					"measurementTypeId": 14,
-					"measurementTypeDescEn": "grams",
-					"measurementTypeDescGr": "γραμμάρια"
+					"measurementTypeId": 14
 				},
 				"quantity": 270,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 13,
-					"ingredientDescEn": "Active dry yeast",
-					"ingredientDescGr": "Ενεργή ξηρή μαγιά"
+					"ingredientId": 13
 				},
 				"measurement": {
-					"measurementTypeId": 14,
-					"measurementTypeDescEn": "grams",
-					"measurementTypeDescGr": "γραμμάρια"
+					"measurementTypeId": 14
 				},
 				"quantity": 7,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 99,
-					"ingredientDescEn": "Warm water",
-					"ingredientDescGr": "Χλιαρό νερό"
+					"ingredientId": 99
 				},
 				"measurement": {
-					"measurementTypeId": 15,
-					"measurementTypeDescEn": "ml",
-					"measurementTypeDescGr": "ml"
+					"measurementTypeId": 15
 				},
 				"quantity": 300,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 91,
-					"ingredientDescEn": "Olive oil",
-					"ingredientDescGr": "Ελαιόλαδο"
+					"ingredientId": 14
 				},
 				"measurement": {
-					"measurementTypeId": 15,
-					"measurementTypeDescEn": "ml",
-					"measurementTypeDescGr": "ml"
+					"measurementTypeId": 15
 				},
 				"quantity": 30,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 15,
-					"ingredientDescEn": "Honey",
-					"ingredientDescGr": "Μέλι"
+					"ingredientId": 12
 				},
 				"measurement": {
-					"measurementTypeId": 14,
-					"measurementTypeDescEn": "grams",
-					"measurementTypeDescGr": "γραμμάρια"
+					"measurementTypeId": 14
 				},
 				"quantity": 30,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 3,
-					"ingredientDescEn": "Salt",
-					"ingredientDescGr": "Αλάτι"
+					"ingredientId": 3
 				},
 				"measurement": {
-					"measurementTypeId": 14,
-					"measurementTypeDescEn": "grams",
-					"measurementTypeDescGr": "γραμμάρια"
+					"measurementTypeId": 14
 				},
 				"quantity": 7,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 102,
-					"ingredientDescEn": "Rolled oats",
-					"ingredientDescGr": "Νιφάδες βρώμης"
+					"ingredientId": 102
 				},
 				"measurement": {
-					"measurementTypeId": 17,
-					"measurementTypeDescEn": "to taste",
-					"measurementTypeDescGr": "κατά προτίμηση"
+					"measurementTypeId": 17
 				},
 				"quantity": 1,
 				"optional": true
 			},
 			{
 				"ingredient": {
-					"ingredientId": 4,
-					"ingredientDescEn": "Butter, melted",
-					"ingredientDescGr": "Βούτυρο, λιωμένο"
+					"ingredientId": 4
 				},
 				"measurement": {
-					"measurementTypeId": 17,
-					"measurementTypeDescEn": "to taste",
-					"measurementTypeDescGr": "κατά προτίμηση"
+					"measurementTypeId": 17
 				},
 				"quantity": 1,
 				"optional": true
@@ -3704,7 +3127,9 @@
 				"tagGr": "χορτοφαγικό"
 			}
 		],
-		"images": ["https://example.com/images/oat-flour-yeast-bread.jpg"],
+		"images": [
+			"https://example.com/images/oat-flour-yeast-bread.jpg"
+		],
 		"createdAt": "2025-12-21T12:00:00Z",
 		"updatedAt": "2025-12-21T12:00:00Z"
 	},
@@ -3720,162 +3145,116 @@
 		"vegetarian": true,
 		"cuisines": [
 			{
-				"cuisineId": 6,
-				"cuisineNameEn": "Mexican",
-				"cuisineNameGr": "Μεξικάνικη"
+				"cuisineId": 6
 			}
 		],
 		"ingredients": [
 			{
 				"ingredient": {
-					"ingredientId": 104,
-					"ingredientDescEn": "Tomato sauce",
-					"ingredientDescGr": "Σάλτσα ντομάτας"
+					"ingredientId": 130
 				},
 				"measurement": {
-					"measurementTypeId": 14,
-					"measurementTypeDescEn": "grams",
-					"measurementTypeDescGr": "γραμμάρια"
+					"measurementTypeId": 14
 				},
 				"quantity": 450,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 105,
-					"ingredientDescEn": "Water",
-					"ingredientDescGr": "Νερό"
+					"ingredientId": 99
 				},
 				"measurement": {
-					"measurementTypeId": 15,
-					"measurementTypeDescEn": "ml",
-					"measurementTypeDescGr": "ml"
+					"measurementTypeId": 15
 				},
 				"quantity": 160,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 106,
-					"ingredientDescEn": "White vinegar",
-					"ingredientDescGr": "Λευκό ξύδι"
+					"ingredientId": 64
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 2,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 107,
-					"ingredientDescEn": "Ground cumin",
-					"ingredientDescGr": "Κύμινο σκόνη"
+					"ingredientId": 132
 				},
 				"measurement": {
-					"measurementTypeId": 11,
-					"measurementTypeDescEn": "tablespoon",
-					"measurementTypeDescGr": "κουταλιά της σούπας"
+					"measurementTypeId": 11
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 108,
-					"ingredientDescEn": "Onion powder",
-					"ingredientDescGr": "Σκόνη κρεμμυδιού"
+					"ingredientId": 133
 				},
 				"measurement": {
-					"measurementTypeId": 16,
-					"measurementTypeDescEn": "teaspoon",
-					"measurementTypeDescGr": "κουταλάκι του γλυκού"
+					"measurementTypeId": 16
 				},
 				"quantity": 2,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 109,
-					"ingredientDescEn": "Garlic powder",
-					"ingredientDescGr": "Σκόνη σκόρδου"
+					"ingredientId": 93
 				},
 				"measurement": {
-					"measurementTypeId": 16,
-					"measurementTypeDescEn": "teaspoon",
-					"measurementTypeDescGr": "κουταλάκι του γλυκού"
+					"measurementTypeId": 16
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 110,
-					"ingredientDescEn": "Garlic salt",
-					"ingredientDescGr": "Αλάτι σκόρδου"
+					"ingredientId": 134
 				},
 				"measurement": {
-					"measurementTypeId": 16,
-					"measurementTypeDescEn": "teaspoon",
-					"measurementTypeDescGr": "κουταλάκι του γλυκού"
+					"measurementTypeId": 16
 				},
 				"quantity": 1,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 111,
-					"ingredientDescEn": "Chili powder",
-					"ingredientDescGr": "Σκόνη τσίλι"
+					"ingredientId": 118
 				},
 				"measurement": {
-					"measurementTypeId": 16,
-					"measurementTypeDescEn": "teaspoon",
-					"measurementTypeDescGr": "κουταλάκι του γλυκού"
+					"measurementTypeId": 16
 				},
 				"quantity": 0.5,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 112,
-					"ingredientDescEn": "Paprika",
-					"ingredientDescGr": "Πάπρικα"
+					"ingredientId": 135
 				},
 				"measurement": {
-					"measurementTypeId": 16,
-					"measurementTypeDescEn": "teaspoon",
-					"measurementTypeDescGr": "κουταλάκι του γλυκού"
+					"measurementTypeId": 16
 				},
 				"quantity": 0.5,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 113,
-					"ingredientDescEn": "White sugar",
-					"ingredientDescGr": "Λευκή ζάχαρη"
+					"ingredientId": 2
 				},
 				"measurement": {
-					"measurementTypeId": 16,
-					"measurementTypeDescEn": "teaspoon",
-					"measurementTypeDescGr": "κουταλάκι του γλυκού"
+					"measurementTypeId": 16
 				},
 				"quantity": 0.5,
 				"optional": false
 			},
 			{
 				"ingredient": {
-					"ingredientId": 114,
-					"ingredientDescEn": "Cayenne pepper",
-					"ingredientDescGr": "Πιπέρι καγιέν"
+					"ingredientId": 136
 				},
 				"measurement": {
-					"measurementTypeId": 16,
-					"measurementTypeDescEn": "teaspoon",
-					"measurementTypeDescGr": "κουταλάκι του γλυκού"
+					"measurementTypeId": 16
 				},
 				"quantity": 0.5,
 				"optional": false
@@ -3938,8 +3317,3642 @@
 				"tagGr": "βίγκαν"
 			}
 		],
-		"images": ["https://example.com/images/homemade-taco-sauce.jpg"],
+		"images": [
+			"https://example.com/images/homemade-taco-sauce.jpg"
+		],
 		"createdAt": "2026-04-01T12:00:00Z",
 		"updatedAt": "2026-04-01T12:00:00Z"
+	},
+	{
+		"recipeId": 20,
+		"recipeNameEn": "Creamy Tomato Soup in Thermomix",
+		"recipeNameGr": "Κρεμώδης Σούπα Ντομάτα στο Thermomix",
+		"prepTime": 5,
+		"cookTime": 25,
+		"totalTime": 30,
+		"servings": 4,
+		"vegan": true,
+		"vegetarian": true,
+		"cuisines": [
+			{
+				"cuisineId": 1
+			}
+		],
+		"ingredients": [
+			{
+				"ingredient": {
+					"ingredientId": 42
+				},
+				"measurement": {
+					"measurementTypeId": 9
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 43
+				},
+				"measurement": {
+					"measurementTypeId": 13
+				},
+				"quantity": 2,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 14
+				},
+				"measurement": {
+					"measurementTypeId": 15
+				},
+				"quantity": 30,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 40
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 800,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 99
+				},
+				"measurement": {
+					"measurementTypeId": 15
+				},
+				"quantity": 400,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 82
+				},
+				"measurement": {
+					"measurementTypeId": 9
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 2
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 3
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 70
+				},
+				"measurement": {
+					"measurementTypeId": 17
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 137
+				},
+				"measurement": {
+					"measurementTypeId": 18
+				},
+				"quantity": 0.5,
+				"optional": true
+			}
+		],
+		"steps": [
+			{
+				"stepNumber": 1,
+				"stepEn": "Peel the onion and garlic, quarter the onion, and chop both in the bowl for 5 seconds on speed 5. Scrape down the sides.",
+				"stepGr": "Καθαρίστε το κρεμμύδι και το σκόρδο, κόψτε το κρεμμύδι στα τέσσερα και ψιλοκόψτε και τα δύο στον κάδο για 5 δευτερόλεπτα στην ταχύτητα 5. Σκουπίστε τα τοιχώματα.",
+				"time": 1
+			},
+			{
+				"stepNumber": 2,
+				"stepEn": "Add the olive oil and sauté for 3 minutes at 100°C, speed 1.",
+				"stepGr": "Προσθέστε το ελαιόλαδο και σοτάρετε για 3 λεπτά στους 100°C, ταχύτητα 1.",
+				"time": 3
+			},
+			{
+				"stepNumber": 3,
+				"stepEn": "Add the tomatoes, water, stock cube, sugar, salt and pepper. Cook for 20 minutes at 100°C, speed 1, with the simmering basket on the lid instead of the measuring cup to stop splashing.",
+				"stepGr": "Προσθέστε τις ντομάτες, το νερό, τον κύβο, τη ζάχαρη, το αλάτι και το πιπέρι. Μαγειρέψτε για 20 λεπτά στους 100°C, ταχύτητα 1, με το καλαθάκι στη θέση του δοσομετρητή για να μην πιτσιλάει.",
+				"time": 20
+			},
+			{
+				"stepNumber": 4,
+				"stepEn": "Blend for 1 minute, gradually increasing from speed 5 to speed 9, with the measuring cup in place.",
+				"stepGr": "Αναμείξτε για 1 λεπτό, αυξάνοντας σταδιακά από την ταχύτητα 5 στην 9, με τον δοσομετρητή στη θέση του.",
+				"time": 1
+			},
+			{
+				"stepNumber": 5,
+				"stepEn": "Taste and adjust the seasoning. Serve hot with torn basil and a drizzle of olive oil.",
+				"stepGr": "Δοκιμάστε και διορθώστε τα καρυκεύματα. Σερβίρετε ζεστή με σκισμένο βασιλικό και λίγο ελαιόλαδο.",
+				"time": 1
+			}
+		],
+		"nutritionalInfo": {
+			"calories": 110,
+			"protein": 3,
+			"carbs": 15,
+			"fat": 5
+		},
+		"difficulty": "easy",
+		"tags": [
+			{
+				"tagEn": "soup",
+				"tagGr": "σούπα"
+			},
+			{
+				"tagEn": "thermomix",
+				"tagGr": "thermomix"
+			},
+			{
+				"tagEn": "tm31",
+				"tagGr": "tm31"
+			},
+			{
+				"tagEn": "vegan",
+				"tagGr": "βίγκαν"
+			},
+			{
+				"tagEn": "vegetarian",
+				"tagGr": "χορτοφαγικό"
+			},
+			{
+				"tagEn": "easy",
+				"tagGr": "εύκολο"
+			},
+			{
+				"tagEn": "tomato",
+				"tagGr": "ντομάτα"
+			}
+		],
+		"images": [
+			"https://example.com/images/creamy-tomato-soup-thermomix.jpg"
+		],
+		"createdAt": "2026-11-03T12:00:00Z",
+		"updatedAt": "2026-11-03T12:00:00Z"
+	},
+	{
+		"recipeId": 21,
+		"recipeNameEn": "Chicken and Mushroom Risotto in Thermomix",
+		"recipeNameGr": "Ριζότο με Κοτόπουλο και Μανιτάρια στο Thermomix",
+		"prepTime": 15,
+		"cookTime": 30,
+		"totalTime": 45,
+		"servings": 4,
+		"vegan": false,
+		"vegetarian": false,
+		"cuisines": [
+			{
+				"cuisineId": 1
+			}
+		],
+		"ingredients": [
+			{
+				"ingredient": {
+					"ingredientId": 31
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 300,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 47
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 200,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 14
+				},
+				"measurement": {
+					"measurementTypeId": 15
+				},
+				"quantity": 15,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 42
+				},
+				"measurement": {
+					"measurementTypeId": 9
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 43
+				},
+				"measurement": {
+					"measurementTypeId": 13
+				},
+				"quantity": 2,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 4
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 30,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 138
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 300,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 107
+				},
+				"measurement": {
+					"measurementTypeId": 15
+				},
+				"quantity": 100,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 124
+				},
+				"measurement": {
+					"measurementTypeId": 15
+				},
+				"quantity": 750,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 62
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 50,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 3
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 0.5,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 70
+				},
+				"measurement": {
+					"measurementTypeId": 17
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 88
+				},
+				"measurement": {
+					"measurementTypeId": 18
+				},
+				"quantity": 0.5,
+				"optional": true
+			}
+		],
+		"steps": [
+			{
+				"stepNumber": 1,
+				"stepEn": "Cut the chicken into small cubes and slice the mushrooms. Heat the olive oil in a frying pan and cook both for 8 minutes until golden. Set aside.",
+				"stepGr": "Κόψτε το κοτόπουλο σε μικρά κυβάκια και τα μανιτάρια σε φέτες. Ζεστάνετε το ελαιόλαδο σε τηγάνι και μαγειρέψτε και τα δύο για 8 λεπτά μέχρι να ροδίσουν. Αφήστε στην άκρη.",
+				"time": 10
+			},
+			{
+				"stepNumber": 2,
+				"stepEn": "Quarter the onion, add it to the bowl with the garlic and chop for 5 seconds on speed 5. Scrape down the sides.",
+				"stepGr": "Κόψτε το κρεμμύδι στα τέσσερα, βάλτε το στον κάδο με το σκόρδο και ψιλοκόψτε για 5 δευτερόλεπτα στην ταχύτητα 5. Σκουπίστε τα τοιχώματα.",
+				"time": 1
+			},
+			{
+				"stepNumber": 3,
+				"stepEn": "Add the butter and sauté for 3 minutes at 100°C, speed 1.",
+				"stepGr": "Προσθέστε το βούτυρο και σοτάρετε για 3 λεπτά στους 100°C, ταχύτητα 1.",
+				"time": 3
+			},
+			{
+				"stepNumber": 4,
+				"stepEn": "Add the rice and toast for 2 minutes at 100°C, speed 1, reverse direction.",
+				"stepGr": "Προσθέστε το ρύζι και σοτάρετε για 2 λεπτά στους 100°C, ταχύτητα 1, αντίστροφη κίνηση.",
+				"time": 2
+			},
+			{
+				"stepNumber": 5,
+				"stepEn": "Add the wine, hot stock and salt. Cook for 16 minutes at 100°C, speed 1, reverse direction, with the measuring cup in place. Do not fill above the MAX line.",
+				"stepGr": "Προσθέστε το κρασί, τον ζεστό ζωμό και το αλάτι. Μαγειρέψτε για 16 λεπτά στους 100°C, ταχύτητα 1, αντίστροφη κίνηση, με τον δοσομετρητή στη θέση του. Μην υπερβείτε τη γραμμή MAX.",
+				"time": 16
+			},
+			{
+				"stepNumber": 6,
+				"stepEn": "Add the chicken and mushrooms, the Parmesan and pepper. Mix for 30 seconds on speed 1, reverse direction. Rest with the lid on for 3 minutes, then serve with parsley.",
+				"stepGr": "Προσθέστε το κοτόπουλο και τα μανιτάρια, την παρμεζάνα και το πιπέρι. Ανακατέψτε για 30 δευτερόλεπτα στην ταχύτητα 1, αντίστροφη κίνηση. Αφήστε να σταθεί με το καπάκι για 3 λεπτά και σερβίρετε με μαϊντανό.",
+				"time": 4
+			}
+		],
+		"nutritionalInfo": {
+			"calories": 520,
+			"protein": 33,
+			"carbs": 62,
+			"fat": 14
+		},
+		"difficulty": "medium",
+		"tags": [
+			{
+				"tagEn": "risotto",
+				"tagGr": "ριζότο"
+			},
+			{
+				"tagEn": "thermomix",
+				"tagGr": "thermomix"
+			},
+			{
+				"tagEn": "tm31",
+				"tagGr": "tm31"
+			},
+			{
+				"tagEn": "chicken",
+				"tagGr": "κοτόπουλο"
+			},
+			{
+				"tagEn": "dinner",
+				"tagGr": "βραδινό"
+			},
+			{
+				"tagEn": "one pot",
+				"tagGr": "ένα σκεύος"
+			}
+		],
+		"images": [
+			"https://example.com/images/chicken-mushroom-risotto-thermomix.jpg"
+		],
+		"createdAt": "2026-11-03T12:00:00Z",
+		"updatedAt": "2026-11-03T12:00:00Z"
+	},
+	{
+		"recipeId": 22,
+		"recipeNameEn": "Bolognese Sauce in Thermomix",
+		"recipeNameGr": "Σάλτσα Μπολονέζ στο Thermomix",
+		"prepTime": 10,
+		"cookTime": 40,
+		"totalTime": 50,
+		"servings": 6,
+		"vegan": false,
+		"vegetarian": false,
+		"cuisines": [
+			{
+				"cuisineId": 1
+			}
+		],
+		"ingredients": [
+			{
+				"ingredient": {
+					"ingredientId": 42
+				},
+				"measurement": {
+					"measurementTypeId": 9
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 37
+				},
+				"measurement": {
+					"measurementTypeId": 9
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 83
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 50,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 43
+				},
+				"measurement": {
+					"measurementTypeId": 13
+				},
+				"quantity": 2,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 14
+				},
+				"measurement": {
+					"measurementTypeId": 15
+				},
+				"quantity": 30,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 139
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 500,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 79
+				},
+				"measurement": {
+					"measurementTypeId": 15
+				},
+				"quantity": 100,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 84
+				},
+				"measurement": {
+					"measurementTypeId": 11
+				},
+				"quantity": 2,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 40
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 400,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 82
+				},
+				"measurement": {
+					"measurementTypeId": 9
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 99
+				},
+				"measurement": {
+					"measurementTypeId": 15
+				},
+				"quantity": 100,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 123
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 3
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 70
+				},
+				"measurement": {
+					"measurementTypeId": 17
+				},
+				"quantity": 1,
+				"optional": false
+			}
+		],
+		"steps": [
+			{
+				"stepNumber": 1,
+				"stepEn": "Put the quartered onion, carrot in chunks, celery and garlic in the bowl. Chop for 6 seconds on speed 5 and scrape down the sides.",
+				"stepGr": "Βάλτε στον κάδο το κρεμμύδι κομμένο στα τέσσερα, το καρότο σε κομμάτια, το σέλινο και το σκόρδο. Ψιλοκόψτε για 6 δευτερόλεπτα στην ταχύτητα 5 και σκουπίστε τα τοιχώματα.",
+				"time": 1
+			},
+			{
+				"stepNumber": 2,
+				"stepEn": "Add the olive oil and sauté for 5 minutes at 100°C, speed 1.",
+				"stepGr": "Προσθέστε το ελαιόλαδο και σοτάρετε για 5 λεπτά στους 100°C, ταχύτητα 1.",
+				"time": 5
+			},
+			{
+				"stepNumber": 3,
+				"stepEn": "Add the minced beef and cook for 5 minutes at 100°C, speed 1, reverse direction. Break up any large lumps with the spatula during the first minute.",
+				"stepGr": "Προσθέστε τον κιμά και μαγειρέψτε για 5 λεπτά στους 100°C, ταχύτητα 1, αντίστροφη κίνηση. Διαλύστε τυχόν μεγάλα κομμάτια με τη σπάτουλα στο πρώτο λεπτό.",
+				"time": 5
+			},
+			{
+				"stepNumber": 4,
+				"stepEn": "Add the wine, tomato paste, tomatoes, water, stock cube, oregano, salt and pepper. Cook for 25 minutes at 100°C, speed 1, reverse direction, with the simmering basket on the lid so the sauce thickens.",
+				"stepGr": "Προσθέστε το κρασί, τον πελτέ, τις ντομάτες, το νερό, τον κύβο, τη ρίγανη, το αλάτι και το πιπέρι. Μαγειρέψτε για 25 λεπτά στους 100°C, ταχύτητα 1, αντίστροφη κίνηση, με το καλαθάκι πάνω από το καπάκι ώστε να πήξει η σάλτσα.",
+				"time": 25
+			},
+			{
+				"stepNumber": 5,
+				"stepEn": "Serve over pasta or use in lasagne. Keeps 3 days in the fridge or 3 months in the freezer.",
+				"stepGr": "Σερβίρετε πάνω σε ζυμαρικά ή χρησιμοποιήστε για παστίτσιο/λαζάνια. Διατηρείται 3 ημέρες στο ψυγείο ή 3 μήνες στην κατάψυξη.",
+				"time": 1
+			}
+		],
+		"nutritionalInfo": {
+			"calories": 290,
+			"protein": 22,
+			"carbs": 9,
+			"fat": 17
+		},
+		"difficulty": "easy",
+		"tags": [
+			{
+				"tagEn": "sauce",
+				"tagGr": "σάλτσα"
+			},
+			{
+				"tagEn": "thermomix",
+				"tagGr": "thermomix"
+			},
+			{
+				"tagEn": "tm31",
+				"tagGr": "tm31"
+			},
+			{
+				"tagEn": "beef",
+				"tagGr": "μοσχάρι"
+			},
+			{
+				"tagEn": "batch cooking",
+				"tagGr": "μαγείρεμα σε μεγάλες ποσότητες"
+			},
+			{
+				"tagEn": "freezer friendly",
+				"tagGr": "κατάλληλο για κατάψυξη"
+			}
+		],
+		"images": [
+			"https://example.com/images/bolognese-sauce-thermomix.jpg"
+		],
+		"createdAt": "2026-11-03T12:00:00Z",
+		"updatedAt": "2026-11-03T12:00:00Z"
+	},
+	{
+		"recipeId": 23,
+		"recipeNameEn": "Hummus in Thermomix",
+		"recipeNameGr": "Χούμους στο Thermomix",
+		"prepTime": 5,
+		"cookTime": 0,
+		"totalTime": 5,
+		"servings": 6,
+		"vegan": true,
+		"vegetarian": true,
+		"cuisines": [
+			{
+				"cuisineId": 13
+			}
+		],
+		"ingredients": [
+			{
+				"ingredient": {
+					"ingredientId": 57
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 400,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 140
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 60,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 141
+				},
+				"measurement": {
+					"measurementTypeId": 15
+				},
+				"quantity": 45,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 43
+				},
+				"measurement": {
+					"measurementTypeId": 13
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 132
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 0.5,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 3
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 0.5,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 99
+				},
+				"measurement": {
+					"measurementTypeId": 15
+				},
+				"quantity": 60,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 14
+				},
+				"measurement": {
+					"measurementTypeId": 15
+				},
+				"quantity": 40,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 135
+				},
+				"measurement": {
+					"measurementTypeId": 17
+				},
+				"quantity": 1,
+				"optional": true
+			}
+		],
+		"steps": [
+			{
+				"stepNumber": 1,
+				"stepEn": "Drop the garlic through the lid onto the spinning blades and chop for 3 seconds on speed 7.",
+				"stepGr": "Ρίξτε το σκόρδο από το άνοιγμα του καπακιού ενώ γυρίζουν οι λεπίδες και ψιλοκόψτε για 3 δευτερόλεπτα στην ταχύτητα 7.",
+				"time": 1
+			},
+			{
+				"stepNumber": 2,
+				"stepEn": "Add the chickpeas, tahini, lemon juice, cumin, salt and cold water. Blend for 30 seconds on speed 7, then scrape down the sides.",
+				"stepGr": "Προσθέστε τα ρεβίθια, το ταχίνι, τον χυμό λεμονιού, το κύμινο, το αλάτι και το κρύο νερό. Αναμείξτε για 30 δευτερόλεπτα στην ταχύτητα 7 και σκουπίστε τα τοιχώματα.",
+				"time": 2
+			},
+			{
+				"stepNumber": 3,
+				"stepEn": "Blend for 20 seconds on speed 6 while pouring the olive oil through the lid opening. If too thick, add a tablespoon of cold water and blend for 10 seconds on speed 5.",
+				"stepGr": "Αναμείξτε για 20 δευτερόλεπτα στην ταχύτητα 6 ρίχνοντας το ελαιόλαδο από το άνοιγμα του καπακιού. Αν είναι πολύ πηχτό, προσθέστε μία κουταλιά κρύο νερό και αναμείξτε για 10 δευτερόλεπτα στην ταχύτητα 5.",
+				"time": 1
+			},
+			{
+				"stepNumber": 4,
+				"stepEn": "Serve with a drizzle of olive oil and a sprinkle of paprika.",
+				"stepGr": "Σερβίρετε με λίγο ελαιόλαδο και πάπρικα από πάνω.",
+				"time": 1
+			}
+		],
+		"nutritionalInfo": {
+			"calories": 190,
+			"protein": 6,
+			"carbs": 16,
+			"fat": 12
+		},
+		"difficulty": "easy",
+		"tags": [
+			{
+				"tagEn": "dip",
+				"tagGr": "ντιπ"
+			},
+			{
+				"tagEn": "thermomix",
+				"tagGr": "thermomix"
+			},
+			{
+				"tagEn": "tm31",
+				"tagGr": "tm31"
+			},
+			{
+				"tagEn": "vegan",
+				"tagGr": "βίγκαν"
+			},
+			{
+				"tagEn": "quick",
+				"tagGr": "γρήγορο"
+			},
+			{
+				"tagEn": "no cook",
+				"tagGr": "χωρίς μαγείρεμα"
+			}
+		],
+		"images": [
+			"https://example.com/images/hummus-thermomix.jpg"
+		],
+		"createdAt": "2026-11-03T12:00:00Z",
+		"updatedAt": "2026-11-03T12:00:00Z"
+	},
+	{
+		"recipeId": 24,
+		"recipeNameEn": "Pizza Dough in Thermomix",
+		"recipeNameGr": "Ζύμη Πίτσας στο Thermomix",
+		"prepTime": 60,
+		"cookTime": 10,
+		"totalTime": 70,
+		"servings": 4,
+		"vegan": true,
+		"vegetarian": true,
+		"cuisines": [
+			{
+				"cuisineId": 1
+			}
+		],
+		"ingredients": [
+			{
+				"ingredient": {
+					"ingredientId": 99
+				},
+				"measurement": {
+					"measurementTypeId": 15
+				},
+				"quantity": 300,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 13
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 7,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 2
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 14
+				},
+				"measurement": {
+					"measurementTypeId": 15
+				},
+				"quantity": 30,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 98
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 500,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 3
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 2,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 131
+				},
+				"measurement": {
+					"measurementTypeId": 17
+				},
+				"quantity": 1,
+				"optional": true
+			}
+		],
+		"steps": [
+			{
+				"stepNumber": 1,
+				"stepEn": "Put the water, yeast, sugar and olive oil in the bowl and warm for 1 minute at 37°C, speed 1.",
+				"stepGr": "Βάλτε στον κάδο το νερό, τη μαγιά, τη ζάχαρη και το ελαιόλαδο και ζεστάνετε για 1 λεπτό στους 37°C, ταχύτητα 1.",
+				"time": 1
+			},
+			{
+				"stepNumber": 2,
+				"stepEn": "Add the flour and salt. Mix for 5 seconds on speed 6, then knead for 2 minutes on dough mode.",
+				"stepGr": "Προσθέστε το αλεύρι και το αλάτι. Ανακατέψτε για 5 δευτερόλεπτα στην ταχύτητα 6 και ζυμώστε για 2 λεπτά στη λειτουργία ζύμης.",
+				"time": 3
+			},
+			{
+				"stepNumber": 3,
+				"stepEn": "Transfer the dough to a lightly oiled bowl, cover, and leave in a warm place for 45 minutes until doubled in size.",
+				"stepGr": "Μεταφέρετε τη ζύμη σε ελαφρώς λαδωμένο μπολ, σκεπάστε και αφήστε σε ζεστό μέρος για 45 λεπτά μέχρι να διπλασιαστεί.",
+				"time": 45
+			},
+			{
+				"stepNumber": 4,
+				"stepEn": "Preheat the oven to 240°C. Divide the dough in two, roll out thinly, add toppings.",
+				"stepGr": "Προθερμάνετε το φούρνο στους 240°C. Χωρίστε τη ζύμη στα δύο, ανοίξτε λεπτά φύλλα και προσθέστε τα υλικά της επιλογής σας.",
+				"time": 5
+			},
+			{
+				"stepNumber": 5,
+				"stepEn": "Bake for 10 to 12 minutes until the crust is golden and the base is crisp.",
+				"stepGr": "Ψήστε για 10 με 12 λεπτά μέχρι η κρούστα να ροδίσει και η βάση να γίνει τραγανή.",
+				"time": 10
+			}
+		],
+		"nutritionalInfo": {
+			"calories": 495,
+			"protein": 15,
+			"carbs": 92,
+			"fat": 8
+		},
+		"difficulty": "medium",
+		"tags": [
+			{
+				"tagEn": "pizza",
+				"tagGr": "πίτσα"
+			},
+			{
+				"tagEn": "dough",
+				"tagGr": "ζύμη"
+			},
+			{
+				"tagEn": "thermomix",
+				"tagGr": "thermomix"
+			},
+			{
+				"tagEn": "tm31",
+				"tagGr": "tm31"
+			},
+			{
+				"tagEn": "vegan",
+				"tagGr": "βίγκαν"
+			},
+			{
+				"tagEn": "baking",
+				"tagGr": "ψήσιμο"
+			}
+		],
+		"images": [
+			"https://example.com/images/pizza-dough-thermomix.jpg"
+		],
+		"createdAt": "2026-11-03T12:00:00Z",
+		"updatedAt": "2026-11-03T12:00:00Z"
+	},
+	{
+		"recipeId": 25,
+		"recipeNameEn": "Air Fryer Crispy Chicken Wings (Ninja Foodi)",
+		"recipeNameGr": "Τραγανά Φτερούγια Κοτόπουλου στο Air Fryer (Ninja Foodi)",
+		"prepTime": 10,
+		"cookTime": 25,
+		"totalTime": 35,
+		"servings": 4,
+		"vegan": false,
+		"vegetarian": false,
+		"cuisines": [
+			{
+				"cuisineId": 19
+			}
+		],
+		"ingredients": [
+			{
+				"ingredient": {
+					"ingredientId": 142
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 800,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 8
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 2,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 114
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 93
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 3
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 70
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 0.5,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 14
+				},
+				"measurement": {
+					"measurementTypeId": 11
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 143
+				},
+				"measurement": {
+					"measurementTypeId": 11
+				},
+				"quantity": 3,
+				"optional": true
+			}
+		],
+		"steps": [
+			{
+				"stepNumber": 1,
+				"stepEn": "Pat the wings very dry with paper towels. Toss with baking powder, paprika, garlic powder, salt, pepper and oil.",
+				"stepGr": "Στεγνώστε πολύ καλά τις φτερούγες με χαρτί κουζίνας. Ανακατέψτε με το μπέικιν πάουντερ, την πάπρικα, τη σκόνη σκόρδου, το αλάτι, το πιπέρι και το λάδι.",
+				"time": 5
+			},
+			{
+				"stepNumber": 2,
+				"stepEn": "Place the Cook & Crisp basket in the pot, add the wings in a mostly single layer, and close the crisping lid.",
+				"stepGr": "Τοποθετήστε το καλάθι Cook & Crisp στην κατσαρόλα, προσθέστε τις φτερούγες σχεδόν σε ένα στρώμα και κλείστε το καπάκι air crisp.",
+				"time": 1
+			},
+			{
+				"stepNumber": 3,
+				"stepEn": "Select Air Crisp, set to 200°C for 12 minutes, and press start.",
+				"stepGr": "Επιλέξτε Air Crisp, ρυθμίστε στους 200°C για 12 λεπτά και πατήστε έναρξη.",
+				"time": 12
+			},
+			{
+				"stepNumber": 4,
+				"stepEn": "Open the lid, flip the wings, and Air Crisp for another 12 minutes until deep golden and the inside reaches 74°C.",
+				"stepGr": "Ανοίξτε το καπάκι, γυρίστε τις φτερούγες και συνεχίστε με Air Crisp για άλλα 12 λεπτά μέχρι να ροδίσουν και το εσωτερικό να φτάσει τους 74°C.",
+				"time": 12
+			},
+			{
+				"stepNumber": 5,
+				"stepEn": "Toss with BBQ or hot sauce if using, and serve straight away.",
+				"stepGr": "Ανακατέψτε με σάλτσα μπάρμπεκιου ή καυτερή αν θέλετε και σερβίρετε αμέσως.",
+				"time": 1
+			}
+		],
+		"nutritionalInfo": {
+			"calories": 350,
+			"protein": 28,
+			"carbs": 2,
+			"fat": 25
+		},
+		"difficulty": "easy",
+		"tags": [
+			{
+				"tagEn": "chicken",
+				"tagGr": "κοτόπουλο"
+			},
+			{
+				"tagEn": "air fryer",
+				"tagGr": "air fryer"
+			},
+			{
+				"tagEn": "ninja foodi",
+				"tagGr": "ninja foodi"
+			},
+			{
+				"tagEn": "appetizer",
+				"tagGr": "ορεκτικό"
+			},
+			{
+				"tagEn": "party food",
+				"tagGr": "για παρέα"
+			}
+		],
+		"images": [
+			"https://example.com/images/air-fryer-chicken-wings.jpg"
+		],
+		"createdAt": "2026-11-03T12:00:00Z",
+		"updatedAt": "2026-11-03T12:00:00Z"
+	},
+	{
+		"recipeId": 26,
+		"recipeNameEn": "Beef Chilli in the Ninja Foodi (Pressure Cooker)",
+		"recipeNameGr": "Τσίλι με Μοσχαρίσιο Κιμά στο Ninja Foodi (Χύτρα Ταχύτητας)",
+		"prepTime": 10,
+		"cookTime": 50,
+		"totalTime": 60,
+		"servings": 6,
+		"vegan": false,
+		"vegetarian": false,
+		"cuisines": [
+			{
+				"cuisineId": 6
+			}
+		],
+		"ingredients": [
+			{
+				"ingredient": {
+					"ingredientId": 14
+				},
+				"measurement": {
+					"measurementTypeId": 11
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 42
+				},
+				"measurement": {
+					"measurementTypeId": 9
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 44
+				},
+				"measurement": {
+					"measurementTypeId": 9
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 43
+				},
+				"measurement": {
+					"measurementTypeId": 13
+				},
+				"quantity": 3,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 139
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 500,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 118
+				},
+				"measurement": {
+					"measurementTypeId": 11
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 132
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 2,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 114
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 84
+				},
+				"measurement": {
+					"measurementTypeId": 11
+				},
+				"quantity": 2,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 40
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 400,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 144
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 400,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 99
+				},
+				"measurement": {
+					"measurementTypeId": 15
+				},
+				"quantity": 250,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 82
+				},
+				"measurement": {
+					"measurementTypeId": 9
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 3
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 70
+				},
+				"measurement": {
+					"measurementTypeId": 17
+				},
+				"quantity": 1,
+				"optional": false
+			}
+		],
+		"steps": [
+			{
+				"stepNumber": 1,
+				"stepEn": "With the pressure lid off, select Sear/Sauté on HI. Add the oil, onion and pepper and cook for 4 minutes, then add the garlic for 30 seconds.",
+				"stepGr": "Με το καπάκι πίεσης αφαιρεμένο, επιλέξτε Sear/Sauté στο HI. Προσθέστε το λάδι, το κρεμμύδι και την πιπεριά και μαγειρέψτε 4 λεπτά, μετά προσθέστε το σκόρδο για 30 δευτερόλεπτα.",
+				"time": 5
+			},
+			{
+				"stepNumber": 2,
+				"stepEn": "Add the beef and brown for 6 minutes, breaking it up with a spoon.",
+				"stepGr": "Προσθέστε τον κιμά και ροδίστε για 6 λεπτά, διαλύοντάς τον με ένα κουτάλι.",
+				"time": 6
+			},
+			{
+				"stepNumber": 3,
+				"stepEn": "Stir in the chili powder, cumin, paprika and tomato paste and cook for 1 minute.",
+				"stepGr": "Ανακατέψτε το τσίλι, το κύμινο, την πάπρικα και τον πελτέ και μαγειρέψτε για 1 λεπτό.",
+				"time": 1
+			},
+			{
+				"stepNumber": 4,
+				"stepEn": "Add the tomatoes, beans, water, stock cube, salt and pepper. Scrape the bottom of the pot well so nothing sticks and triggers a burn warning.",
+				"stepGr": "Προσθέστε τις ντομάτες, τα φασόλια, το νερό, τον κύβο, το αλάτι και το πιπέρι. Ξύστε καλά τον πάτο της κατσαρόλας ώστε να μην κολλήσει τίποτα και εμφανιστεί προειδοποίηση burn.",
+				"time": 2
+			},
+			{
+				"stepNumber": 5,
+				"stepEn": "Fit the pressure lid, turn the valve to SEAL, and pressure cook on HI for 15 minutes.",
+				"stepGr": "Βάλτε το καπάκι πίεσης, γυρίστε τη βαλβίδα στο SEAL και μαγειρέψτε σε πίεση HI για 15 λεπτά.",
+				"time": 15
+			},
+			{
+				"stepNumber": 6,
+				"stepEn": "Let the pressure release naturally for 10 minutes, then turn the valve to VENT to release the rest.",
+				"stepGr": "Αφήστε την πίεση να φύγει φυσικά για 10 λεπτά και μετά γυρίστε τη βαλβίδα στο VENT για να φύγει η υπόλοιπη.",
+				"time": 10
+			},
+			{
+				"stepNumber": 7,
+				"stepEn": "Stir. If the chilli is too thin, simmer on Sear/Sauté for 5 minutes with the lid off. Serve with rice or tortillas.",
+				"stepGr": "Ανακατέψτε. Αν το τσίλι είναι αραιό, αφήστε το να σιγοβράσει με Sear/Sauté για 5 λεπτά χωρίς καπάκι. Σερβίρετε με ρύζι ή τορτίγιες.",
+				"time": 5
+			}
+		],
+		"nutritionalInfo": {
+			"calories": 340,
+			"protein": 28,
+			"carbs": 22,
+			"fat": 15
+		},
+		"difficulty": "easy",
+		"tags": [
+			{
+				"tagEn": "chilli",
+				"tagGr": "τσίλι"
+			},
+			{
+				"tagEn": "pressure cooker",
+				"tagGr": "χύτρα ταχύτητας"
+			},
+			{
+				"tagEn": "ninja foodi",
+				"tagGr": "ninja foodi"
+			},
+			{
+				"tagEn": "beef",
+				"tagGr": "μοσχάρι"
+			},
+			{
+				"tagEn": "batch cooking",
+				"tagGr": "μαγείρεμα σε μεγάλες ποσότητες"
+			},
+			{
+				"tagEn": "freezer friendly",
+				"tagGr": "κατάλληλο για κατάψυξη"
+			}
+		],
+		"images": [
+			"https://example.com/images/beef-chilli-ninja-foodi.jpg"
+		],
+		"createdAt": "2026-11-03T12:00:00Z",
+		"updatedAt": "2026-11-03T12:00:00Z"
+	},
+	{
+		"recipeId": 27,
+		"recipeNameEn": "Air Fryer Honey Soy Salmon with Broccoli (Ninja Foodi)",
+		"recipeNameGr": "Σολομός με Μέλι και Σόγια με Μπρόκολο στο Air Fryer (Ninja Foodi)",
+		"prepTime": 15,
+		"cookTime": 10,
+		"totalTime": 25,
+		"servings": 4,
+		"vegan": false,
+		"vegetarian": false,
+		"cuisines": [
+			{
+				"cuisineId": 19
+			}
+		],
+		"ingredients": [
+			{
+				"ingredient": {
+					"ingredientId": 34
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 600,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 38
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 300,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 14
+				},
+				"measurement": {
+					"measurementTypeId": 11
+				},
+				"quantity": 2,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 63
+				},
+				"measurement": {
+					"measurementTypeId": 11
+				},
+				"quantity": 2,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 12
+				},
+				"measurement": {
+					"measurementTypeId": 11
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 43
+				},
+				"measurement": {
+					"measurementTypeId": 13
+				},
+				"quantity": 2,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 145
+				},
+				"measurement": {
+					"measurementTypeId": 9
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 3
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 0.5,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 70
+				},
+				"measurement": {
+					"measurementTypeId": 17
+				},
+				"quantity": 1,
+				"optional": false
+			}
+		],
+		"steps": [
+			{
+				"stepNumber": 1,
+				"stepEn": "Mix the soy sauce, honey, minced garlic, 1 tablespoon of oil and the juice of half the lemon. Brush over the salmon and marinate for 10 minutes.",
+				"stepGr": "Ανακατέψτε τη σόγια, το μέλι, το ψιλοκομμένο σκόρδο, 1 κουταλιά ελαιόλαδο και το χυμό από το μισό λεμόνι. Αλείψτε τον σολομό και αφήστε να μαριναριστεί για 10 λεπτά.",
+				"time": 10
+			},
+			{
+				"stepNumber": 2,
+				"stepEn": "Toss the broccoli with the remaining oil, salt and pepper.",
+				"stepGr": "Ανακατέψτε το μπρόκολο με το υπόλοιπο λάδι, το αλάτι και το πιπέρι.",
+				"time": 2
+			},
+			{
+				"stepNumber": 3,
+				"stepEn": "Place the Cook & Crisp basket in the pot. Put the salmon skin-side down in the basket with the broccoli around it, and close the crisping lid.",
+				"stepGr": "Τοποθετήστε το καλάθι Cook & Crisp στην κατσαρόλα. Βάλτε τον σολομό με το δέρμα προς τα κάτω στο καλάθι και το μπρόκολο γύρω του και κλείστε το καπάκι air crisp.",
+				"time": 1
+			},
+			{
+				"stepNumber": 4,
+				"stepEn": "Select Air Crisp at 190°C for 9 to 10 minutes, until the salmon flakes easily and reaches 63°C inside.",
+				"stepGr": "Επιλέξτε Air Crisp στους 190°C για 9 με 10 λεπτά, μέχρι ο σολομός να ξεφλουδίζει εύκολα και να φτάσει τους 63°C στο εσωτερικό.",
+				"time": 10
+			},
+			{
+				"stepNumber": 5,
+				"stepEn": "Serve with lemon wedges from the remaining half lemon.",
+				"stepGr": "Σερβίρετε με φέτες λεμόνι από το υπόλοιπο μισό.",
+				"time": 1
+			}
+		],
+		"nutritionalInfo": {
+			"calories": 430,
+			"protein": 34,
+			"carbs": 10,
+			"fat": 27
+		},
+		"difficulty": "easy",
+		"tags": [
+			{
+				"tagEn": "fish",
+				"tagGr": "ψάρι"
+			},
+			{
+				"tagEn": "salmon",
+				"tagGr": "σολομός"
+			},
+			{
+				"tagEn": "air fryer",
+				"tagGr": "air fryer"
+			},
+			{
+				"tagEn": "ninja foodi",
+				"tagGr": "ninja foodi"
+			},
+			{
+				"tagEn": "quick",
+				"tagGr": "γρήγορο"
+			},
+			{
+				"tagEn": "healthy",
+				"tagGr": "υγιεινό"
+			}
+		],
+		"images": [
+			"https://example.com/images/honey-soy-salmon-air-fryer.jpg"
+		],
+		"createdAt": "2026-11-03T12:00:00Z",
+		"updatedAt": "2026-11-03T12:00:00Z"
+	},
+	{
+		"recipeId": 28,
+		"recipeNameEn": "Whole Roast Chicken in the Ninja Foodi (TenderCrisp)",
+		"recipeNameGr": "Ολόκληρο Ψητό Κοτόπουλο στο Ninja Foodi (TenderCrisp)",
+		"prepTime": 10,
+		"cookTime": 50,
+		"totalTime": 60,
+		"servings": 5,
+		"vegan": false,
+		"vegetarian": false,
+		"cuisines": [
+			{
+				"cuisineId": 19
+			}
+		],
+		"ingredients": [
+			{
+				"ingredient": {
+					"ingredientId": 146
+				},
+				"measurement": {
+					"measurementTypeId": 12
+				},
+				"quantity": 1.5,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 14
+				},
+				"measurement": {
+					"measurementTypeId": 11
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 3
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 2,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 70
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 114
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 93
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 124
+				},
+				"measurement": {
+					"measurementTypeId": 15
+				},
+				"quantity": 250,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 145
+				},
+				"measurement": {
+					"measurementTypeId": 9
+				},
+				"quantity": 1,
+				"optional": true
+			}
+		],
+		"steps": [
+			{
+				"stepNumber": 1,
+				"stepEn": "Remove any giblets and pat the chicken completely dry. Rub with the oil, salt, pepper, paprika and garlic powder. Put the halved lemon in the cavity if using.",
+				"stepGr": "Αφαιρέστε τα εντόσθια και στεγνώστε εντελώς το κοτόπουλο. Τρίψτε το με το λάδι, το αλάτι, το πιπέρι, την πάπρικα και τη σκόνη σκόρδου. Βάλτε το μισό λεμόνι στην κοιλιά αν το χρησιμοποιείτε.",
+				"time": 10
+			},
+			{
+				"stepNumber": 2,
+				"stepEn": "Pour the stock into the pot and set the reversible rack in the lower position. Place the chicken breast-side up on the rack.",
+				"stepGr": "Ρίξτε τον ζωμό στην κατσαρόλα και τοποθετήστε το αναστρέψιμο ράφι στη χαμηλή θέση. Βάλτε το κοτόπουλο με το στήθος προς τα πάνω πάνω στο ράφι.",
+				"time": 2
+			},
+			{
+				"stepNumber": 3,
+				"stepEn": "Fit the pressure lid, turn the valve to SEAL, and pressure cook on HI for 20 minutes.",
+				"stepGr": "Βάλτε το καπάκι πίεσης, γυρίστε τη βαλβίδα στο SEAL και μαγειρέψτε σε πίεση HI για 20 λεπτά.",
+				"time": 20
+			},
+			{
+				"stepNumber": 4,
+				"stepEn": "Natural release for 5 minutes, then turn the valve to VENT to release the remaining pressure.",
+				"stepGr": "Φυσική αποσυμπίεση για 5 λεπτά και μετά γυρίστε τη βαλβίδα στο VENT για να φύγει η υπόλοιπη πίεση.",
+				"time": 5
+			},
+			{
+				"stepNumber": 5,
+				"stepEn": "Swap to the crisping lid. Select Air Crisp at 200°C for 15 minutes until the skin is golden. The thickest part of the thigh must reach 74°C; crisp a few minutes longer if needed.",
+				"stepGr": "Αλλάξτε στο καπάκι air crisp. Επιλέξτε Air Crisp στους 200°C για 15 λεπτά μέχρι το δέρμα να ροδίσει. Το παχύτερο σημείο του μηρού πρέπει να φτάσει τους 74°C. Συνεχίστε μερικά λεπτά ακόμη αν χρειάζεται.",
+				"time": 15
+			},
+			{
+				"stepNumber": 6,
+				"stepEn": "Rest the chicken for 10 minutes before carving.",
+				"stepGr": "Αφήστε το κοτόπουλο να ξεκουραστεί για 10 λεπτά πριν το κόψετε.",
+				"time": 10
+			}
+		],
+		"nutritionalInfo": {
+			"calories": 420,
+			"protein": 38,
+			"carbs": 1,
+			"fat": 29
+		},
+		"difficulty": "medium",
+		"tags": [
+			{
+				"tagEn": "chicken",
+				"tagGr": "κοτόπουλο"
+			},
+			{
+				"tagEn": "roast",
+				"tagGr": "ψητό"
+			},
+			{
+				"tagEn": "tendercrisp",
+				"tagGr": "tendercrisp"
+			},
+			{
+				"tagEn": "ninja foodi",
+				"tagGr": "ninja foodi"
+			},
+			{
+				"tagEn": "pressure cooker",
+				"tagGr": "χύτρα ταχύτητας"
+			},
+			{
+				"tagEn": "sunday lunch",
+				"tagGr": "κυριακάτικο γεύμα"
+			}
+		],
+		"images": [
+			"https://example.com/images/whole-roast-chicken-ninja-foodi.jpg"
+		],
+		"createdAt": "2026-11-03T12:00:00Z",
+		"updatedAt": "2026-11-03T12:00:00Z"
+	},
+	{
+		"recipeId": 29,
+		"recipeNameEn": "Greek Lemon Potatoes in the Ninja Foodi",
+		"recipeNameGr": "Λεμονάτες Πατάτες στο Ninja Foodi",
+		"prepTime": 10,
+		"cookTime": 35,
+		"totalTime": 45,
+		"servings": 4,
+		"vegan": true,
+		"vegetarian": true,
+		"cuisines": [
+			{
+				"cuisineId": 8
+			}
+		],
+		"ingredients": [
+			{
+				"ingredient": {
+					"ingredientId": 41
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 1000,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 14
+				},
+				"measurement": {
+					"measurementTypeId": 15
+				},
+				"quantity": 60,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 43
+				},
+				"measurement": {
+					"measurementTypeId": 13
+				},
+				"quantity": 4,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 123
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 2,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 141
+				},
+				"measurement": {
+					"measurementTypeId": 15
+				},
+				"quantity": 60,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 99
+				},
+				"measurement": {
+					"measurementTypeId": 15
+				},
+				"quantity": 250,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 3
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 70
+				},
+				"measurement": {
+					"measurementTypeId": 17
+				},
+				"quantity": 1,
+				"optional": false
+			}
+		],
+		"steps": [
+			{
+				"stepNumber": 1,
+				"stepEn": "Peel the potatoes and cut them into large wedges, about 4 cm thick.",
+				"stepGr": "Ξεφλουδίστε τις πατάτες και κόψτε τες σε μεγάλες φέτες, πάχους περίπου 4 εκ.",
+				"time": 5
+			},
+			{
+				"stepNumber": 2,
+				"stepEn": "With the pressure lid off, select Sear/Sauté on HI. Heat the oil, add the garlic and oregano for 1 minute, then the potatoes for 3 minutes, stirring to coat.",
+				"stepGr": "Με το καπάκι πίεσης αφαιρεμένο, επιλέξτε Sear/Sauté στο HI. Ζεστάνετε το λάδι, προσθέστε το σκόρδο και τη ρίγανη για 1 λεπτό και μετά τις πατάτες για 3 λεπτά, ανακατεύοντας.",
+				"time": 9
+			},
+			{
+				"stepNumber": 3,
+				"stepEn": "Add the lemon juice, water, salt and pepper and scrape the bottom of the pot.",
+				"stepGr": "Προσθέστε το χυμό λεμονιού, το νερό, το αλάτι και το πιπέρι και ξύστε τον πάτο της κατσαρόλας.",
+				"time": 1
+			},
+			{
+				"stepNumber": 4,
+				"stepEn": "Fit the pressure lid, turn the valve to SEAL, and pressure cook on HI for 4 minutes. Quick release by turning the valve to VENT.",
+				"stepGr": "Βάλτε το καπάκι πίεσης, γυρίστε τη βαλβίδα στο SEAL και μαγειρέψτε σε πίεση HI για 4 λεπτά. Άμεση αποσυμπίεση γυρίζοντας τη βαλβίδα στο VENT.",
+				"time": 12
+			},
+			{
+				"stepNumber": 5,
+				"stepEn": "Remove the lid and carefully ladle out most of the remaining liquid, leaving a few tablespoons.",
+				"stepGr": "Αφαιρέστε το καπάκι και αφαιρέστε προσεκτικά με κουτάλα το περισσότερο υγρό, αφήνοντας λίγες κουταλιές.",
+				"time": 2
+			},
+			{
+				"stepNumber": 6,
+				"stepEn": "Close the crisping lid and Air Crisp at 200°C for 10 minutes, stirring once halfway, until golden at the edges.",
+				"stepGr": "Κλείστε το καπάκι air crisp και ψήστε με Air Crisp στους 200°C για 10 λεπτά, ανακατεύοντας μία φορά στη μέση, μέχρι να ροδίσουν στις άκρες.",
+				"time": 10
+			}
+		],
+		"nutritionalInfo": {
+			"calories": 280,
+			"protein": 4,
+			"carbs": 42,
+			"fat": 11
+		},
+		"difficulty": "easy",
+		"tags": [
+			{
+				"tagEn": "potatoes",
+				"tagGr": "πατάτες"
+			},
+			{
+				"tagEn": "side dish",
+				"tagGr": "συνοδευτικό"
+			},
+			{
+				"tagEn": "Greek",
+				"tagGr": "Ελληνικό"
+			},
+			{
+				"tagEn": "ninja foodi",
+				"tagGr": "ninja foodi"
+			},
+			{
+				"tagEn": "vegan",
+				"tagGr": "βίγκαν"
+			},
+			{
+				"tagEn": "lemon",
+				"tagGr": "λεμόνι"
+			}
+		],
+		"images": [
+			"https://example.com/images/greek-lemon-potatoes-ninja-foodi.jpg"
+		],
+		"createdAt": "2026-11-03T12:00:00Z",
+		"updatedAt": "2026-11-03T12:00:00Z"
+	},
+	{
+		"recipeId": 30,
+		"recipeNameEn": "Hungarian Goulash Soup in the Ninja Foodi",
+		"recipeNameGr": "Ουγγρική Σούπα Γκούλας στο Ninja Foodi",
+		"prepTime": 15,
+		"cookTime": 65,
+		"totalTime": 80,
+		"servings": 6,
+		"vegan": false,
+		"vegetarian": false,
+		"cuisines": [
+			{
+				"cuisineId": 25
+			}
+		],
+		"ingredients": [
+			{
+				"ingredient": {
+					"ingredientId": 14
+				},
+				"measurement": {
+					"measurementTypeId": 11
+				},
+				"quantity": 2,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 42
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 400,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 43
+				},
+				"measurement": {
+					"measurementTypeId": 13
+				},
+				"quantity": 3,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 147
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 700,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 135
+				},
+				"measurement": {
+					"measurementTypeId": 11
+				},
+				"quantity": 2,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 148
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 84
+				},
+				"measurement": {
+					"measurementTypeId": 11
+				},
+				"quantity": 2,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 99
+				},
+				"measurement": {
+					"measurementTypeId": 15
+				},
+				"quantity": 1000,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 82
+				},
+				"measurement": {
+					"measurementTypeId": 9
+				},
+				"quantity": 2,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 40
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 200,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 37
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 200,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 105
+				},
+				"measurement": {
+					"measurementTypeId": 9
+				},
+				"quantity": 2,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 3
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 1.5,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 70
+				},
+				"measurement": {
+					"measurementTypeId": 17
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 41
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 400,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 44
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 150,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 149
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 100,
+				"optional": true
+			},
+			{
+				"ingredient": {
+					"ingredientId": 88
+				},
+				"measurement": {
+					"measurementTypeId": 18
+				},
+				"quantity": 0.5,
+				"optional": true
+			}
+		],
+		"steps": [
+			{
+				"stepNumber": 1,
+				"stepEn": "Pat the beef dry and cut into 2.5 cm cubes. Peel the potatoes and cut into 2 cm cubes; keep them in cold water until needed.",
+				"stepGr": "Στεγνώστε το μοσχάρι και κόψτε το σε κύβους 2,5 εκ. Ξεφλουδίστε τις πατάτες και κόψτε τες σε κύβους 2 εκ. Κρατήστε τες σε κρύο νερό μέχρι να χρειαστούν.",
+				"time": 10
+			},
+			{
+				"stepNumber": 2,
+				"stepEn": "With the pressure lid off, select Sear/Sauté on HI. Add the oil and onions and cook for 6 minutes until soft, then add the garlic for 30 seconds.",
+				"stepGr": "Με το καπάκι πίεσης αφαιρεμένο, επιλέξτε Sear/Sauté στο HI. Προσθέστε το λάδι και τα κρεμμύδια και μαγειρέψτε 6 λεπτά μέχρι να μαλακώσουν και μετά το σκόρδο για 30 δευτερόλεπτα.",
+				"time": 7
+			},
+			{
+				"stepNumber": 3,
+				"stepEn": "Add the beef and salt and cook for 5 minutes, stirring, until it is no longer pink.",
+				"stepGr": "Προσθέστε το μοσχάρι και το αλάτι και μαγειρέψτε για 5 λεπτά, ανακατεύοντας, μέχρι να μην είναι πια ροζ.",
+				"time": 5
+			},
+			{
+				"stepNumber": 4,
+				"stepEn": "Stir in the paprika, caraway and tomato paste and cook for only 30 seconds, then add the water straight away. Burnt paprika turns the soup bitter.",
+				"stepGr": "Ανακατέψτε την πάπρικα, το καραβεΐ και τον πελτέ και μαγειρέψτε μόνο 30 δευτερόλεπτα και μετά προσθέστε αμέσως το νερό. Η καμένη πάπρικα πικρίζει τη σούπα.",
+				"time": 1
+			},
+			{
+				"stepNumber": 5,
+				"stepEn": "Add the stock cubes, tomatoes, carrots, bay leaves and pepper. Scrape the bottom of the pot well so nothing sticks.",
+				"stepGr": "Προσθέστε τους κύβους, τις ντομάτες, τα καρότα, τα φύλλα δάφνης και το πιπέρι. Ξύστε καλά τον πάτο της κατσαρόλας ώστε να μην κολλήσει τίποτα.",
+				"time": 2
+			},
+			{
+				"stepNumber": 6,
+				"stepEn": "Fit the pressure lid, turn the valve to SEAL and pressure cook on HI for 20 minutes.",
+				"stepGr": "Βάλτε το καπάκι πίεσης, γυρίστε τη βαλβίδα στο SEAL και μαγειρέψτε σε πίεση HI για 20 λεπτά.",
+				"time": 20
+			},
+			{
+				"stepNumber": 7,
+				"stepEn": "Natural release for 10 minutes, then turn the valve to VENT to release the rest.",
+				"stepGr": "Φυσική αποσυμπίεση για 10 λεπτά και μετά γυρίστε τη βαλβίδα στο VENT για να φύγει η υπόλοιπη πίεση.",
+				"time": 10
+			},
+			{
+				"stepNumber": 8,
+				"stepEn": "Open the lid and add the drained potatoes and the bell pepper. Re-seal and pressure cook on HI for 3 minutes, then quick release.",
+				"stepGr": "Ανοίξτε το καπάκι και προσθέστε τις στραγγισμένες πατάτες και την πιπεριά. Κλείστε ξανά και μαγειρέψτε σε πίεση HI για 3 λεπτά και μετά κάντε άμεση αποσυμπίεση.",
+				"time": 8
+			},
+			{
+				"stepNumber": 9,
+				"stepEn": "Remove the bay leaves, taste and adjust the seasoning. Serve topped with sour cream and parsley.",
+				"stepGr": "Αφαιρέστε τα φύλλα δάφνης, δοκιμάστε και διορθώστε τα καρυκεύματα. Σερβίρετε με ξινή κρέμα και μαϊντανό από πάνω.",
+				"time": 1
+			}
+		],
+		"nutritionalInfo": {
+			"calories": 330,
+			"protein": 28,
+			"carbs": 22,
+			"fat": 15
+		},
+		"difficulty": "medium",
+		"tags": [
+			{
+				"tagEn": "soup",
+				"tagGr": "σούπα"
+			},
+			{
+				"tagEn": "goulash",
+				"tagGr": "γκούλας"
+			},
+			{
+				"tagEn": "Hungarian",
+				"tagGr": "Ουγγρικό"
+			},
+			{
+				"tagEn": "beef",
+				"tagGr": "μοσχάρι"
+			},
+			{
+				"tagEn": "pressure cooker",
+				"tagGr": "χύτρα ταχύτητας"
+			},
+			{
+				"tagEn": "ninja foodi",
+				"tagGr": "ninja foodi"
+			},
+			{
+				"tagEn": "freezer friendly",
+				"tagGr": "κατάλληλο για κατάψυξη"
+			}
+		],
+		"images": [
+			"https://example.com/images/hungarian-goulash-soup-ninja-foodi.jpg"
+		],
+		"createdAt": "2026-11-03T12:00:00Z",
+		"updatedAt": "2026-11-03T12:00:00Z"
+	},
+	{
+		"recipeId": 31,
+		"recipeNameEn": "Greek Lentil Soup (Fakes) in Thermomix",
+		"recipeNameGr": "Φακές Σούπα στο Thermomix",
+		"prepTime": 5,
+		"cookTime": 35,
+		"totalTime": 40,
+		"servings": 4,
+		"vegan": true,
+		"vegetarian": true,
+		"cuisines": [
+			{
+				"cuisineId": 8
+			}
+		],
+		"ingredients": [
+			{
+				"ingredient": {
+					"ingredientId": 42
+				},
+				"measurement": {
+					"measurementTypeId": 9
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 37
+				},
+				"measurement": {
+					"measurementTypeId": 9
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 83
+				},
+				"measurement": {
+					"measurementTypeId": 9
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 43
+				},
+				"measurement": {
+					"measurementTypeId": 13
+				},
+				"quantity": 3,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 14
+				},
+				"measurement": {
+					"measurementTypeId": 15
+				},
+				"quantity": 60,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 56
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 250,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 84
+				},
+				"measurement": {
+					"measurementTypeId": 11
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 105
+				},
+				"measurement": {
+					"measurementTypeId": 9
+				},
+				"quantity": 2,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 123
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 99
+				},
+				"measurement": {
+					"measurementTypeId": 15
+				},
+				"quantity": 1000,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 3
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 70
+				},
+				"measurement": {
+					"measurementTypeId": 17
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 64
+				},
+				"measurement": {
+					"measurementTypeId": 11
+				},
+				"quantity": 1,
+				"optional": true
+			}
+		],
+		"steps": [
+			{
+				"stepNumber": 1,
+				"stepEn": "Quarter the onion, cut the carrot and celery in chunks and add to the bowl with the garlic. Chop for 5 seconds on speed 5 and scrape down the sides.",
+				"stepGr": "Κόψτε το κρεμμύδι στα τέσσερα, το καρότο και το σέλινο σε κομμάτια και βάλτε τα στον κάδο με το σκόρδο. Ψιλοκόψτε για 5 δευτερόλεπτα στην ταχύτητα 5 και σκουπίστε τα τοιχώματα.",
+				"time": 1
+			},
+			{
+				"stepNumber": 2,
+				"stepEn": "Add 30 ml of the olive oil and sauté for 3 minutes at 100°C, speed 1.",
+				"stepGr": "Προσθέστε 30 ml από το ελαιόλαδο και σοτάρετε για 3 λεπτά στους 100°C, ταχύτητα 1.",
+				"time": 3
+			},
+			{
+				"stepNumber": 3,
+				"stepEn": "Rinse the lentils and add them with the tomato paste, bay leaves, oregano, water and salt. Cook for 30 minutes at 100°C, speed 1, reverse direction, with the measuring cup in place. Stay below the MAX line.",
+				"stepGr": "Ξεπλύνετε τις φακές και προσθέστε τες με τον πελτέ, τη δάφνη, τη ρίγανη, το νερό και το αλάτι. Μαγειρέψτε για 30 λεπτά στους 100°C, ταχύτητα 1, αντίστροφη κίνηση, με τον δοσομετρητή στη θέση του. Μην υπερβείτε τη γραμμή MAX.",
+				"time": 30
+			},
+			{
+				"stepNumber": 4,
+				"stepEn": "Check that the lentils are tender; if not, cook for 5 more minutes. Remove the bay leaves, stir in the pepper and the remaining oil.",
+				"stepGr": "Ελέγξτε ότι οι φακές είναι μαλακές. Αν όχι, μαγειρέψτε άλλα 5 λεπτά. Αφαιρέστε τη δάφνη και ανακατέψτε το πιπέρι και το υπόλοιπο λάδι.",
+				"time": 1
+			},
+			{
+				"stepNumber": 5,
+				"stepEn": "Serve hot, with a splash of vinegar if you like.",
+				"stepGr": "Σερβίρετε ζεστή, με λίγο ξύδι αν θέλετε.",
+				"time": 1
+			}
+		],
+		"nutritionalInfo": {
+			"calories": 280,
+			"protein": 14,
+			"carbs": 38,
+			"fat": 9
+		},
+		"difficulty": "easy",
+		"tags": [
+			{
+				"tagEn": "soup",
+				"tagGr": "σούπα"
+			},
+			{
+				"tagEn": "lentils",
+				"tagGr": "φακές"
+			},
+			{
+				"tagEn": "thermomix",
+				"tagGr": "thermomix"
+			},
+			{
+				"tagEn": "tm31",
+				"tagGr": "tm31"
+			},
+			{
+				"tagEn": "Greek",
+				"tagGr": "Ελληνικό"
+			},
+			{
+				"tagEn": "vegan",
+				"tagGr": "βίγκαν"
+			},
+			{
+				"tagEn": "lent",
+				"tagGr": "νηστίσιμο"
+			}
+		],
+		"images": [
+			"https://example.com/images/greek-lentil-soup-thermomix.jpg"
+		],
+		"createdAt": "2026-11-03T12:00:00Z",
+		"updatedAt": "2026-11-03T12:00:00Z"
+	},
+	{
+		"recipeId": 32,
+		"recipeNameEn": "Tzatziki in Thermomix",
+		"recipeNameGr": "Τζατζίκι στο Thermomix",
+		"prepTime": 15,
+		"cookTime": 0,
+		"totalTime": 15,
+		"servings": 6,
+		"vegan": false,
+		"vegetarian": true,
+		"cuisines": [
+			{
+				"cuisineId": 8
+			}
+		],
+		"ingredients": [
+			{
+				"ingredient": {
+					"ingredientId": 45
+				},
+				"measurement": {
+					"measurementTypeId": 9
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 3
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 0.5,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 43
+				},
+				"measurement": {
+					"measurementTypeId": 13
+				},
+				"quantity": 2,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 22
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 400,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 14
+				},
+				"measurement": {
+					"measurementTypeId": 11
+				},
+				"quantity": 2,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 64
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 150
+				},
+				"measurement": {
+					"measurementTypeId": 18
+				},
+				"quantity": 0.5,
+				"optional": true
+			}
+		],
+		"steps": [
+			{
+				"stepNumber": 1,
+				"stepEn": "Drop the garlic through the lid onto the spinning blades and chop for 3 seconds on speed 7. Tip into a bowl.",
+				"stepGr": "Ρίξτε το σκόρδο από το άνοιγμα του καπακιού ενώ γυρίζουν οι λεπίδες και ψιλοκόψτε για 3 δευτερόλεπτα στην ταχύτητα 7. Αδειάστε το σε ένα μπολ.",
+				"time": 1
+			},
+			{
+				"stepNumber": 2,
+				"stepEn": "Peel the cucumber, cut into chunks and chop for 3 seconds on speed 4 until coarsely grated.",
+				"stepGr": "Ξεφλουδίστε το αγγούρι, κόψτε το σε κομμάτια και ψιλοκόψτε για 3 δευτερόλεπτα στην ταχύτητα 4 μέχρι να γίνει χοντροτριμμένο.",
+				"time": 1
+			},
+			{
+				"stepNumber": 3,
+				"stepEn": "Tip the cucumber into a sieve, mix with the salt and leave for 10 minutes. Squeeze out as much liquid as you can.",
+				"stepGr": "Αδειάστε το αγγούρι σε σουρωτήρι, ανακατέψτε με το αλάτι και αφήστε για 10 λεπτά. Στύψτε όσο περισσότερο υγρό μπορείτε.",
+				"time": 10
+			},
+			{
+				"stepNumber": 4,
+				"stepEn": "Put the yogurt, drained cucumber, garlic, olive oil, vinegar and dill in the clean bowl and mix for 10 seconds on speed 2, reverse direction.",
+				"stepGr": "Βάλτε στον καθαρό κάδο το γιαούρτι, το στραγγισμένο αγγούρι, το σκόρδο, το ελαιόλαδο, το ξύδι και τον άνηθο και ανακατέψτε για 10 δευτερόλεπτα στην ταχύτητα 2, αντίστροφη κίνηση.",
+				"time": 1
+			},
+			{
+				"stepNumber": 5,
+				"stepEn": "Chill for at least 1 hour before serving.",
+				"stepGr": "Αφήστε στο ψυγείο για τουλάχιστον 1 ώρα πριν το σερβίρετε.",
+				"time": 1
+			}
+		],
+		"nutritionalInfo": {
+			"calories": 90,
+			"protein": 5,
+			"carbs": 4,
+			"fat": 6
+		},
+		"difficulty": "easy",
+		"tags": [
+			{
+				"tagEn": "dip",
+				"tagGr": "ντιπ"
+			},
+			{
+				"tagEn": "meze",
+				"tagGr": "μεζές"
+			},
+			{
+				"tagEn": "thermomix",
+				"tagGr": "thermomix"
+			},
+			{
+				"tagEn": "tm31",
+				"tagGr": "tm31"
+			},
+			{
+				"tagEn": "Greek",
+				"tagGr": "Ελληνικό"
+			},
+			{
+				"tagEn": "vegetarian",
+				"tagGr": "χορτοφαγικό"
+			},
+			{
+				"tagEn": "no cook",
+				"tagGr": "χωρίς μαγείρεμα"
+			}
+		],
+		"images": [
+			"https://example.com/images/tzatziki-thermomix.jpg"
+		],
+		"createdAt": "2026-11-03T12:00:00Z",
+		"updatedAt": "2026-11-03T12:00:00Z"
+	},
+	{
+		"recipeId": 33,
+		"recipeNameEn": "Béchamel Sauce in Thermomix",
+		"recipeNameGr": "Σάλτσα Μπεσαμέλ στο Thermomix",
+		"prepTime": 2,
+		"cookTime": 8,
+		"totalTime": 10,
+		"servings": 6,
+		"vegan": false,
+		"vegetarian": true,
+		"cuisines": [
+			{
+				"cuisineId": 2
+			}
+		],
+		"ingredients": [
+			{
+				"ingredient": {
+					"ingredientId": 4
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 50,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 1
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 50,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 6
+				},
+				"measurement": {
+					"measurementTypeId": 15
+				},
+				"quantity": 500,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 3
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 0.5,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 17
+				},
+				"measurement": {
+					"measurementTypeId": 17
+				},
+				"quantity": 1,
+				"optional": false
+			}
+		],
+		"steps": [
+			{
+				"stepNumber": 1,
+				"stepEn": "Put the milk, butter, flour, salt and a little grated nutmeg in the bowl.",
+				"stepGr": "Βάλτε στον κάδο το γάλα, το βούτυρο, το αλεύρι, το αλάτι και λίγο τριμμένο μοσχοκάρυδο.",
+				"time": 1
+			},
+			{
+				"stepNumber": 2,
+				"stepEn": "Cook for 8 minutes at 90°C, speed 4, with the measuring cup in place.",
+				"stepGr": "Μαγειρέψτε για 8 λεπτά στους 90°C, ταχύτητα 4, με τον δοσομετρητή στη θέση του.",
+				"time": 8
+			},
+			{
+				"stepNumber": 3,
+				"stepEn": "Whisk for 10 seconds on speed 4 if it looks lumpy. Use for lasagne, moussaka or pastitsio, or pour over cooked vegetables.",
+				"stepGr": "Αναμείξτε για 10 δευτερόλεπτα στην ταχύτητα 4 αν έχει σβώλους. Χρησιμοποιήστε για λαζάνια, μουσακά ή παστίτσιο ή ρίξτε το πάνω σε μαγειρεμένα λαχανικά.",
+				"time": 1
+			}
+		],
+		"nutritionalInfo": {
+			"calories": 110,
+			"protein": 3,
+			"carbs": 8,
+			"fat": 7
+		},
+		"difficulty": "easy",
+		"tags": [
+			{
+				"tagEn": "sauce",
+				"tagGr": "σάλτσα"
+			},
+			{
+				"tagEn": "béchamel",
+				"tagGr": "μπεσαμέλ"
+			},
+			{
+				"tagEn": "thermomix",
+				"tagGr": "thermomix"
+			},
+			{
+				"tagEn": "tm31",
+				"tagGr": "tm31"
+			},
+			{
+				"tagEn": "vegetarian",
+				"tagGr": "χορτοφαγικό"
+			},
+			{
+				"tagEn": "basic",
+				"tagGr": "βασική"
+			}
+		],
+		"images": [
+			"https://example.com/images/bechamel-thermomix.jpg"
+		],
+		"createdAt": "2026-11-03T12:00:00Z",
+		"updatedAt": "2026-11-03T12:00:00Z"
+	},
+	{
+		"recipeId": 34,
+		"recipeNameEn": "Greek Rice Pudding (Rizogalo) in Thermomix",
+		"recipeNameGr": "Ρυζόγαλο στο Thermomix",
+		"prepTime": 5,
+		"cookTime": 35,
+		"totalTime": 40,
+		"servings": 6,
+		"vegan": false,
+		"vegetarian": true,
+		"cuisines": [
+			{
+				"cuisineId": 8
+			}
+		],
+		"ingredients": [
+			{
+				"ingredient": {
+					"ingredientId": 6
+				},
+				"measurement": {
+					"measurementTypeId": 15
+				},
+				"quantity": 1000,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 54
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 100,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 2
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 100,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 7
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 16
+				},
+				"measurement": {
+					"measurementTypeId": 17
+				},
+				"quantity": 1,
+				"optional": false
+			}
+		],
+		"steps": [
+			{
+				"stepNumber": 1,
+				"stepEn": "Put the milk, rice and sugar in the bowl. Do not fill above the MAX line.",
+				"stepGr": "Βάλτε στον κάδο το γάλα, το ρύζι και τη ζάχαρη. Μην υπερβείτε τη γραμμή MAX.",
+				"time": 1
+			},
+			{
+				"stepNumber": 2,
+				"stepEn": "Cook for 35 minutes at 90°C, speed 1, reverse direction, with the measuring cup in place. The lower temperature avoids boiling over.",
+				"stepGr": "Μαγειρέψτε για 35 λεπτά στους 90°C, ταχύτητα 1, αντίστροφη κίνηση, με τον δοσομετρητή στη θέση του. Η χαμηλότερη θερμοκρασία αποτρέπει το ξεχείλισμα.",
+				"time": 35
+			},
+			{
+				"stepNumber": 3,
+				"stepEn": "Add the vanilla and mix for 20 seconds on speed 2, reverse direction.",
+				"stepGr": "Προσθέστε τη βανίλια και ανακατέψτε για 20 δευτερόλεπτα στην ταχύτητα 2, αντίστροφη κίνηση.",
+				"time": 1
+			},
+			{
+				"stepNumber": 4,
+				"stepEn": "Pour into bowls, cool, then chill. It thickens as it cools. Dust with cinnamon before serving.",
+				"stepGr": "Σερβίρετε σε μπολ, αφήστε να κρυώσει και βάλτε στο ψυγείο. Πήζει καθώς κρυώνει. Πασπαλίστε με κανέλα πριν το σερβίρετε.",
+				"time": 1
+			}
+		],
+		"nutritionalInfo": {
+			"calories": 230,
+			"protein": 7,
+			"carbs": 42,
+			"fat": 4
+		},
+		"difficulty": "easy",
+		"tags": [
+			{
+				"tagEn": "dessert",
+				"tagGr": "επιδόρπιο"
+			},
+			{
+				"tagEn": "rice pudding",
+				"tagGr": "ρυζόγαλο"
+			},
+			{
+				"tagEn": "thermomix",
+				"tagGr": "thermomix"
+			},
+			{
+				"tagEn": "tm31",
+				"tagGr": "tm31"
+			},
+			{
+				"tagEn": "Greek",
+				"tagGr": "Ελληνικό"
+			},
+			{
+				"tagEn": "vegetarian",
+				"tagGr": "χορτοφαγικό"
+			}
+		],
+		"images": [
+			"https://example.com/images/rizogalo-thermomix.jpg"
+		],
+		"createdAt": "2026-11-03T12:00:00Z",
+		"updatedAt": "2026-11-03T12:00:00Z"
+	},
+	{
+		"recipeId": 35,
+		"recipeNameEn": "Pressure Cooker Mac and Cheese (Ninja Foodi)",
+		"recipeNameGr": "Μακαρόνια με Τυρί στο Ninja Foodi (Χύτρα Ταχύτητας)",
+		"prepTime": 5,
+		"cookTime": 20,
+		"totalTime": 25,
+		"servings": 6,
+		"vegan": false,
+		"vegetarian": true,
+		"cuisines": [
+			{
+				"cuisineId": 19
+			}
+		],
+		"ingredients": [
+			{
+				"ingredient": {
+					"ingredientId": 55
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 450,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 99
+				},
+				"measurement": {
+					"measurementTypeId": 15
+				},
+				"quantity": 950,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 4
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 30,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 3
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 6
+				},
+				"measurement": {
+					"measurementTypeId": 15
+				},
+				"quantity": 240,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 60
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 300,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 65
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 1,
+				"optional": true
+			},
+			{
+				"ingredient": {
+					"ingredientId": 70
+				},
+				"measurement": {
+					"measurementTypeId": 17
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 92
+				},
+				"measurement": {
+					"measurementTypeId": 11
+				},
+				"quantity": 3,
+				"optional": true
+			}
+		],
+		"steps": [
+			{
+				"stepNumber": 1,
+				"stepEn": "Put the macaroni, water, butter and salt in the pot. Stir and spread the pasta flat.",
+				"stepGr": "Βάλτε στην κατσαρόλα το μακαρόνι, το νερό, το βούτυρο και το αλάτι. Ανακατέψτε και απλώστε το ζυμαρικό ομοιόμορφα.",
+				"time": 1
+			},
+			{
+				"stepNumber": 2,
+				"stepEn": "Fit the pressure lid, turn the valve to SEAL and pressure cook on HI for 4 minutes.",
+				"stepGr": "Βάλτε το καπάκι πίεσης, γυρίστε τη βαλβίδα στο SEAL και μαγειρέψτε σε πίεση HI για 4 λεπτά.",
+				"time": 4
+			},
+			{
+				"stepNumber": 3,
+				"stepEn": "Quick release by turning the valve to VENT. Open the lid and stir; a little starchy liquid will remain.",
+				"stepGr": "Άμεση αποσυμπίεση γυρίζοντας τη βαλβίδα στο VENT. Ανοίξτε το καπάκι και ανακατέψτε. Θα μείνει λίγο υγρό με άμυλο.",
+				"time": 5
+			},
+			{
+				"stepNumber": 4,
+				"stepEn": "Stir in the milk, cheese, mustard and pepper until the cheese is melted and the sauce is creamy.",
+				"stepGr": "Ανακατέψτε το γάλα, το τυρί, τη μουστάρδα και το πιπέρι μέχρι να λιώσει το τυρί και να γίνει κρεμώδης η σάλτσα.",
+				"time": 3
+			},
+			{
+				"stepNumber": 5,
+				"stepEn": "Optional: sprinkle with breadcrumbs, close the crisping lid and Air Crisp at 200°C for 5 minutes until golden.",
+				"stepGr": "Προαιρετικά: πασπαλίστε με τριμμένη φρυγανιά, κλείστε το καπάκι air crisp και ψήστε με Air Crisp στους 200°C για 5 λεπτά μέχρι να ροδίσει.",
+				"time": 5
+			}
+		],
+		"nutritionalInfo": {
+			"calories": 540,
+			"protein": 24,
+			"carbs": 60,
+			"fat": 23
+		},
+		"difficulty": "easy",
+		"tags": [
+			{
+				"tagEn": "pasta",
+				"tagGr": "ζυμαρικά"
+			},
+			{
+				"tagEn": "cheese",
+				"tagGr": "τυρί"
+			},
+			{
+				"tagEn": "comfort food",
+				"tagGr": "comfort food"
+			},
+			{
+				"tagEn": "pressure cooker",
+				"tagGr": "χύτρα ταχύτητας"
+			},
+			{
+				"tagEn": "ninja foodi",
+				"tagGr": "ninja foodi"
+			},
+			{
+				"tagEn": "vegetarian",
+				"tagGr": "χορτοφαγικό"
+			},
+			{
+				"tagEn": "kid friendly",
+				"tagGr": "για παιδιά"
+			}
+		],
+		"images": [
+			"https://example.com/images/mac-and-cheese-ninja-foodi.jpg"
+		],
+		"createdAt": "2026-11-03T12:00:00Z",
+		"updatedAt": "2026-11-03T12:00:00Z"
+	},
+	{
+		"recipeId": 36,
+		"recipeNameEn": "Air Fryer Falafel (Thermomix TM31 and Ninja Foodi)",
+		"recipeNameGr": "Φαλάφελ στο Air Fryer (Thermomix TM31 και Ninja Foodi)",
+		"prepTime": 40,
+		"cookTime": 12,
+		"totalTime": 52,
+		"servings": 4,
+		"vegan": true,
+		"vegetarian": true,
+		"cuisines": [
+			{
+				"cuisineId": 13
+			}
+		],
+		"ingredients": [
+			{
+				"ingredient": {
+					"ingredientId": 57
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 400,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 42
+				},
+				"measurement": {
+					"measurementTypeId": 9
+				},
+				"quantity": 0.5,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 43
+				},
+				"measurement": {
+					"measurementTypeId": 13
+				},
+				"quantity": 3,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 88
+				},
+				"measurement": {
+					"measurementTypeId": 18
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 132
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 2,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 151
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 1
+				},
+				"measurement": {
+					"measurementTypeId": 11
+				},
+				"quantity": 3,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 8
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 3
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 141
+				},
+				"measurement": {
+					"measurementTypeId": 11
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 14
+				},
+				"measurement": {
+					"measurementTypeId": 11
+				},
+				"quantity": 1,
+				"optional": false
+			}
+		],
+		"steps": [
+			{
+				"stepNumber": 1,
+				"stepEn": "Pat the chickpeas very dry with paper towels. Put the garlic, quartered onion and parsley in the Thermomix bowl and chop for 5 seconds on speed 7.",
+				"stepGr": "Στεγνώστε πολύ καλά τα ρεβίθια με χαρτί κουζίνας. Βάλτε στον κάδο του Thermomix το σκόρδο, το κρεμμύδι κομμένο στα τέσσερα και τον μαϊντανό και ψιλοκόψτε για 5 δευτερόλεπτα στην ταχύτητα 7.",
+				"time": 3
+			},
+			{
+				"stepNumber": 2,
+				"stepEn": "Scrape down, add the chickpeas, cumin, coriander, flour, baking powder, salt and lemon juice. Mix for 10 seconds on speed 5 until coarse; it should hold together but not be a smooth paste.",
+				"stepGr": "Σκουπίστε τα τοιχώματα, προσθέστε τα ρεβίθια, το κύμινο, τον κόλιανδρο, το αλεύρι, το μπέικιν πάουντερ, το αλάτι και το χυμό λεμονιού. Ανακατέψτε για 10 δευτερόλεπτα στην ταχύτητα 5 μέχρι να γίνει χοντρό μείγμα που κρατάει αλλά όχι λείος πολτός.",
+				"time": 2
+			},
+			{
+				"stepNumber": 3,
+				"stepEn": "Chill the mixture for 30 minutes, then shape into 16 small balls or patties and brush with the olive oil.",
+				"stepGr": "Αφήστε το μείγμα στο ψυγείο για 30 λεπτά και μετά πλάστε 16 μικρές μπαλίτσες ή πατίτσες και αλείψτε με το ελαιόλαδο.",
+				"time": 30
+			},
+			{
+				"stepNumber": 4,
+				"stepEn": "Place the Cook & Crisp basket in the Ninja Foodi pot, arrange the falafel in a single layer (cook in two batches if needed) and close the crisping lid.",
+				"stepGr": "Τοποθετήστε το καλάθι Cook & Crisp στην κατσαρόλα του Ninja Foodi, βάλτε τα φαλάφελ σε ένα στρώμα (σε δύο φορές αν χρειαστεί) και κλείστε το καπάκι air crisp.",
+				"time": 2
+			},
+			{
+				"stepNumber": 5,
+				"stepEn": "Air Crisp at 190°C for 12 minutes, turning them over halfway through, until deep golden. Serve with hummus or tzatziki.",
+				"stepGr": "Ψήστε με Air Crisp στους 190°C για 12 λεπτά, γυρίζοντάς τα στη μέση, μέχρι να ροδίσουν καλά. Σερβίρετε με χούμους ή τζατζίκι.",
+				"time": 12
+			}
+		],
+		"nutritionalInfo": {
+			"calories": 260,
+			"protein": 11,
+			"carbs": 38,
+			"fat": 8
+		},
+		"difficulty": "medium",
+		"tags": [
+			{
+				"tagEn": "falafel",
+				"tagGr": "φαλάφελ"
+			},
+			{
+				"tagEn": "air fryer",
+				"tagGr": "air fryer"
+			},
+			{
+				"tagEn": "thermomix",
+				"tagGr": "thermomix"
+			},
+			{
+				"tagEn": "tm31",
+				"tagGr": "tm31"
+			},
+			{
+				"tagEn": "ninja foodi",
+				"tagGr": "ninja foodi"
+			},
+			{
+				"tagEn": "vegan",
+				"tagGr": "βίγκαν"
+			},
+			{
+				"tagEn": "meze",
+				"tagGr": "μεζές"
+			}
+		],
+		"images": [
+			"https://example.com/images/air-fryer-falafel.jpg"
+		],
+		"createdAt": "2026-11-03T12:00:00Z",
+		"updatedAt": "2026-11-03T12:00:00Z"
+	},
+	{
+		"recipeId": 37,
+		"recipeNameEn": "Air Fryer Chicken Souvlaki (Ninja Foodi)",
+		"recipeNameGr": "Κοτόπουλο Σουβλάκι στο Air Fryer (Ninja Foodi)",
+		"prepTime": 40,
+		"cookTime": 12,
+		"totalTime": 52,
+		"servings": 4,
+		"vegan": false,
+		"vegetarian": false,
+		"cuisines": [
+			{
+				"cuisineId": 8
+			}
+		],
+		"ingredients": [
+			{
+				"ingredient": {
+					"ingredientId": 31
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 600,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 14
+				},
+				"measurement": {
+					"measurementTypeId": 11
+				},
+				"quantity": 3,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 141
+				},
+				"measurement": {
+					"measurementTypeId": 11
+				},
+				"quantity": 3,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 43
+				},
+				"measurement": {
+					"measurementTypeId": 13
+				},
+				"quantity": 3,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 123
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 2,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 3
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 70
+				},
+				"measurement": {
+					"measurementTypeId": 17
+				},
+				"quantity": 1,
+				"optional": false
+			}
+		],
+		"steps": [
+			{
+				"stepNumber": 1,
+				"stepEn": "Cut the chicken into 3 cm cubes. Mix with the olive oil, lemon juice, minced garlic, oregano, salt and pepper. Marinate for at least 30 minutes, or up to 4 hours in the fridge.",
+				"stepGr": "Κόψτε το κοτόπουλο σε κύβους 3 εκ. Ανακατέψτε με το ελαιόλαδο, το χυμό λεμονιού, το ψιλοκομμένο σκόρδο, τη ρίγανη, το αλάτι και το πιπέρι. Αφήστε να μαριναριστεί τουλάχιστον 30 λεπτά ή έως 4 ώρες στο ψυγείο.",
+				"time": 32
+			},
+			{
+				"stepNumber": 2,
+				"stepEn": "Thread onto short skewers that fit the basket, or leave the cubes loose. Place the Cook & Crisp basket in the pot and arrange the chicken in a single layer.",
+				"stepGr": "Περάστε σε κοντά σουβλάκια που χωράνε στο καλάθι ή αφήστε τα κομμάτια χύμα. Τοποθετήστε το καλάθι Cook & Crisp στην κατσαρόλα και βάλτε το κοτόπουλο σε ένα στρώμα.",
+				"time": 5
+			},
+			{
+				"stepNumber": 3,
+				"stepEn": "Close the crisping lid and Air Crisp at 200°C for 12 minutes, turning halfway, until golden and the inside reaches 74°C.",
+				"stepGr": "Κλείστε το καπάκι air crisp και ψήστε με Air Crisp στους 200°C για 12 λεπτά, γυρίζοντας στη μέση, μέχρι να ροδίσει και το εσωτερικό να φτάσει τους 74°C.",
+				"time": 12
+			},
+			{
+				"stepNumber": 4,
+				"stepEn": "Serve in warm pita with tomato, onion and tzatziki.",
+				"stepGr": "Σερβίρετε σε ζεστή πίτα με ντομάτα, κρεμμύδι και τζατζίκι.",
+				"time": 1
+			}
+		],
+		"nutritionalInfo": {
+			"calories": 280,
+			"protein": 36,
+			"carbs": 2,
+			"fat": 14
+		},
+		"difficulty": "easy",
+		"tags": [
+			{
+				"tagEn": "chicken",
+				"tagGr": "κοτόπουλο"
+			},
+			{
+				"tagEn": "souvlaki",
+				"tagGr": "σουβλάκι"
+			},
+			{
+				"tagEn": "Greek",
+				"tagGr": "Ελληνικό"
+			},
+			{
+				"tagEn": "air fryer",
+				"tagGr": "air fryer"
+			},
+			{
+				"tagEn": "ninja foodi",
+				"tagGr": "ninja foodi"
+			},
+			{
+				"tagEn": "high protein",
+				"tagGr": "υψηλή πρωτεΐνη"
+			}
+		],
+		"images": [
+			"https://example.com/images/chicken-souvlaki-air-fryer.jpg"
+		],
+		"createdAt": "2026-11-03T12:00:00Z",
+		"updatedAt": "2026-11-03T12:00:00Z"
+	},
+	{
+		"recipeId": 38,
+		"recipeNameEn": "Beef Stifado in the Ninja Foodi (Pressure Cooker)",
+		"recipeNameGr": "Μοσχάρι Στιφάδο στο Ninja Foodi (Χύτρα Ταχύτητας)",
+		"prepTime": 20,
+		"cookTime": 80,
+		"totalTime": 100,
+		"servings": 6,
+		"vegan": false,
+		"vegetarian": false,
+		"cuisines": [
+			{
+				"cuisineId": 8
+			}
+		],
+		"ingredients": [
+			{
+				"ingredient": {
+					"ingredientId": 14
+				},
+				"measurement": {
+					"measurementTypeId": 11
+				},
+				"quantity": 3,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 147
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 800,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 43
+				},
+				"measurement": {
+					"measurementTypeId": 13
+				},
+				"quantity": 4,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 84
+				},
+				"measurement": {
+					"measurementTypeId": 11
+				},
+				"quantity": 2,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 79
+				},
+				"measurement": {
+					"measurementTypeId": 15
+				},
+				"quantity": 150,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 64
+				},
+				"measurement": {
+					"measurementTypeId": 11
+				},
+				"quantity": 2,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 40
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 400,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 99
+				},
+				"measurement": {
+					"measurementTypeId": 15
+				},
+				"quantity": 150,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 16
+				},
+				"measurement": {
+					"measurementTypeId": 9
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 105
+				},
+				"measurement": {
+					"measurementTypeId": 9
+				},
+				"quantity": 2,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 152
+				},
+				"measurement": {
+					"measurementTypeId": 9
+				},
+				"quantity": 4,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 3
+				},
+				"measurement": {
+					"measurementTypeId": 16
+				},
+				"quantity": 1.5,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 70
+				},
+				"measurement": {
+					"measurementTypeId": 17
+				},
+				"quantity": 1,
+				"optional": false
+			},
+			{
+				"ingredient": {
+					"ingredientId": 42
+				},
+				"measurement": {
+					"measurementTypeId": 14
+				},
+				"quantity": 500,
+				"optional": false
+			}
+		],
+		"steps": [
+			{
+				"stepNumber": 1,
+				"stepEn": "Cut the beef into 4 cm cubes and pat dry. Peel the small onions and leave them whole.",
+				"stepGr": "Κόψτε το μοσχάρι σε κύβους 4 εκ. και στεγνώστε το. Καθαρίστε τα μικρά κρεμμύδια και αφήστε τα ολόκληρα.",
+				"time": 10
+			},
+			{
+				"stepNumber": 2,
+				"stepEn": "With the pressure lid off, select Sear/Sauté on HI. Add the oil and brown the beef in two batches, about 4 minutes per batch. Set aside.",
+				"stepGr": "Με το καπάκι πίεσης αφαιρεμένο, επιλέξτε Sear/Sauté στο HI. Προσθέστε το λάδι και ροδίστε το μοσχάρι σε δύο δόσεις, περίπου 4 λεπτά ανά δόση. Αφήστε στην άκρη.",
+				"time": 10
+			},
+			{
+				"stepNumber": 3,
+				"stepEn": "Add the garlic and tomato paste and cook for 1 minute. Pour in the wine and vinegar and scrape the bottom well for 2 minutes.",
+				"stepGr": "Προσθέστε το σκόρδο και τον πελτέ και μαγειρέψτε για 1 λεπτό. Ρίξτε το κρασί και το ξύδι και ξύστε καλά τον πάτο για 2 λεπτά.",
+				"time": 3
+			},
+			{
+				"stepNumber": 4,
+				"stepEn": "Add the tomatoes, water, cinnamon, bay leaves, cloves, salt and pepper. Return the beef and place the onions on top without stirring.",
+				"stepGr": "Προσθέστε τις ντομάτες, το νερό, την κανέλα, τη δάφνη, τα γαρύφαλλα, το αλάτι και το πιπέρι. Ξαναβάλτε το μοσχάρι και τοποθετήστε τα κρεμμύδια από πάνω χωρίς να ανακατέψετε.",
+				"time": 2
+			},
+			{
+				"stepNumber": 5,
+				"stepEn": "Fit the pressure lid, turn the valve to SEAL and pressure cook on HI for 35 minutes.",
+				"stepGr": "Βάλτε το καπάκι πίεσης, γυρίστε τη βαλβίδα στο SEAL και μαγειρέψτε σε πίεση HI για 35 λεπτά.",
+				"time": 35
+			},
+			{
+				"stepNumber": 6,
+				"stepEn": "Natural release for 15 minutes, then turn the valve to VENT.",
+				"stepGr": "Φυσική αποσυμπίεση για 15 λεπτά και μετά γυρίστε τη βαλβίδα στο VENT.",
+				"time": 15
+			},
+			{
+				"stepNumber": 7,
+				"stepEn": "Remove the cinnamon, bay leaves and cloves. If the sauce is thin, simmer on Sear/Sauté with the lid off for 10 minutes. Serve with bread, rice or fried potatoes.",
+				"stepGr": "Αφαιρέστε την κανέλα, τη δάφνη και τα γαρύφαλλα. Αν η σάλτσα είναι αραιή, αφήστε να σιγοβράσει με Sear/Sauté χωρίς καπάκι για 10 λεπτά. Σερβίρετε με ψωμί, ρύζι ή τηγανητές πατάτες.",
+				"time": 10
+			}
+		],
+		"nutritionalInfo": {
+			"calories": 380,
+			"protein": 34,
+			"carbs": 16,
+			"fat": 19
+		},
+		"difficulty": "medium",
+		"tags": [
+			{
+				"tagEn": "stew",
+				"tagGr": "κατσαρολάκι"
+			},
+			{
+				"tagEn": "stifado",
+				"tagGr": "στιφάδο"
+			},
+			{
+				"tagEn": "Greek",
+				"tagGr": "Ελληνικό"
+			},
+			{
+				"tagEn": "beef",
+				"tagGr": "μοσχάρι"
+			},
+			{
+				"tagEn": "pressure cooker",
+				"tagGr": "χύτρα ταχύτητας"
+			},
+			{
+				"tagEn": "ninja foodi",
+				"tagGr": "ninja foodi"
+			},
+			{
+				"tagEn": "freezer friendly",
+				"tagGr": "κατάλληλο για κατάψυξη"
+			}
+		],
+		"images": [
+			"https://example.com/images/beef-stifado-ninja-foodi.jpg"
+		],
+		"createdAt": "2026-11-03T12:00:00Z",
+		"updatedAt": "2026-11-03T12:00:00Z"
 	}
 ]

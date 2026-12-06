@@ -11,12 +11,6 @@
 					"type": "number",
 					"minimum": 1
 				},
-				"recipeName": {
-					"description": "Name of the recipe",
-					"type": "string",
-					"minLength": 1,
-					"maxLength": 100
-				},
 				"prepTime": {
 					"description": "Time needed to prepare the recipe (in minutes)",
 					"type": "number",
@@ -57,14 +51,11 @@
 								"description": "A unique identifier for a cuisine",
 								"type": "number",
 								"minimum": 1
-							},
-							"cuisineName": {
-								"description": "Name of the cuisine",
-								"type": "string",
-								"minLength": 1
 							}
 						},
-						"required": ["cuisineId", "cuisineName"]
+						"required": [
+							"cuisineId"
+						]
 					},
 					"minItems": 1
 				},
@@ -82,14 +73,11 @@
 										"description": "A unique identifier for the ingredient",
 										"type": "number",
 										"minimum": 1
-									},
-									"ingredientDesc": {
-										"description": "Description of the ingredient",
-										"type": "string",
-										"minLength": 1
 									}
 								},
-								"required": ["ingredientId", "ingredientDesc"]
+								"required": [
+									"ingredientId"
+								]
 							},
 							"measurement": {
 								"description": "Details of the measurement type",
@@ -99,30 +87,11 @@
 										"description": "A unique identifier for the measurement type",
 										"type": "number",
 										"minimum": 1
-									},
-									"measurementTypeDesc": {
-										"description": "Description of the measurement type",
-										"type": "string",
-										"enum": [
-											"cup",
-											"tablespoon",
-											"teaspoon",
-											"gram",
-											"kilogram",
-											"ounce",
-											"pound",
-											"milliliter",
-											"liter",
-											"pinch",
-											"piece",
-											"slice",
-											"clove",
-											"bunch",
-											"to taste"
-										]
 									}
 								},
-								"required": ["measurementTypeId", "measurementTypeDesc"]
+								"required": [
+									"measurementTypeId"
+								]
 							},
 							"quantity": {
 								"description": "Quantity of the ingredient",
@@ -135,7 +104,11 @@
 								"default": false
 							}
 						},
-						"required": ["ingredient", "measurement", "quantity"]
+						"required": [
+							"ingredient",
+							"measurement",
+							"quantity"
+						]
 					},
 					"minItems": 1
 				},
@@ -150,8 +123,13 @@
 								"type": "number",
 								"minimum": 1
 							},
-							"step": {
-								"description": "Description of the step",
+							"stepEn": {
+								"description": "Description of the step in English",
+								"type": "string",
+								"minLength": 1
+							},
+							"stepGr": {
+								"description": "Description of the step in Greek",
 								"type": "string",
 								"minLength": 1
 							},
@@ -161,7 +139,12 @@
 								"minimum": 0
 							}
 						},
-						"required": ["stepNumber", "step", "time"]
+						"required": [
+							"stepNumber",
+							"stepEn",
+							"stepGr",
+							"time"
+						]
 					},
 					"minItems": 1
 				},
@@ -193,13 +176,31 @@
 				"difficulty": {
 					"description": "Recipe difficulty level",
 					"type": "string",
-					"enum": ["easy", "medium", "hard"]
+					"enum": [
+						"easy",
+						"medium",
+						"hard"
+					]
 				},
 				"tags": {
 					"description": "Tags for categorizing the recipe",
 					"type": "array",
 					"items": {
-						"type": "string"
+						"type": "object",
+						"properties": {
+							"tagEn": {
+								"type": "string",
+								"minLength": 1
+							},
+							"tagGr": {
+								"type": "string",
+								"minLength": 1
+							}
+						},
+						"required": [
+							"tagEn",
+							"tagGr"
+						]
 					}
 				},
 				"images": {
@@ -219,11 +220,24 @@
 					"description": "When the recipe was last updated",
 					"type": "string",
 					"format": "date-time"
+				},
+				"recipeNameEn": {
+					"description": "Name of the recipe in English",
+					"type": "string",
+					"minLength": 1,
+					"maxLength": 100
+				},
+				"recipeNameGr": {
+					"description": "Name of the recipe in Greek",
+					"type": "string",
+					"minLength": 1,
+					"maxLength": 100
 				}
 			},
 			"required": [
 				"recipeId",
-				"recipeName",
+				"recipeNameEn",
+				"recipeNameGr",
 				"prepTime",
 				"cookTime",
 				"totalTime",

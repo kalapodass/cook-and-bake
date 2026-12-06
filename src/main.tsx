@@ -1,6 +1,6 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-import { HashRouter } from 'react-router-dom';
+import { HashRouter } from 'react-router';
 import App from './App';
 import { LanguageProvider } from './context/LanguageContext';
 import { ThemeProvider } from './context/ThemeContext';
@@ -16,5 +16,5 @@ ReactDOM.createRoot(document.getElementById('root')!).render(
 				</HashRouter>
 			</LanguageProvider>
 		</ThemeProvider>
-	</React.StrictMode>
+	</React.StrictMode>,
 );

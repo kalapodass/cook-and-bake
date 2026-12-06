@@ -1,4 +1,4 @@
-import { Link, useParams } from 'react-router-dom';
+import { Link, useParams } from 'react-router';
 import { useLanguage } from '../context/LanguageContext';
 import { Recipe } from '../types';
 import './RecipeDetail.css';
@@ -102,13 +102,13 @@ const RecipeDetail = ({ recipes }: RecipeDetailProps) => {
 											{language === 'en'
 												? item.measurement.measurementTypeDescEn
 												: item.measurement.measurementTypeDescGr ||
-												  item.measurement.measurementTypeDesc}
+													item.measurement.measurementTypeDesc}
 										</span>
 										<span className='ingredient-name'>
 											{language === 'en'
 												? item.ingredient.ingredientDescEn
 												: item.ingredient.ingredientDescGr ||
-												  item.ingredient.ingredientDesc}
+													item.ingredient.ingredientDesc}
 											{item.optional && (
 												<span className='optional-label'>(optional)</span>
 											)}

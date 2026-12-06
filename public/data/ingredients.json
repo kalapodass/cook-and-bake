@@ -1,482 +1,732 @@
 [
 	{
-		"id": 1,
-		"name": "Flour",
-		"unit": "g"
+		"ingredientId": 1,
+		"ingredientDescEn": "Flour",
+		"ingredientDescGr": "Αλεύρι για όλες τις χρήσεις"
 	},
 	{
-		"id": 2,
-		"name": "Sugar",
-		"unit": "g"
+		"ingredientId": 2,
+		"ingredientDescEn": "Sugar",
+		"ingredientDescGr": "Ζάχαρη"
 	},
 	{
-		"id": 3,
-		"name": "Salt",
-		"unit": "g"
+		"ingredientId": 3,
+		"ingredientDescEn": "Salt",
+		"ingredientDescGr": "Αλάτι"
 	},
 	{
-		"id": 4,
-		"name": "Butter",
-		"unit": "g"
+		"ingredientId": 4,
+		"ingredientDescEn": "Butter",
+		"ingredientDescGr": "Ανάλατο βούτυρο"
 	},
 	{
-		"id": 5,
-		"name": "Eggs",
-		"unit": "pcs"
+		"ingredientId": 5,
+		"ingredientDescEn": "Eggs",
+		"ingredientDescGr": "Αυγά"
 	},
 	{
-		"id": 6,
-		"name": "Milk",
-		"unit": "ml"
+		"ingredientId": 6,
+		"ingredientDescEn": "Milk",
+		"ingredientDescGr": "Γάλα"
 	},
 	{
-		"id": 7,
-		"name": "Vanilla Extract",
-		"unit": "ml"
+		"ingredientId": 7,
+		"ingredientDescEn": "Vanilla Extract",
+		"ingredientDescGr": "Εκχύλισμα βανίλιας"
 	},
 	{
-		"id": 8,
-		"name": "Baking Powder",
-		"unit": "g"
+		"ingredientId": 8,
+		"ingredientDescEn": "Baking Powder",
+		"ingredientDescGr": "Μπέικιν πάουντερ"
 	},
 	{
-		"id": 9,
-		"name": "Baking Soda",
-		"unit": "g"
+		"ingredientId": 9,
+		"ingredientDescEn": "Baking Soda",
+		"ingredientDescGr": "Baking Soda"
 	},
 	{
-		"id": 10,
-		"name": "Cocoa Powder",
-		"unit": "g"
+		"ingredientId": 10,
+		"ingredientDescEn": "Cocoa Powder",
+		"ingredientDescGr": "Σκόνη κακάο"
 	},
 	{
-		"id": 11,
-		"name": "Chocolate Chips",
-		"unit": "g"
+		"ingredientId": 11,
+		"ingredientDescEn": "Chocolate Chips",
+		"ingredientDescGr": "Chocolate Chips"
 	},
 	{
-		"id": 12,
-		"name": "Honey",
-		"unit": "ml"
+		"ingredientId": 12,
+		"ingredientDescEn": "Honey",
+		"ingredientDescGr": "Μέλι"
 	},
 	{
-		"id": 13,
-		"name": "Yeast",
-		"unit": "g"
+		"ingredientId": 13,
+		"ingredientDescEn": "Yeast",
+		"ingredientDescGr": "Ενεργή ξηρή μαγιά"
 	},
 	{
-		"id": 14,
-		"name": "Olive Oil",
-		"unit": "ml"
+		"ingredientId": 14,
+		"ingredientDescEn": "Olive Oil",
+		"ingredientDescGr": "Ελαιόλαδο"
 	},
 	{
-		"id": 15,
-		"name": "Cornstarch",
-		"unit": "g"
+		"ingredientId": 15,
+		"ingredientDescEn": "Cornstarch",
+		"ingredientDescGr": "Cornstarch"
 	},
 	{
-		"id": 16,
-		"name": "Cinnamon",
-		"unit": "g"
+		"ingredientId": 16,
+		"ingredientDescEn": "Cinnamon",
+		"ingredientDescGr": "Κανέλα"
 	},
 	{
-		"id": 17,
-		"name": "Nutmeg",
-		"unit": "g"
+		"ingredientId": 17,
+		"ingredientDescEn": "Nutmeg",
+		"ingredientDescGr": "Μοσχοκάρυδο"
 	},
 	{
-		"id": 18,
-		"name": "Brown Sugar",
-		"unit": "g"
+		"ingredientId": 18,
+		"ingredientDescEn": "Brown Sugar",
+		"ingredientDescGr": "Καστανή Ζάχαρη"
 	},
 	{
-		"id": 19,
-		"name": "Maple Syrup",
-		"unit": "ml"
+		"ingredientId": 19,
+		"ingredientDescEn": "Maple Syrup",
+		"ingredientDescGr": "Σιρόπι σφενδάμου"
 	},
 	{
-		"id": 20,
-		"name": "Almond Flour",
-		"unit": "g"
+		"ingredientId": 20,
+		"ingredientDescEn": "Almond Flour",
+		"ingredientDescGr": "Αλεύρι αμυγδάλου"
 	},
 	{
-		"id": 21,
-		"name": "Coconut Oil",
-		"unit": "ml"
+		"ingredientId": 21,
+		"ingredientDescEn": "Coconut Oil",
+		"ingredientDescGr": "Coconut Oil"
 	},
 	{
-		"id": 22,
-		"name": "Greek Yogurt",
-		"unit": "g"
+		"ingredientId": 22,
+		"ingredientDescEn": "Greek Yogurt",
+		"ingredientDescGr": "Στραγγιστό γιαούρτι (πλήρες ή 2%)"
 	},
 	{
-		"id": 23,
-		"name": "Lemon Zest",
-		"unit": "g"
+		"ingredientId": 23,
+		"ingredientDescEn": "Lemon Zest",
+		"ingredientDescGr": "Lemon Zest"
 	},
 	{
-		"id": 24,
-		"name": "Orange Juice",
-		"unit": "ml"
+		"ingredientId": 24,
+		"ingredientDescEn": "Orange Juice",
+		"ingredientDescGr": "Orange Juice"
 	},
 	{
-		"id": 25,
-		"name": "Peanut Butter",
-		"unit": "g"
+		"ingredientId": 25,
+		"ingredientDescEn": "Peanut Butter",
+		"ingredientDescGr": "Φυστικοβούτυρο"
 	},
 	{
-		"id": 26,
-		"name": "Raisins",
-		"unit": "g"
+		"ingredientId": 26,
+		"ingredientDescEn": "Raisins",
+		"ingredientDescGr": "Raisins"
 	},
 	{
-		"id": 27,
-		"name": "Walnuts",
-		"unit": "g"
+		"ingredientId": 27,
+		"ingredientDescEn": "Walnuts",
+		"ingredientDescGr": "Walnuts"
 	},
 	{
-		"id": 28,
-		"name": "Almonds",
-		"unit": "g"
+		"ingredientId": 28,
+		"ingredientDescEn": "Almonds",
+		"ingredientDescGr": "Almonds"
 	},
 	{
-		"id": 29,
-		"name": "Oats",
-		"unit": "g"
+		"ingredientId": 29,
+		"ingredientDescEn": "Oats",
+		"ingredientDescGr": "Oats"
 	},
 	{
-		"id": 30,
-		"name": "Cream Cheese",
-		"unit": "g"
+		"ingredientId": 30,
+		"ingredientDescEn": "Cream Cheese",
+		"ingredientDescGr": "Cream Cheese"
 	},
 	{
-		"id": 31,
-		"name": "Chicken Breast",
-		"unit": "g"
+		"ingredientId": 31,
+		"ingredientDescEn": "Chicken Breast",
+		"ingredientDescGr": "Στήθος κοτόπουλου χωρίς δέρμα και κόκαλο"
 	},
 	{
-		"id": 32,
-		"name": "Beef Steak",
-		"unit": "g"
+		"ingredientId": 32,
+		"ingredientDescEn": "Beef Steak",
+		"ingredientDescGr": "Beef Steak"
 	},
 	{
-		"id": 33,
-		"name": "Pork Chops",
-		"unit": "g"
+		"ingredientId": 33,
+		"ingredientDescEn": "Pork Chops",
+		"ingredientDescGr": "Pork Chops"
 	},
 	{
-		"id": 34,
-		"name": "Salmon Fillet",
-		"unit": "g"
+		"ingredientId": 34,
+		"ingredientDescEn": "Salmon Fillet",
+		"ingredientDescGr": "Φιλέτα σολομού"
 	},
 	{
-		"id": 35,
-		"name": "Shrimp",
-		"unit": "g"
+		"ingredientId": 35,
+		"ingredientDescEn": "Shrimp",
+		"ingredientDescGr": "Μεγάλες γαρίδες, καθαρισμένες"
 	},
 	{
-		"id": 36,
-		"name": "Tuna",
-		"unit": "g"
+		"ingredientId": 36,
+		"ingredientDescEn": "Tuna",
+		"ingredientDescGr": "Tuna"
 	},
 	{
-		"id": 37,
-		"name": "Carrots",
-		"unit": "g"
+		"ingredientId": 37,
+		"ingredientDescEn": "Carrots",
+		"ingredientDescGr": "Καρότο"
 	},
 	{
-		"id": 38,
-		"name": "Broccoli",
-		"unit": "g"
+		"ingredientId": 38,
+		"ingredientDescEn": "Broccoli",
+		"ingredientDescGr": "Ανθοί μπρόκολου"
 	},
 	{
-		"id": 39,
-		"name": "Spinach",
-		"unit": "g"
+		"ingredientId": 39,
+		"ingredientDescEn": "Spinach",
+		"ingredientDescGr": "Spinach"
 	},
 	{
-		"id": 40,
-		"name": "Tomatoes",
-		"unit": "g"
+		"ingredientId": 40,
+		"ingredientDescEn": "Tomatoes",
+		"ingredientDescGr": "Ντομάτες ώριμες"
 	},
 	{
-		"id": 41,
-		"name": "Potatoes",
-		"unit": "g"
+		"ingredientId": 41,
+		"ingredientDescEn": "Potatoes",
+		"ingredientDescGr": "Πατάτες"
 	},
 	{
-		"id": 42,
-		"name": "Onions",
-		"unit": "g"
+		"ingredientId": 42,
+		"ingredientDescEn": "Onions",
+		"ingredientDescGr": "Μεσαία κρεμμύδια"
 	},
 	{
-		"id": 43,
-		"name": "Garlic",
-		"unit": "g"
+		"ingredientId": 43,
+		"ingredientDescEn": "Garlic",
+		"ingredientDescGr": "Σκόρδο"
 	},
 	{
-		"id": 44,
-		"name": "Bell Peppers",
-		"unit": "g"
+		"ingredientId": 44,
+		"ingredientDescEn": "Bell Peppers",
+		"ingredientDescGr": "Κόκκινη πιπεριά, σε κυβάκια"
 	},
 	{
-		"id": 45,
-		"name": "Cucumber",
-		"unit": "g"
+		"ingredientId": 45,
+		"ingredientDescEn": "Cucumber",
+		"ingredientDescGr": "Αγγούρι"
 	},
 	{
-		"id": 46,
-		"name": "Lettuce",
-		"unit": "g"
+		"ingredientId": 46,
+		"ingredientDescEn": "Lettuce",
+		"ingredientDescGr": "Ψιλοκομμένο μαρούλι"
 	},
 	{
-		"id": 47,
-		"name": "Mushrooms",
-		"unit": "g"
+		"ingredientId": 47,
+		"ingredientDescEn": "Mushrooms",
+		"ingredientDescGr": "Μανιτάρια"
 	},
 	{
-		"id": 48,
-		"name": "Apple",
-		"unit": "g"
+		"ingredientId": 48,
+		"ingredientDescEn": "Apple",
+		"ingredientDescGr": "Apple"
 	},
 	{
-		"id": 49,
-		"name": "Banana",
-		"unit": "g"
+		"ingredientId": 49,
+		"ingredientDescEn": "Banana",
+		"ingredientDescGr": "Κατεψυγμένη μπανάνα"
 	},
 	{
-		"id": 50,
-		"name": "Strawberries",
-		"unit": "g"
+		"ingredientId": 50,
+		"ingredientDescEn": "Strawberries",
+		"ingredientDescGr": "Strawberries"
 	},
 	{
-		"id": 51,
-		"name": "Blueberries",
-		"unit": "g"
+		"ingredientId": 51,
+		"ingredientDescEn": "Blueberries",
+		"ingredientDescGr": "Blueberries"
 	},
 	{
-		"id": 52,
-		"name": "Pineapple",
-		"unit": "g"
+		"ingredientId": 52,
+		"ingredientDescEn": "Pineapple",
+		"ingredientDescGr": "Pineapple"
 	},
 	{
-		"id": 53,
-		"name": "Avocado",
-		"unit": "g"
+		"ingredientId": 53,
+		"ingredientDescEn": "Avocado",
+		"ingredientDescGr": "Avocado"
 	},
 	{
-		"id": 54,
-		"name": "Rice",
-		"unit": "g"
+		"ingredientId": 54,
+		"ingredientDescEn": "Rice",
+		"ingredientDescGr": "Ρύζι Γιασεμιού"
 	},
 	{
-		"id": 55,
-		"name": "Pasta",
-		"unit": "g"
+		"ingredientId": 55,
+		"ingredientDescEn": "Pasta",
+		"ingredientDescGr": "Ζυμαρικά ριγκατόνι ή πένες"
 	},
 	{
-		"id": 56,
-		"name": "Lentils",
-		"unit": "g"
+		"ingredientId": 56,
+		"ingredientDescEn": "Lentils",
+		"ingredientDescGr": "Καφέ φακές"
 	},
 	{
-		"id": 57,
-		"name": "Chickpeas",
-		"unit": "g"
+		"ingredientId": 57,
+		"ingredientDescEn": "Chickpeas",
+		"ingredientDescGr": "Ρεβίθια, βρασμένα και στραγγισμένα"
 	},
 	{
-		"id": 58,
-		"name": "Black Beans",
-		"unit": "g"
+		"ingredientId": 58,
+		"ingredientDescEn": "Black Beans",
+		"ingredientDescGr": "Black Beans"
 	},
 	{
-		"id": 59,
-		"name": "Tofu",
-		"unit": "g"
+		"ingredientId": 59,
+		"ingredientDescEn": "Tofu",
+		"ingredientDescGr": "Tofu"
 	},
 	{
-		"id": 60,
-		"name": "Cheddar Cheese",
-		"unit": "g"
+		"ingredientId": 60,
+		"ingredientDescEn": "Cheddar Cheese",
+		"ingredientDescGr": "Τυρί τσένταρ, τριμμένο"
 	},
 	{
-		"id": 61,
-		"name": "Mozzarella",
-		"unit": "g"
+		"ingredientId": 61,
+		"ingredientDescEn": "Mozzarella",
+		"ingredientDescGr": "Mozzarella"
 	},
 	{
-		"id": 62,
-		"name": "Parmesan",
-		"unit": "g"
+		"ingredientId": 62,
+		"ingredientDescEn": "Parmesan",
+		"ingredientDescGr": "Φρεσκοτριμμένη παρμεζάνα"
 	},
 	{
-		"id": 63,
-		"name": "Soy Sauce",
-		"unit": "ml"
+		"ingredientId": 63,
+		"ingredientDescEn": "Soy Sauce",
+		"ingredientDescGr": "Ελαφριά σάλτσα σόγιας"
 	},
 	{
-		"id": 64,
-		"name": "Vinegar",
-		"unit": "ml"
+		"ingredientId": 64,
+		"ingredientDescEn": "Vinegar",
+		"ingredientDescGr": "Ξύδι"
 	},
 	{
-		"id": 65,
-		"name": "Mustard",
-		"unit": "g"
+		"ingredientId": 65,
+		"ingredientDescEn": "Mustard",
+		"ingredientDescGr": "Μουστάρδα"
 	},
 	{
-		"id": 66,
-		"name": "Mayonnaise",
-		"unit": "g"
+		"ingredientId": 66,
+		"ingredientDescEn": "Mayonnaise",
+		"ingredientDescGr": "Mayonnaise"
 	},
 	{
-		"id": 67,
-		"name": "Orzo Pasta",
-		"unit": "g"
+		"ingredientId": 67,
+		"ingredientDescEn": "Orzo Pasta",
+		"ingredientDescGr": "Κριθαράκι"
 	},
 	{
-		"id": 68,
-		"name": "Hot Water",
-		"unit": "ml"
+		"ingredientId": 68,
+		"ingredientDescEn": "Hot Water",
+		"ingredientDescGr": "Ζεστό νερό"
 	},
 	{
-		"id": 69,
-		"name": "Vegetable Stock",
-		"unit": "g"
+		"ingredientId": 69,
+		"ingredientDescEn": "Vegetable Stock",
+		"ingredientDescGr": "Ζωμός λαχανικών Thermomix"
 	},
 	{
-		"id": 70,
-		"name": "Pepper",
-		"unit": "g"
+		"ingredientId": 70,
+		"ingredientDescEn": "Pepper",
+		"ingredientDescGr": "Πιπέρι"
 	},
 	{
-		"id": 71,
-		"name": "Pork Butt",
-		"unit": "g"
+		"ingredientId": 71,
+		"ingredientDescEn": "Pork Butt",
+		"ingredientDescGr": "Χοιρινή σπάλα"
 	},
 	{
-		"id": 78,
-		"name": "Pork Neck",
-		"unit": "g"
+		"ingredientId": 78,
+		"ingredientDescEn": "Pork Neck",
+		"ingredientDescGr": "Χοιρινός λαιμός"
 	},
 	{
-		"id": 79,
-		"name": "Red Wine",
-		"unit": "ml"
+		"ingredientId": 79,
+		"ingredientDescEn": "Red Wine",
+		"ingredientDescGr": "Κόκκινο κρασί"
 	},
 	{
-		"id": 80,
-		"name": "Coriander Seeds",
-		"unit": "g"
+		"ingredientId": 80,
+		"ingredientDescEn": "Coriander Seeds",
+		"ingredientDescGr": "Κόλιανδρο, σε σπόρους"
 	},
 	{
-		"id": 81,
-		"name": "Giant Beans",
-		"unit": "g"
+		"ingredientId": 81,
+		"ingredientDescEn": "Giant Beans",
+		"ingredientDescGr": "Φασόλια Γίγαντες"
 	},
 	{
-		"id": 82,
-		"name": "Stock Cube",
-		"unit": "pcs"
+		"ingredientId": 82,
+		"ingredientDescEn": "Stock Cube",
+		"ingredientDescGr": "Κύβος Magi"
 	},
 	{
-		"id": 83,
-		"name": "Celery",
-		"unit": "g"
+		"ingredientId": 83,
+		"ingredientDescEn": "Celery",
+		"ingredientDescGr": "Σέλινο"
 	},
 	{
-		"id": 84,
-		"name": "Tomato Paste",
-		"unit": "g"
+		"ingredientId": 84,
+		"ingredientDescEn": "Tomato Paste",
+		"ingredientDescGr": "Πελτές ντομάτας"
 	},
 	{
-		"id": 85,
-		"name": "Passata",
-		"unit": "ml"
+		"ingredientId": 85,
+		"ingredientDescEn": "Passata",
+		"ingredientDescGr": "Πούμαρο"
 	},
 	{
-		"id": 86,
-		"name": "Ground Pork",
-		"unit": "kg"
+		"ingredientId": 86,
+		"ingredientDescEn": "Ground Pork",
+		"ingredientDescGr": "Χοιρινός κιμάς"
 	},
 	{
-		"id": 87,
-		"name": "Onion",
-		"unit": "pcs"
+		"ingredientId": 87,
+		"ingredientDescEn": "Onion",
+		"ingredientDescGr": "Onion"
 	},
 	{
-		"id": 88,
-		"name": "Parsley",
-		"unit": "bunch"
+		"ingredientId": 88,
+		"ingredientDescEn": "Parsley",
+		"ingredientDescGr": "Φρέσκος μαϊντανός, ψιλοκομμένος"
 	},
 	{
-		"id": 89,
-		"name": "Eggs",
-		"unit": "pcs"
+		"ingredientId": 89,
+		"ingredientDescEn": "Eggs",
+		"ingredientDescGr": "Eggs"
 	},
 	{
-		"id": 90,
-		"name": "Greek Yogurt (Strained)",
-		"unit": "tbsp"
+		"ingredientId": 90,
+		"ingredientDescEn": "Greek Yogurt (Strained)",
+		"ingredientDescGr": "Greek Yogurt (Strained)"
 	},
 	{
-		"id": 91,
-		"name": "Olive Oil",
-		"unit": "tbsp"
+		"ingredientId": 91,
+		"ingredientDescEn": "Olive Oil",
+		"ingredientDescGr": "Olive Oil"
 	},
 	{
-		"id": 92,
-		"name": "Breadcrumbs",
-		"unit": "tbsp"
+		"ingredientId": 92,
+		"ingredientDescEn": "Breadcrumbs",
+		"ingredientDescGr": "Τριμμένη φρυγανιά"
 	},
 	{
-		"id": 93,
-		"name": "Garlic Powder",
-		"unit": "tsp"
+		"ingredientId": 93,
+		"ingredientDescEn": "Garlic Powder",
+		"ingredientDescGr": "Σκόνη σκόρδου"
 	},
 	{
-		"id": 94,
-		"name": "Salt",
-		"unit": "tsp"
+		"ingredientId": 94,
+		"ingredientDescEn": "Salt",
+		"ingredientDescGr": "Salt"
 	},
 	{
-		"id": 95,
-		"name": "Pepper",
-		"unit": "tsp"
+		"ingredientId": 95,
+		"ingredientDescEn": "Pepper",
+		"ingredientDescGr": "Pepper"
 	},
 	{
-		"id": 96,
-		"name": "Vinegar",
-		"unit": "tbsp"
+		"ingredientId": 96,
+		"ingredientDescEn": "Vinegar",
+		"ingredientDescGr": "Vinegar"
 	},
 	{
-		"id": 97,
-		"name": "Baking Powder",
-		"unit": "tsp"
+		"ingredientId": 97,
+		"ingredientDescEn": "Baking Powder",
+		"ingredientDescGr": "Baking Powder"
 	},
 	{
-		"id": 98,
-		"name": "Bread Flour",
-		"unit": "g"
+		"ingredientId": 98,
+		"ingredientDescEn": "Bread Flour",
+		"ingredientDescGr": "Αλεύρι για ψωμί"
 	},
 	{
-		"id": 99,
-		"name": "Water",
-		"unit": "g"
+		"ingredientId": 99,
+		"ingredientDescEn": "Water",
+		"ingredientDescGr": "Νερό ή Ζωμός"
 	},
 	{
-		"id": 100,
-		"name": "Sourdough Starter",
-		"unit": "g"
+		"ingredientId": 100,
+		"ingredientDescEn": "Sourdough Starter",
+		"ingredientDescGr": "Ενεργό προζύμι"
 	},
 	{
-		"id": 101,
-		"name": "Oat Flour",
-		"unit": "g"
+		"ingredientId": 101,
+		"ingredientDescEn": "Oat Flour",
+		"ingredientDescGr": "Αλεύρι βρώμης"
 	},
 	{
-		"id": 102,
-		"name": "Rolled Oats",
-		"unit": "g"
+		"ingredientId": 102,
+		"ingredientDescEn": "Rolled Oats",
+		"ingredientDescGr": "Νιφάδες βρώμης"
+	},
+	{
+		"ingredientId": 103,
+		"ingredientDescEn": "Almond Milk",
+		"ingredientDescGr": "Γάλα αμυγδάλου"
+	},
+	{
+		"ingredientId": 104,
+		"ingredientDescEn": "Octopus",
+		"ingredientDescGr": "Χταπόδι"
+	},
+	{
+		"ingredientId": 105,
+		"ingredientDescEn": "Bay Leaves",
+		"ingredientDescGr": "Φύλλα δάφνης"
+	},
+	{
+		"ingredientId": 106,
+		"ingredientDescEn": "Thyme",
+		"ingredientDescGr": "Θυμάρι"
+	},
+	{
+		"ingredientId": 107,
+		"ingredientDescEn": "White Wine",
+		"ingredientDescGr": "Λευκό κρασί"
+	},
+	{
+		"ingredientId": 108,
+		"ingredientDescEn": "Sweet White Wine",
+		"ingredientDescGr": "Γλυκό λευκό κρασί"
+	},
+	{
+		"ingredientId": 109,
+		"ingredientDescEn": "Spring Onion",
+		"ingredientDescGr": "Φρέσκο κρεμμυδάκι"
+	},
+	{
+		"ingredientId": 110,
+		"ingredientDescEn": "Peas",
+		"ingredientDescGr": "Αρακάς"
+	},
+	{
+		"ingredientId": 111,
+		"ingredientDescEn": "Sesame Oil",
+		"ingredientDescGr": "Λάδι σουσαμιού"
+	},
+	{
+		"ingredientId": 112,
+		"ingredientDescEn": "White Pepper",
+		"ingredientDescGr": "Λευκό πιπέρι"
+	},
+	{
+		"ingredientId": 113,
+		"ingredientDescEn": "Cooking Oil",
+		"ingredientDescGr": "Ουδέτερο μαγειρικό λάδι"
+	},
+	{
+		"ingredientId": 114,
+		"ingredientDescEn": "Smoked Paprika",
+		"ingredientDescGr": "Καπνιστή πάπρικα"
+	},
+	{
+		"ingredientId": 115,
+		"ingredientDescEn": "Turmeric",
+		"ingredientDescGr": "Κουρκουμάς"
+	},
+	{
+		"ingredientId": 116,
+		"ingredientDescEn": "Celery Salt",
+		"ingredientDescGr": "Αλάτι σέλινου"
+	},
+	{
+		"ingredientId": 117,
+		"ingredientDescEn": "Chinese Five Spice",
+		"ingredientDescGr": "Κινέζικο μείγμα 5 μπαχαρικών"
+	},
+	{
+		"ingredientId": 118,
+		"ingredientDescEn": "Chili Powder",
+		"ingredientDescGr": "Σκόνη τσίλι"
+	},
+	{
+		"ingredientId": 119,
+		"ingredientDescEn": "Cream",
+		"ingredientDescGr": "Κρέμα γάλακτος"
+	},
+	{
+		"ingredientId": 120,
+		"ingredientDescEn": "Red Pepper Flakes",
+		"ingredientDescGr": "Νιφάδες κόκκινου πιπεριού"
+	},
+	{
+		"ingredientId": 121,
+		"ingredientDescEn": "Dried Basil",
+		"ingredientDescGr": "Αποξηραμένος βασιλικός"
+	},
+	{
+		"ingredientId": 122,
+		"ingredientDescEn": "Cajun Seasoning",
+		"ingredientDescGr": "Μπαχαρικό Καζούν"
+	},
+	{
+		"ingredientId": 123,
+		"ingredientDescEn": "Dried Oregano",
+		"ingredientDescGr": "Αποξηραμένη ρίγανη"
+	},
+	{
+		"ingredientId": 124,
+		"ingredientDescEn": "Chicken Stock",
+		"ingredientDescGr": "Ζωμός κοτόπουλου"
+	},
+	{
+		"ingredientId": 125,
+		"ingredientDescEn": "Bacon",
+		"ingredientDescGr": "Μπέικον"
+	},
+	{
+		"ingredientId": 126,
+		"ingredientDescEn": "Sun-Dried Tomatoes",
+		"ingredientDescGr": "Λιαστές ντομάτες, ψιλοκομμένες"
+	},
+	{
+		"ingredientId": 127,
+		"ingredientDescEn": "Taco Seasoning",
+		"ingredientDescGr": "Μείγμα μπαχαρικών για τάκος"
+	},
+	{
+		"ingredientId": 128,
+		"ingredientDescEn": "Corn Tortillas",
+		"ingredientDescGr": "Τορτίγιες καλαμποκιού"
+	},
+	{
+		"ingredientId": 129,
+		"ingredientDescEn": "Fresh Cilantro",
+		"ingredientDescGr": "Φρέσκος κόλιανδρος"
+	},
+	{
+		"ingredientId": 130,
+		"ingredientDescEn": "Tomato Sauce",
+		"ingredientDescGr": "Σάλτσα ντομάτας χωρίς ζάχαρη"
+	},
+	{
+		"ingredientId": 131,
+		"ingredientDescEn": "Pizza Toppings",
+		"ingredientDescGr": "Υλικά πίτσας της επιλογής σας"
+	},
+	{
+		"ingredientId": 132,
+		"ingredientDescEn": "Ground Cumin",
+		"ingredientDescGr": "Κύμινο σκόνη"
+	},
+	{
+		"ingredientId": 133,
+		"ingredientDescEn": "Onion Powder",
+		"ingredientDescGr": "Σκόνη κρεμμυδιού"
+	},
+	{
+		"ingredientId": 134,
+		"ingredientDescEn": "Garlic Salt",
+		"ingredientDescGr": "Αλάτι σκόρδου"
+	},
+	{
+		"ingredientId": 135,
+		"ingredientDescEn": "Paprika",
+		"ingredientDescGr": "Πάπρικα"
+	},
+	{
+		"ingredientId": 136,
+		"ingredientDescEn": "Cayenne Pepper",
+		"ingredientDescGr": "Πιπέρι καγιέν"
+	},
+	{
+		"ingredientId": 137,
+		"ingredientDescEn": "Fresh Basil",
+		"ingredientDescGr": "Φρέσκος βασιλικός"
+	},
+	{
+		"ingredientId": 138,
+		"ingredientDescEn": "Arborio Rice",
+		"ingredientDescGr": "Ρύζι Αρμπόριο"
+	},
+	{
+		"ingredientId": 139,
+		"ingredientDescEn": "Minced Beef",
+		"ingredientDescGr": "Βοδινός κιμάς"
+	},
+	{
+		"ingredientId": 140,
+		"ingredientDescEn": "Tahini",
+		"ingredientDescGr": "Ταχίνι"
+	},
+	{
+		"ingredientId": 141,
+		"ingredientDescEn": "Lemon Juice",
+		"ingredientDescGr": "Χυμός λεμονιού"
+	},
+	{
+		"ingredientId": 142,
+		"ingredientDescEn": "Chicken Wings",
+		"ingredientDescGr": "Φτερούγες κοτόπουλου"
+	},
+	{
+		"ingredientId": 143,
+		"ingredientDescEn": "BBQ Sauce",
+		"ingredientDescGr": "Σάλτσα μπάρμπεκιου ή καυτερή σάλτσα"
+	},
+	{
+		"ingredientId": 144,
+		"ingredientDescEn": "Kidney Beans",
+		"ingredientDescGr": "Κόκκινα φασόλια, βρασμένα και στραγγισμένα"
+	},
+	{
+		"ingredientId": 145,
+		"ingredientDescEn": "Lemon",
+		"ingredientDescGr": "Λεμόνι"
+	},
+	{
+		"ingredientId": 146,
+		"ingredientDescEn": "Whole Chicken",
+		"ingredientDescGr": "Ολόκληρο κοτόπουλο"
+	},
+	{
+		"ingredientId": 147,
+		"ingredientDescEn": "Stewing Beef",
+		"ingredientDescGr": "Μοσχάρι για κατσαρόλα"
+	},
+	{
+		"ingredientId": 148,
+		"ingredientDescEn": "Caraway Seeds",
+		"ingredientDescGr": "Σπόροι κάρου (καραβεΐ)"
+	},
+	{
+		"ingredientId": 149,
+		"ingredientDescEn": "Sour Cream",
+		"ingredientDescGr": "Ξινή κρέμα (σμέτανα)"
+	},
+	{
+		"ingredientId": 150,
+		"ingredientDescEn": "Dill",
+		"ingredientDescGr": "Φρέσκος άνηθος"
+	},
+	{
+		"ingredientId": 151,
+		"ingredientDescEn": "Ground Coriander",
+		"ingredientDescGr": "Κόλιανδρος σε σκόνη"
+	},
+	{
+		"ingredientId": 152,
+		"ingredientDescEn": "Cloves",
+		"ingredientDescGr": "Γαρύφαλλο"
 	}
 ]
